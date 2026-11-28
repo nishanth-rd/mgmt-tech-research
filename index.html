@@ -23,8 +23,20 @@
       </p>
     </header>
 
-    <!-- Tab Navigation Tiles -->
-    <nav class="tab-tiles-grid" aria-label="Research Domains">
+    <!-- Global Workspace Mode Switcher -->
+    <nav class="global-tabs-bar" aria-label="Primary Workspace Mode">
+      <button class="global-tab-btn active" data-global-tab="topics" type="button">
+        <span class="global-tab-title">Topics, Research &amp; Trends</span>
+        <span class="global-tab-sub">5 Research Domains &amp; Scholarly Tools</span>
+      </button>
+      <button class="global-tab-btn" data-global-tab="learning" type="button">
+        <span class="global-tab-title">Definitions, Quick Read &amp; Learning</span>
+        <span class="global-tab-sub">Socio-Technical Frameworks &amp; Human-AI</span>
+      </button>
+    </nav>
+
+    <!-- Tab Navigation Tiles (Global Tab 1: Topics, Research & Trends) -->
+    <nav class="tab-tiles-grid" id="topics-nav-grid" aria-label="Research Domains">
       <button class="tab-tile active" data-tab="adoption" type="button">
         <span class="tab-tile-title">Technology & AI Adoption in Organizations</span>
         <span class="tab-tile-desc">Workplace Productivity, Deskilling & Talent Pipelines, Human-AI Teaming, Algorithmic Control</span>
@@ -53,6 +65,19 @@
       <button class="tab-tile" data-tab="research-tools" type="button">
         <span class="tab-tile-title">Academic & GenAI Research Tools</span>
         <span class="tab-tile-desc">Scholarly Toolchains, DSM/SEM Suites, Eval Harnesses & GenAI Research Workflows</span>
+      </button>
+    </nav>
+
+    <!-- Learning Topic Tiles (Global Tab 2: Definitions, Quick Read & Learning) -->
+    <nav class="tab-tiles-grid learning-topics-grid" id="learning-nav-grid" aria-label="Learning Topics" style="display: none;">
+      <button class="tab-tile learning-topic-tile active" data-learning-topic="socio-technical-frameworks" type="button">
+        <span class="tab-tile-title">Socio-Technical Frameworks</span>
+        <span class="tab-tile-desc">Core adoption, diffusion, work-design, implementation &amp; institutional models used by scholars</span>
+      </button>
+
+      <button class="tab-tile learning-topic-tile" data-learning-topic="human-ai" type="button">
+        <span class="tab-tile-title">Human-AI</span>
+        <span class="tab-tile-desc">Jagged Frontier, Centaur/Cyborg teaming, Delegation, Algorithmic Control, Trust &amp; Bounded Autonomy</span>
       </button>
     </nav>
 
@@ -93,8 +118,9 @@
 
       <!-- Summary Points -->
       <ul id="modal-points-list" class="modal-points-list"></ul>
+      <div id="modal-learning-body" class="modal-learning-body" style="display: none;"></div>
 
-      <div class="modal-footer">
+      <div class="modal-footer" id="modal-footer">
         <a id="modal-paper-link" href="#" class="modal-paper-btn" target="_blank" rel="noopener noreferrer">
           Read Original Publication / DOI &nearr;
         </a>

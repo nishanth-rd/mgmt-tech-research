@@ -1,13 +1,20 @@
 // Strategic Technology Management & Adaptation - SPA Engine (Nordic Forest Theme)
+let globalMode = 'topics'; // 'topics' | 'learning'
 let currentTab = 'adoption';
+let currentLearningTopic = 'socio-technical-frameworks';
 const cache = {};
 let currentSearch = '';
 let selectedYear = 'all';
 let selectedToolFilter = 'all';
+let selectedLearningFilter = 'all';
 
 // DOM Elements
 const contentContainer = document.getElementById('content-container');
-const tabButtons = document.querySelectorAll('.tab-tile');
+const globalTabButtons = document.querySelectorAll('.global-tab-btn');
+const topicsNavGrid = document.getElementById('topics-nav-grid');
+const learningNavGrid = document.getElementById('learning-nav-grid');
+const tabButtons = document.querySelectorAll('#topics-nav-grid .tab-tile');
+const learningTopicButtons = document.querySelectorAll('#learning-nav-grid .learning-topic-tile');
 const searchInput = document.getElementById('search-input');
 const yearFilterBar = document.getElementById('year-filter-bar');
 const modalOverlay = document.getElementById('modal-overlay');
@@ -16,17 +23,26 @@ const modalTitle = document.getElementById('modal-title');
 const modalMeta = document.getElementById('modal-meta');
 const modalWarningBox = document.getElementById('modal-warning-box');
 const modalPointsList = document.getElementById('modal-points-list');
+const modalLearningBody = document.getElementById('modal-learning-body');
+const modalFooter = document.getElementById('modal-footer');
 const modalPaperLink = document.getElementById('modal-paper-link');
 
-// Tab Configuration Mapping
+// Global Tab 1: Topics, Research & Trends
 const TABS = {
-  adoption: { file: './data/adoption.json' },
-  frameworks: { file: './data/frameworks.json' },
-  'systems-innovation': { file: './data/systems-innovation.json' },
-  'agentic-organizing': { file: './data/agentic-organizing.json' },
-  'ai-governance': { file: './data/ai-governance.json' },
-  'research-tools': { file: './data/research-tools.json' }
+  adoption: { file: './data/topics/adoption.json' },
+  frameworks: { file: './data/topics/frameworks.json' },
+  'systems-innovation': { file: './data/topics/systems-innovation.json' },
+  'agentic-organizing': { file: './data/topics/agentic-organizing.json' },
+  'ai-governance': { file: './data/topics/ai-governance.json' },
+  'research-tools': { file: './data/topics/research-tools.json' }
 };
+
+// Global Tab 2: Definitions, Quick Read & Learning (Separate Datasets)
+const LEARNING_TOPICS = {
+  'socio-technical-frameworks': { file: './data/learning/socio-technical-frameworks.json' },
+  'human-ai': { file: './data/learning/human-ai.json' }
+};
+const COMMON_CONCEPTS_FILE = './data/learning/common-concepts.json';
 
 const TOOL_TOPICS = [
   'Technology & AI Adoption',
@@ -43,11 +59,41 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 function setupEventListeners() {
-  // Tab Switching
+  // Global Mode Switching
+  globalTabButtons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const mode = btn.getAttribute('data-global-tab');
+      if (mode === globalMode) return;
+
+      globalTabButtons.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+
+      globalMode = mode;
+      currentSearch = '';
+      if (searchInput) {
+        searchInput.value = '';
+        searchInput.placeholder = globalMode === 'learning'
+          ? 'Search frameworks, concepts, constructs, or authors (e.g. TAM, UTAUT, Jagged Frontier, Centaur, Delegation)...'
+          : 'Filter by keyword, framework, author, regulation, tool, or GenAI workflow (e.g. UTAUT, Conway, Agentic, EU AI Act, SmartPLS, NotebookLM)...';
+      }
+
+      if (globalMode === 'learning') {
+        if (topicsNavGrid) topicsNavGrid.style.display = 'none';
+        if (learningNavGrid) learningNavGrid.style.display = 'grid';
+        loadLearningTopic(currentLearningTopic);
+      } else {
+        if (learningNavGrid) learningNavGrid.style.display = 'none';
+        if (topicsNavGrid) topicsNavGrid.style.display = 'grid';
+        loadTab(currentTab);
+      }
+    });
+  });
+
+  // Tab 1: Domain Tab Switching
   tabButtons.forEach(btn => {
     btn.addEventListener('click', () => {
       const tabId = btn.getAttribute('data-tab');
-      if (tabId === currentTab) return;
+      if (tabId === currentTab && globalMode === 'topics') return;
 
       tabButtons.forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
@@ -59,11 +105,31 @@ function setupEventListeners() {
     });
   });
 
+  // Tab 2: Learning Topic Switching
+  learningTopicButtons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const topicId = btn.getAttribute('data-learning-topic');
+      if (topicId === currentLearningTopic && globalMode === 'learning') return;
+
+      learningTopicButtons.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+
+      currentLearningTopic = topicId;
+      currentSearch = '';
+      if (searchInput) searchInput.value = '';
+      loadLearningTopic(currentLearningTopic);
+    });
+  });
+
   // Search Filter
   if (searchInput) {
     searchInput.addEventListener('input', (e) => {
       currentSearch = e.target.value.toLowerCase().trim();
-      renderCurrentTab();
+      if (globalMode === 'learning') {
+        renderLearningTab();
+      } else {
+        renderCurrentTab();
+      }
     });
   }
 
@@ -499,6 +565,7 @@ function attachCardListeners(data) {
 
 // Open Macro Trends Modal
 function openMacroTrendsModal(trends) {
+  resetModalContainers();
   modalTitle.textContent = trends.title;
   modalMeta.textContent = `Horizon: ${trends.timeframe}`;
   
@@ -512,11 +579,13 @@ function openMacroTrendsModal(trends) {
   `).join('');
 
   modalPaperLink.style.display = 'none';
+  if (modalFooter) modalFooter.style.display = 'none';
   modalOverlay.classList.add('active');
 }
 
 // Open Topic Relevance Today Modal
 function openRelevanceModal(rel) {
+  resetModalContainers();
   modalTitle.textContent = rel.title;
   modalMeta.textContent = `Verified UTC: ${rel.verifiedUtc} • Time Source: ${rel.timeServer}`;
 
@@ -547,6 +616,7 @@ function openRelevanceModal(rel) {
 
 // Open Paper Modal (with Red Warning Box for Non-Peer-Reviewed items)
 function openPaperModal(item) {
+  resetModalContainers();
   modalTitle.textContent = item.title;
   modalMeta.textContent = `${item.year} • ${item.authors || ''} • Level: ${item.levelOfAnalysis || 'General'}`;
 
@@ -580,6 +650,7 @@ function openPaperModal(item) {
 
 // Open Research Tool Modal
 function openToolModal(tool) {
+  resetModalContainers();
   modalTitle.textContent = tool.name;
   modalMeta.textContent = `${tool.category} • Domains: ${(tool.topicAlignment || []).join(' / ')}`;
 
@@ -610,6 +681,240 @@ function openToolModal(tool) {
     modalPaperLink.textContent = 'Open Official Tool Portal ↗';
   } else {
     modalPaperLink.style.display = 'none';
+  }
+
+  modalOverlay.classList.add('active');
+}
+
+// ==========================================
+// Global Tab 2: Definitions, Quick Read & Learning
+// ==========================================
+
+async function loadLearningTopic(topicId) {
+  contentContainer.innerHTML = '<div style="text-align:center; padding: 3rem; color: #7d968b;">Loading quick-read concepts...</div>';
+
+  try {
+    if (!cache[`learning:${topicId}`]) {
+      const response = await fetch(LEARNING_TOPICS[topicId].file);
+      if (!response.ok) throw new Error(`HTTP error ${response.status}`);
+      cache[`learning:${topicId}`] = await response.json();
+    }
+    if (!cache['learning:common']) {
+      const commonRes = await fetch(COMMON_CONCEPTS_FILE);
+      if (!commonRes.ok) throw new Error(`HTTP error ${commonRes.status}`);
+      cache['learning:common'] = await commonRes.json();
+    }
+
+    selectedLearningFilter = 'all';
+    renderLearningFilterPills();
+    renderLearningTab();
+  } catch (error) {
+    console.error('Failed to load learning data:', error);
+    contentContainer.innerHTML = `
+      <div style="text-align:center; padding: 3rem; color: #f69494; border: 1px solid rgba(224, 102, 102, 0.3); border-radius: 12px; background: rgba(224, 102, 102, 0.08);">
+        <p style="font-weight: 600; margin-bottom: 0.5rem;">Failed to load learning concepts.</p>
+        <p style="font-size: 0.85rem; color: #b5c7bf;">Please verify data files in <code>./data/learning/</code> or check network status.</p>
+      </div>
+    `;
+  }
+}
+
+function getMergedLearningConcepts(topicId) {
+  const topicData = cache[`learning:${topicId}`];
+  const commonData = cache['learning:common'];
+  const topicConcepts = (topicData && topicData.concepts) ? topicData.concepts : [];
+  const commonConcepts = (commonData && commonData.concepts) ? commonData.concepts : [];
+  return [...topicConcepts, ...commonConcepts];
+}
+
+function renderLearningFilterPills() {
+  if (!yearFilterBar) return;
+  const allConcepts = getMergedLearningConcepts(currentLearningTopic);
+
+  const crossTopicCount = allConcepts.filter(c => c.isCrossTopic).length;
+  const classicCount = allConcepts.filter(c => (c.era || '').toLowerCase().includes('foundational')).length;
+  const modernCount = allConcepts.filter(c => !(c.era || '').toLowerCase().includes('foundational')).length;
+  const canonCount = allConcepts.filter(c => c.isCoreCanon).length;
+
+  const filters = [
+    { key: 'all', label: `All Concepts (${allConcepts.length})` },
+    { key: 'cross-topic', label: `Cross-Topic / Common (${crossTopicCount})` },
+    { key: 'foundational', label: `Foundational Classics (${classicCount})` },
+    { key: 'modern', label: `Modern AI / Implementation (${modernCount})` },
+    { key: 'canon', label: `★ Core Canon (${canonCount})` }
+  ];
+
+  yearFilterBar.innerHTML = filters.map(f => `
+    <button class="year-pill ${selectedLearningFilter === f.key ? 'active' : ''}" data-learning-filter="${f.key}" type="button">
+      ${escapeHtml(f.label)}
+    </button>
+  `).join('');
+
+  yearFilterBar.querySelectorAll('.year-pill').forEach(pill => {
+    pill.addEventListener('click', () => {
+      selectedLearningFilter = pill.getAttribute('data-learning-filter');
+      yearFilterBar.querySelectorAll('.year-pill').forEach(p => p.classList.remove('active'));
+      pill.classList.add('active');
+      renderLearningTab();
+    });
+  });
+}
+
+function renderLearningTab() {
+  const topicData = cache[`learning:${currentLearningTopic}`];
+  if (!topicData) return;
+
+  const allConcepts = getMergedLearningConcepts(currentLearningTopic);
+  const filtered = allConcepts.filter(c => {
+    if (selectedLearningFilter === 'cross-topic' && !c.isCrossTopic) return false;
+    if (selectedLearningFilter === 'foundational' && !(c.era || '').toLowerCase().includes('foundational')) return false;
+    if (selectedLearningFilter === 'modern' && (c.era || '').toLowerCase().includes('foundational')) return false;
+    if (selectedLearningFilter === 'canon' && !c.isCoreCanon) return false;
+
+    if (!currentSearch) return true;
+    const haystack = [
+      c.name,
+      c.origin,
+      c.era,
+      c.levelOfAnalysis,
+      c.shortSummary,
+      c.whatItDoes,
+      c.usedToday,
+      c.memoryHook,
+      ...(c.tags || []),
+      ...(c.keyConstructs || []),
+      ...(c.relatedPapers || []).map(p => `${p.title} ${p.authors} ${p.year}`)
+    ].join(' ').toLowerCase();
+    return haystack.includes(currentSearch);
+  });
+
+  if (filtered.length === 0) {
+    contentContainer.innerHTML = '<div style="text-align:center; padding: 3rem 1rem; color: #7d968b;">No concepts or frameworks match your search or filter.</div>';
+    return;
+  }
+
+  const headingTitle = `${topicData.tabTitle} — Sub-Concepts & Quick Reference`;
+  contentContainer.innerHTML = `
+    <section class="year-section">
+      <h3 class="year-heading">
+        <span>${escapeHtml(headingTitle)}</span>
+        <span class="year-count-badge">${filtered.length}</span>
+      </h3>
+      <div class="articles-stack">
+        ${filtered.map(concept => renderConceptTile(concept)).join('')}
+      </div>
+    </section>
+  `;
+
+  contentContainer.querySelectorAll('.concept-tile').forEach(tile => {
+    tile.addEventListener('click', () => {
+      const id = tile.getAttribute('data-concept-id');
+      const concept = allConcepts.find(c => c.id === id);
+      if (concept) openConceptModal(concept);
+    });
+  });
+}
+
+function renderConceptTile(concept) {
+  const badgeHtml = concept.isCrossTopic
+    ? '<span class="badge-cross-topic">⇄ Cross-Topic / Common</span>'
+    : (concept.isCoreCanon ? '<span class="badge-recommended">★ Core Canon</span>' : '');
+
+  const levelHtml = concept.levelOfAnalysis
+    ? `<span class="tag-level">${escapeHtml(concept.levelOfAnalysis)}</span>`
+    : '';
+
+  const paperCount = (concept.relatedPapers || []).length;
+
+  return `
+    <div class="article-tile concept-tile" data-concept-id="${escapeHtml(concept.id)}">
+      <div class="article-tile-header">
+        <h4 class="article-title">${escapeHtml(concept.name)}</h4>
+        ${badgeHtml}
+      </div>
+      <div class="article-authors">${escapeHtml(concept.origin)} • ${escapeHtml(concept.era || '')}</div>
+      <p class="article-teaser">${escapeHtml(concept.shortSummary)}</p>
+      <div class="article-footer">
+        <div class="tags-list">
+          ${levelHtml}
+          ${(concept.tags || []).map(t => `<span class="tag-pill">${escapeHtml(t)}</span>`).join('')}
+        </div>
+        <span class="concept-paper-count">Quick Read &amp; ${paperCount} ${paperCount === 1 ? 'Paper' : 'Papers'} &rarr;</span>
+      </div>
+    </div>
+  `;
+}
+
+function resetModalContainers() {
+  if (modalLearningBody) {
+    modalLearningBody.style.display = 'none';
+    modalLearningBody.innerHTML = '';
+  }
+  if (modalPointsList) {
+    modalPointsList.style.display = 'flex';
+  }
+  if (modalFooter) {
+    modalFooter.style.display = 'flex';
+  }
+}
+
+function openConceptModal(concept) {
+  resetModalContainers();
+  modalTitle.textContent = concept.name;
+  modalMeta.textContent = `${concept.origin} • ${concept.era || ''} • Level: ${concept.levelOfAnalysis || 'General'}`;
+
+  modalWarningBox.style.display = 'none';
+  modalWarningBox.classList.remove('genai-advantage-box');
+
+  if (modalPointsList) modalPointsList.style.display = 'none';
+  if (modalFooter) modalFooter.style.display = 'none';
+
+  const constructsHtml = (concept.keyConstructs || [])
+    .map(k => `<span class="construct-pill">${escapeHtml(k)}</span>`)
+    .join('');
+
+  const papersHtml = (concept.relatedPapers || []).map(p => `
+    <a class="modal-paper-row" href="${escapeHtml(p.url)}" target="_blank" rel="noopener noreferrer">
+      <div class="modal-paper-row-info">
+        <span class="modal-paper-row-title">${escapeHtml(p.title)}</span>
+        <span class="modal-paper-row-meta">${escapeHtml(String(p.year))} • ${escapeHtml(p.authors)}</span>
+      </div>
+      <span class="modal-paper-row-cta">Open &nearr;</span>
+    </a>
+  `).join('');
+
+  if (modalLearningBody) {
+    modalLearningBody.innerHTML = `
+      <div class="learning-modal-hook">
+        <strong>Memory Hook:</strong> ${escapeHtml(concept.memoryHook)}
+      </div>
+
+      <div class="learning-constructs-wrap">
+        <div class="learning-section-label">Key Constructs to Remember</div>
+        <div class="learning-constructs-row">${constructsHtml}</div>
+      </div>
+
+      <div class="learning-section-card">
+        <h4>What This Framework / Concept Does</h4>
+        <p>${escapeHtml(concept.whatItDoes)}</p>
+      </div>
+
+      <div class="learning-section-card">
+        <h4>Where It Is Used Today &amp; Practical Use</h4>
+        <p>${escapeHtml(concept.usedToday)}</p>
+      </div>
+
+      <div class="learning-section-card">
+        <h4>When to Use &amp; Common Pitfalls</h4>
+        <p>${escapeHtml(concept.whenToUseAndLimits)}</p>
+      </div>
+
+      <div class="learning-constructs-wrap">
+        <div class="learning-section-label">Related Canonical &amp; Recent Papers (Opens in New Tab)</div>
+        <div class="modal-related-papers">${papersHtml}</div>
+      </div>
+    `;
+    modalLearningBody.style.display = 'flex';
   }
 
   modalOverlay.classList.add('active');

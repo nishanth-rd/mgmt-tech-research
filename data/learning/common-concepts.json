@@ -1,0 +1,140 @@
+{
+  "tabId": "common-concepts",
+  "tabTitle": "Cross-Topic Overlap Concepts",
+  "concepts": [
+    {
+      "id": "concept-sociomaterial-imbrication",
+      "name": "Sociomaterial Imbrication (Affordances & Constraints)",
+      "origin": "Paul M. Leonardi (2011)",
+      "era": "Foundational Classic",
+      "levelOfAnalysis": "Workgroup & Socio-Technical",
+      "isCoreCanon": true,
+      "isCrossTopic": true,
+      "shortSummary": "Shows how human routines and digital tools interlock like roof tiles ('imbrication')—people reshape software or change their habits depending on what the tech affords or blocks.",
+      "tags": ["Cross-Topic", "Imbrication", "Affordances", "Sociomateriality"],
+      "keyConstructs": [
+        "Imbrication (Human + Material Interlocking)",
+        "Perceived Affordances",
+        "Material Constraints",
+        "Routine vs. Technology Flexing"
+      ],
+      "whatItDoes": "Bridges social agency and technical design by showing that neither humans nor tools act alone: when a system blocks a workflow, workers either alter the routine or reconfigure the tool.",
+      "usedToday": "Used in both socio-technical systems research and Human-AI studies to trace how prompts, guardrails, and human habits co-evolve over time.",
+      "memoryHook": "Picture overlapping roof tiles: Human routines and AI capabilities interlock—shifting one tile shifts the whole roof.",
+      "whenToUseAndLimits": "Ideal for longitudinal studies of tool customization and workflow adaptation. Requires tracking both human and technical changes over time.",
+      "relatedPapers": [
+        {
+          "title": "When Flexible Routines Meet Flexible Technologies: Affordance, Constraint, and Imbrication of Agencies",
+          "authors": "Paul M. Leonardi (MIS Quarterly)",
+          "year": 2011,
+          "url": "https://doi.org/10.2307/23043493"
+        }
+      ]
+    },
+    {
+      "id": "concept-agentic-delegation",
+      "name": "Agentic IS & Dynamic Delegation",
+      "origin": "Baird & Maruping (2021); Stelmaszak et al. (2025); Liu et al. (2025)",
+      "era": "Modern AI / GenAI Era",
+      "levelOfAnalysis": "Dyadic & Multi-Agent",
+      "isCoreCanon": true,
+      "isCrossTopic": true,
+      "shortSummary": "Extends classic IS adoption into two-way delegation: humans delegate tasks to AI agents, and algorithms increasingly delegate tasks and escalations back to humans.",
+      "tags": ["Cross-Topic", "Agentic IS", "Dynamic Delegation", "Principal-Agent"],
+      "keyConstructs": [
+        "Delegation Archetypes (Appraising, Reflexive, Informing, Enacting)",
+        "Bidirectional Human-Algorithm Delegation",
+        "Principal-Agent Alignment",
+        "Hidden Markov Delegation Dynamics"
+      ],
+      "whatItDoes": "Replaces one-way 'user clicks software' models with dynamic delegation contracts—explaining when authority should shift between human experts and autonomous agents.",
+      "usedToday": "Core framework for designing enterprise AI agents, human-in-the-loop escalation triggers, and hybrid service operations.",
+      "memoryHook": "Think 'Two-Way Handshake': It is no longer just humans using tools—humans and AI agents continuously pass the baton back and forth.",
+      "whenToUseAndLimits": "Best for studying interactive, multi-step AI systems rather than static tools. Requires clear observability of handoff points.",
+      "relatedPapers": [
+        {
+          "title": "The Next Generation of Research on IS Use: A Theoretical Framework of Delegation to and from Agentic IS Artifacts",
+          "authors": "Aaron Baird, Likoebe M. Maruping (MIS Quarterly)",
+          "year": 2021,
+          "url": "https://doi.org/10.25300/MISQ/2021/15882"
+        },
+        {
+          "title": "When Algorithms Delegate to Humans: Exploring Human-Algorithm Interaction",
+          "authors": "Marta Stelmaszak et al. (MIS Quarterly)",
+          "year": 2025,
+          "url": "https://doi.org/10.25300/MISQ/2024/17911"
+        },
+        {
+          "title": "Find the Good. Seek the Unity: A Hidden Markov Model of Human-AI Delegation Dynamics",
+          "authors": "Liu et al. (MIS Quarterly)",
+          "year": 2025,
+          "url": "https://doi.org/10.25300/MISQ/2024/18232"
+        }
+      ]
+    },
+    {
+      "id": "concept-algorithmic-control",
+      "name": "Algorithmic Control & Contested Terrain (Kellogg's 6 Rs)",
+      "origin": "Kellogg, Valentine & Christin (2020)",
+      "era": "Modern AI / GenAI Era",
+      "levelOfAnalysis": "Organization & Labor",
+      "isCoreCanon": true,
+      "isCrossTopic": true,
+      "shortSummary": "Maps six mechanisms employers use to direct, evaluate, and discipline workers via algorithms—alongside how workers push back ('algoactivism').",
+      "tags": ["Cross-Topic", "Algorithmic Control", "6 Rs", "Workplace Power"],
+      "keyConstructs": [
+        "Restricting & Recommending (Direction)",
+        "Recording & Rating (Evaluation)",
+        "Replacing & Rewarding (Discipline)",
+        "Algoactivism (Worker Resistance)"
+      ],
+      "whatItDoes": "Connects socio-technical system design to workplace power dynamics, showing how opaque metrics and automated nudges reshape autonomy and trigger workarounds.",
+      "usedToday": "Widely cited in platform labor studies, AI productivity monitoring debates, warehouse/logistics management, and white-collar telemetry governance.",
+      "memoryHook": "Recall '6 Rs in 3 Pairs': Direct (Restrict, Recommend), Evaluate (Record, Rate), Discipline (Replace, Reward).",
+      "whenToUseAndLimits": "Essential for analyzing worker autonomy, surveillance, and resistance in AI-managed workplaces. Focuses on control dynamics rather than raw technical accuracy.",
+      "relatedPapers": [
+        {
+          "title": "Algorithms at Work: The New Contested Terrain of Control",
+          "authors": "Katherine C. Kellogg, Melissa A. Valentine, Angèle Christin (Academy of Management Annals)",
+          "year": 2020,
+          "url": "https://doi.org/10.5465/annals.2018.0174"
+        }
+      ]
+    },
+    {
+      "id": "concept-nist-ai-rmf",
+      "name": "Socio-Technical AI Risk Governance (NIST AI RMF 1.0 & AI 600-1)",
+      "origin": "NIST (2023, 2024)",
+      "era": "Modern AI / GenAI Era",
+      "levelOfAnalysis": "Enterprise & Regulatory",
+      "isCoreCanon": true,
+      "isCrossTopic": true,
+      "shortSummary": "Operationalizes socio-technical AI safety into four continuous lifecycle functions—Govern, Map, Measure, and Manage—including dedicated Generative AI risk profiles.",
+      "tags": ["Cross-Topic", "NIST AI RMF", "Governance", "Risk Assurance"],
+      "keyConstructs": [
+        "GOVERN (Accountability & Culture)",
+        "MAP (Socio-Technical Context & Impacts)",
+        "MEASURE (Testing, Red-Teaming & Metrics)",
+        "MANAGE (Mitigation & Incident Response)"
+      ],
+      "whatItDoes": "Turns abstract AI ethics principles into an auditable engineering and organizational risk workflow linking technical benchmarks with human-AI deployment contexts.",
+      "usedToday": "Adopted as the primary voluntary/reference governance standard by enterprise AI risk committees, federal contractors, and model assurance teams.",
+      "memoryHook": "Remember the 4-step loop: 'GOVERN sets rules -> MAP the context -> MEASURE the risks -> MANAGE in production.'",
+      "whenToUseAndLimits": "Ideal for structuring enterprise AI governance and pre-deployment risk reviews. Voluntary guidance—must be paired with binding regional laws (e.g., EU AI Act) where applicable.",
+      "relatedPapers": [
+        {
+          "title": "Artificial Intelligence Risk Management Framework (NIST AI RMF 1.0) and Socio-Technical Profile",
+          "authors": "National Institute of Standards and Technology (NIST)",
+          "year": 2023,
+          "url": "https://doi.org/10.6028/NIST.CSWP.28"
+        },
+        {
+          "title": "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile (NIST AI 600-1)",
+          "authors": "National Institute of Standards and Technology (NIST)",
+          "year": 2024,
+          "url": "https://doi.org/10.6028/NIST.AI.600-1"
+        }
+      ]
+    }
+  ]
+}

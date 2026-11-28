@@ -174,65 +174,66 @@ function validateTopicRelevance(rel, context) {
   });
 }
 
-// 5. Validate Domain Data Files in data/
+// 5. Validate Domain Data Files in data/topics/
+const TOPICS_DIR = path.join(DATA_DIR, 'topics');
 let totalRecordCount = 0;
 
 EXPECTED_TABS.forEach(tabId => {
   const fileName = `${tabId}.json`;
-  const filePath = path.join(DATA_DIR, fileName);
+  const filePath = path.join(TOPICS_DIR, fileName);
 
   if (!fs.existsSync(filePath)) {
-    error(`Missing required data file: data/${fileName}`);
+    error(`Missing required data file: data/topics/${fileName}`);
     return;
   }
 
   let data;
   try {
     const raw = fs.readFileSync(filePath, 'utf-8');
-    checkProhibitedTokens(raw, `data/${fileName}`);
+    checkProhibitedTokens(raw, `data/topics/${fileName}`);
     data = JSON.parse(raw);
   } catch (e) {
-    error(`Failed to parse JSON in data/${fileName}: ${e.message}`);
+    error(`Failed to parse JSON in data/topics/${fileName}: ${e.message}`);
     return;
   }
 
   // Schema checks
   if (data.tabId !== tabId) {
-    error(`data/${fileName} has mismatched tabId "${data.tabId}", expected "${tabId}"`);
+    error(`data/topics/${fileName} has mismatched tabId "${data.tabId}", expected "${tabId}"`);
   }
 
   if (!data.tabTitle || typeof data.tabTitle !== 'string') {
-    error(`data/${fileName} missing valid tabTitle`);
+    error(`data/topics/${fileName} missing valid tabTitle`);
   }
 
   // Macro Trends Check
   if (!data.macroTrends) {
-    error(`data/${fileName} missing macroTrends object`);
+    error(`data/topics/${fileName} missing macroTrends object`);
   } else {
     const mt = data.macroTrends;
     if (!mt.title || !mt.timeframe || !Array.isArray(mt.points) || mt.points.length === 0) {
-      error(`data/${fileName} macroTrends has incomplete structure or empty points`);
+      error(`data/topics/${fileName} macroTrends has incomplete structure or empty points`);
     }
     if (!mt.disclaimer || !mt.disclaimer.includes('AI-Generated')) {
-      error(`data/${fileName} macroTrends missing required AI disclaimer text`);
+      error(`data/topics/${fileName} macroTrends missing required AI disclaimer text`);
     }
   }
 
   // Topic Relevance Today Check
-  validateTopicRelevance(data.topicRelevance, `data/${fileName}`);
+  validateTopicRelevance(data.topicRelevance, `data/topics/${fileName}`);
 
   // Item bounds check: minimum 20, maximum 50 records per tab
   const items = data.papers || [];
   if (items.length < 20) {
-    error(`data/${fileName} expected at least 20 academic records, found ${items.length}`);
+    error(`data/topics/${fileName} expected at least 20 academic records, found ${items.length}`);
   }
   if (items.length > 50) {
-    error(`data/${fileName} exceeds maximum 50 academic records, found ${items.length}`);
+    error(`data/topics/${fileName} exceeds maximum 50 academic records, found ${items.length}`);
   }
   totalRecordCount += items.length;
 
   items.forEach((item, idx) => {
-    const prefix = `data/${fileName} item #${idx + 1} (${item.id || 'unknown'})`;
+    const prefix = `data/topics/${fileName} item #${idx + 1} (${item.id || 'unknown'})`;
 
     if (!item.id || typeof item.id !== 'string') {
       error(`${prefix}: missing valid id`);
@@ -288,7 +289,7 @@ EXPECTED_TABS.forEach(tabId => {
 
   const peerReviewedCount = items.filter(p => p.isPeerReviewed === true).length;
   const nonPeerReviewedCount = items.filter(p => p.isPeerReviewed === false).length;
-  success(`data/${fileName} passed all validations (${items.length} records: ${peerReviewedCount} peer-reviewed, ${nonPeerReviewedCount} industry/university reports).`);
+  success(`data/topics/${fileName} passed all validations (${items.length} records: ${peerReviewedCount} peer-reviewed, ${nonPeerReviewedCount} industry/university reports).`);
 });
 
 console.log(`\n📊 Total verified catalogue entries across all tabs: ${totalRecordCount}`);
@@ -297,38 +298,38 @@ if (totalRecordCount < 100 || totalRecordCount > 250) {
   error(`Expected total catalogue records between 100 and 250, found ${totalRecordCount}`);
 }
 
-// 6. Validate Domain-Scoped Research & GenAI Tools (data/research-tools.json)
-const toolsFilePath = path.join(DATA_DIR, 'research-tools.json');
+// 6. Validate Domain-Scoped Research & GenAI Tools (data/topics/research-tools.json)
+const toolsFilePath = path.join(TOPICS_DIR, 'research-tools.json');
 if (!fs.existsSync(toolsFilePath)) {
-  error('Missing required data file: data/research-tools.json');
+  error('Missing required data file: data/topics/research-tools.json');
 } else {
   let toolsData;
   try {
     const rawTools = fs.readFileSync(toolsFilePath, 'utf-8');
-    checkProhibitedTokens(rawTools, 'data/research-tools.json');
+    checkProhibitedTokens(rawTools, 'data/topics/research-tools.json');
     toolsData = JSON.parse(rawTools);
   } catch (e) {
-    error(`Failed to parse JSON in data/research-tools.json: ${e.message}`);
+    error(`Failed to parse JSON in data/topics/research-tools.json: ${e.message}`);
   }
 
   if (toolsData) {
     if (toolsData.tabId !== 'research-tools') {
-      error(`data/research-tools.json has mismatched tabId "${toolsData.tabId}", expected "research-tools"`);
+      error(`data/topics/research-tools.json has mismatched tabId "${toolsData.tabId}", expected "research-tools"`);
     }
     if (!toolsData.tabTitle || typeof toolsData.tabTitle !== 'string') {
-      error('data/research-tools.json missing valid tabTitle');
+      error('data/topics/research-tools.json missing valid tabTitle');
     }
     if (!toolsData.macroTrends || !toolsData.macroTrends.title || !Array.isArray(toolsData.macroTrends.points) || toolsData.macroTrends.points.length === 0) {
-      error('data/research-tools.json missing complete macroTrends object');
+      error('data/topics/research-tools.json missing complete macroTrends object');
     } else if (!toolsData.macroTrends.disclaimer || !toolsData.macroTrends.disclaimer.includes('AI-Generated')) {
-      error('data/research-tools.json macroTrends missing required AI disclaimer text');
+      error('data/topics/research-tools.json macroTrends missing required AI disclaimer text');
     }
 
-    validateTopicRelevance(toolsData.topicRelevance, 'data/research-tools.json');
+    validateTopicRelevance(toolsData.topicRelevance, 'data/topics/research-tools.json');
 
     const tools = toolsData.tools || [];
     if (tools.length < 15 || tools.length > 50) {
-      error(`data/research-tools.json expected between 15 and 50 tools, found ${tools.length}`);
+      error(`data/topics/research-tools.json expected between 15 and 50 tools, found ${tools.length}`);
     }
 
     const allowedTopics = new Set([
@@ -375,9 +376,85 @@ if (!fs.existsSync(toolsFilePath)) {
     });
 
     const genAiCount = tools.filter(t => t.isGenAI).length;
-    success(`data/research-tools.json passed all validations (${tools.length} active tools: ${genAiCount} GenAI research accelerators, ${tools.length - genAiCount} empirical/modeling tools).`);
+    success(`data/topics/research-tools.json passed all validations (${tools.length} active tools: ${genAiCount} GenAI research accelerators, ${tools.length - genAiCount} empirical/modeling tools).`);
   }
 }
+
+// 7. Validate Definitions, Quick Read & Learning Datasets (data/learning/*.json)
+const LEARNING_DIR = path.join(DATA_DIR, 'learning');
+const EXPECTED_LEARNING_FILES = [
+  { id: 'socio-technical-frameworks', minCount: 8 },
+  { id: 'human-ai', minCount: 8 },
+  { id: 'common-concepts', minCount: 3 }
+];
+
+EXPECTED_LEARNING_FILES.forEach(({ id: tabId, minCount }) => {
+  const fileName = `${tabId}.json`;
+  const filePath = path.join(LEARNING_DIR, fileName);
+
+  if (!fs.existsSync(filePath)) {
+    error(`Missing required learning data file: data/learning/${fileName}`);
+    return;
+  }
+
+  let lData;
+  try {
+    const raw = fs.readFileSync(filePath, 'utf-8');
+    checkProhibitedTokens(raw, `data/learning/${fileName}`);
+    lData = JSON.parse(raw);
+  } catch (e) {
+    error(`Failed to parse JSON in data/learning/${fileName}: ${e.message}`);
+    return;
+  }
+
+  if (lData.tabId !== tabId) {
+    error(`data/learning/${fileName} has mismatched tabId "${lData.tabId}", expected "${tabId}"`);
+  }
+  if (!lData.tabTitle || typeof lData.tabTitle !== 'string') {
+    error(`data/learning/${fileName} missing valid tabTitle`);
+  }
+
+  const concepts = lData.concepts || [];
+  if (concepts.length < minCount || concepts.length > 50) {
+    error(`data/learning/${fileName} expected between ${minCount} and 50 concepts, found ${concepts.length}`);
+  }
+
+  concepts.forEach((c, idx) => {
+    const prefix = `data/learning/${fileName} concept #${idx + 1} (${c.id || 'unknown'})`;
+    if (!c.id || typeof c.id !== 'string') {
+      error(`${prefix}: missing valid id`);
+    } else {
+      if (globalIds.has(c.id)) {
+        error(`${prefix}: duplicate id detected "${c.id}" across catalogue`);
+      }
+      globalIds.add(c.id);
+    }
+
+    ['name', 'origin', 'era', 'levelOfAnalysis', 'shortSummary', 'whatItDoes', 'usedToday', 'memoryHook', 'whenToUseAndLimits'].forEach(field => {
+      if (!c[field] || typeof c[field] !== 'string' || c[field].trim().length < 4) {
+        error(`${prefix}: missing or too short field "${field}"`);
+      }
+    });
+
+    if (!Array.isArray(c.tags) || c.tags.length === 0) {
+      error(`${prefix}: missing tags array`);
+    }
+    if (!Array.isArray(c.keyConstructs) || c.keyConstructs.length === 0) {
+      error(`${prefix}: missing keyConstructs array`);
+    }
+    if (!Array.isArray(c.relatedPapers) || c.relatedPapers.length === 0) {
+      error(`${prefix}: missing relatedPapers array`);
+    } else {
+      c.relatedPapers.forEach((p, pIdx) => {
+        if (!p.title || !p.authors || typeof p.year !== 'number' || !p.url || !p.url.startsWith('https://')) {
+          error(`${prefix}: relatedPapers[${pIdx}] must have title, authors, numeric year, and https:// url`);
+        }
+      });
+    }
+  });
+
+  success(`data/learning/${fileName} passed all validations (${concepts.length} concepts).`);
+});
 
 if (hasErrors) {
   console.error('\n❌ Guardrail verification FAILED. Please correct errors before committing.\n');
