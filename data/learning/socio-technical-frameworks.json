@@ -4,6 +4,7 @@
   "concepts": [
     {
       "id": "concept-tam-suite",
+      "groupTitle": "1. Behavioral & Individual Adoption Models",
       "name": "Technology Acceptance Model (TAM / TAM2 / TAM3)",
       "origin": "Davis (1989); Venkatesh & Davis (2000); Venkatesh & Bala (2008)",
       "era": "Foundational Classic",
@@ -15,14 +16,40 @@
       "keyConstructs": [
         "Perceived Usefulness (PU)",
         "Perceived Ease of Use (PEOU)",
-        "Subjective Norm",
-        "Job Relevance & Output Quality",
-        "Behavioral Intention"
+        "Subjective Norm & Image (TAM2)",
+        "Computer Anxiety & Playfulness (TAM3)",
+        "Behavioral Intention -> Actual Use"
       ],
       "whatItDoes": "Traces how system design features and social/job cues shape a user's belief that a tool is useful and easy to use, which in turn drives their intention to use it and actual workplace adoption.",
       "usedToday": "Used in enterprise AI rollout surveys, clinical and healthcare IT diagnostics, and GenAI trust/risk acceptance studies—increasingly paired with longitudinal usage logs and task quality metrics.",
       "memoryHook": "Think 'Utility beats Usability': ease of use helps, but if a tool does not make the job better, people will still abandon it.",
       "whenToUseAndLimits": "Best for diagnosing early adoption bottlenecks in discrete software rollouts. Avoid relying solely on one-time self-reported intention surveys for stochastic GenAI tools where output accuracy varies by task.",
+      "definitionAndMechanism": [
+        "Core Belief Mediators (TAM 1989): Adapts the Theory of Reasoned Action by narrowing external variables into Perceived Usefulness (job gain) and Perceived Ease of Use (effort cost).",
+        "Social & Cognitive Determinants (TAM2 2000): Adds Subjective Norm, Voluntariness, Image, Job Relevance, Output Quality, and Result Demonstrability to explain WHY users perceive usefulness.",
+        "Control Anchors & Adjustments (TAM3 2008): Explains Ease of Use antecedents across Computer Self-Efficacy, Anxiety, Playfulness, Objective Usability, and External Control.",
+        "Asymmetric Path Dominance: Across hundreds of replications, Perceived Usefulness exhibits ~1.5x–2x stronger standardized impact on Behavioral Intention than Ease of Use."
+      ],
+      "architectureFlow": [
+        { "stage": "1. External & Cognitive Antecedents", "detail": "Job Relevance, Output Quality, Subjective Norm & Self-Efficacy shape initial beliefs" },
+        { "stage": "2. Perceived Ease of Use -> Perceived Usefulness", "detail": "Lower learning friction makes utility more visible, reinforcing Perceived Usefulness" },
+        { "stage": "3. Behavioral Intention", "detail": "Beliefs form conscious motivation and attitude toward adopting the platform" },
+        { "stage": "4. Actual System Usage", "detail": "Translates intention into sustained workspace adoption when facilitating access holds" }
+      ],
+      "whereUsedToday": [
+        "Healthcare EHR & Clinical AI Rollout Surveys: Diagnosing whether physician resistance stems from clunky UI workflows (PEOU) or clinical skepticism (PU).",
+        "Enterprise GenAI Copilot Onboarding Diagnostics: Tracking how prompt-engineering playbooks shift Result Demonstrability and Job Relevance over initial months.",
+        "Extended Risk-Adjusted AI Adoption Models: Integrating perceived hallucination risk and trust calibration alongside classic PU/PEOU structural paths."
+      ],
+      "empiricalHighlights": [
+        "Davis (1989, MISQ): Validated parsimonious 6-item PU and PEOU scales explaining >45% variance in self-reported usage behavior across field workplaces.",
+        "Venkatesh & Bala (2008, Decision Sciences): Longitudinal pre/post interventions proved targeted hands-on training reduces anxiety barriers after system deployment."
+      ],
+      "pitfallsAndLimits": [
+        "Common-Method Bias Trap: Surveying PU, PEOU, and Intention on the same one-shot cross-sectional questionnaire inflates correlations artificially.",
+        "Intention ≠ Effective Performance: Measuring self-reported 'usage frequency' ignores whether GenAI outputs were accurate or created hidden rework.",
+        "Mandatory-Use Misfit: When organizations force software adoption, measuring voluntary 'Behavioral Intention' loses predictive sensitivity."
+      ],
       "relatedPapers": [
         {
           "title": "Perceived Usefulness, Perceived Ease of Use, and User Acceptance of Information Technology",
@@ -46,6 +73,7 @@
     },
     {
       "id": "concept-utaut-suite",
+      "groupTitle": "1. Behavioral & Individual Adoption Models",
       "name": "Unified Theory of Acceptance and Use of Technology (UTAUT / UTAUT2)",
       "origin": "Venkatesh, Morris, Davis & Davis (2003); Venkatesh, Thong & Xu (2012)",
       "era": "Foundational Classic",
@@ -55,16 +83,42 @@
       "shortSummary": "Combines eight adoption models into four core drivers—performance expectancy, effort expectancy, social influence, and facilitating conditions—moderated by age, gender, and experience.",
       "tags": ["UTAUT", "Facilitating Conditions", "Social Influence", "Adoption"],
       "keyConstructs": [
-        "Performance Expectancy",
-        "Effort Expectancy",
-        "Social Influence",
-        "Facilitating Conditions",
-        "Habit & Hedonic Motivation (UTAUT2)"
+        "Performance Expectancy (PE)",
+        "Effort Expectancy (EE)",
+        "Social Influence (SI)",
+        "Facilitating Conditions (FC)",
+        "Habit, Price Value & Hedonic Motivation (UTAUT2)"
       ],
       "whatItDoes": "Predicts technology adoption across both mandatory workplace environments (UTAUT) and voluntary consumer/professional settings (UTAUT2) by modeling organizational support alongside personal expectations.",
       "usedToday": "Widely used as the standard benchmark survey model for enterprise SaaS, hospital EHR deployments, and AI copilot adoption across diverse demographic and experience cohorts.",
       "memoryHook": "Remember the '4 Pillars + 4 Moderators': What it does for me, how hard it is, who expects me to use it, and whether IT actually supports it.",
       "whenToUseAndLimits": "Ideal when comparing adoption across different user groups or organizational support levels. Less effective when capturing how users redesign workflows or delegate decisions to autonomous agents.",
+      "definitionAndMechanism": [
+        "Eight-Model Synthesis (2003): Integrates TRA, TAM, Motivational Model, TPB, Combined TAM-TPB, MPCU, IDT, and Social Cognitive Theory into four unified predictors.",
+        "Direct Action Gate (Facilitating Conditions): Unlike PE/EE/SI which flow through Behavioral Intention, IT infrastructure and support directly predict actual usage.",
+        "Demographic & Context Moderators: Age, Gender, Experience, and Voluntariness systematically amplify or dampen social peer pressure versus utility expectations.",
+        "Consumer & Habit Extension (UTAUT2 2012): Incorporates Hedonic Motivation, Price Value, and automatic Habit loops to model voluntary everyday digital behavior."
+      ],
+      "architectureFlow": [
+        { "stage": "1. Four Expectancy & Social Drivers", "detail": "Performance Expectancy, Effort Expectancy, Social Influence, Facilitating Conditions" },
+        { "stage": "2. Cohort Moderator Interactions", "detail": "Age, Gender, Tenure Experience & Voluntariness weigh each driver dynamically" },
+        { "stage": "3. Behavioral Intention Formation", "detail": "Drivers + Moderators shape readiness to commit (plus Habit & Price in UTAUT2)" },
+        { "stage": "4. Actual Technology Usage", "detail": "Intention combines with organizational Facilitating Conditions to sustain use" }
+      ],
+      "whereUsedToday": [
+        "Hospital & Public-Sector Technology Rollouts: Benchmarking why senior clinicians versus junior residents diverge across mandatory AI/EHR features.",
+        "Self-Service Enterprise & Financial Apps: Applying UTAUT2 Habit and Price Value constructs to frictionless mobile and generative consumer assistants.",
+        "Multi-Group PLS-SEM Moderation Studies: Testing cross-country or cross-department variance using SmartPLS 4 / R SEMinR."
+      ],
+      "empiricalHighlights": [
+        "Venkatesh et al. (2003, MISQ): UTAUT raised explanatory variance in workplace behavioral intention up to ~70%—substantially outperforming standalone prior models (~40%).",
+        "UTAUT2 (2012, MISQ): Explained ~74% variance in behavioral intention and ~52% variance in actual technology use across longitudinal consumer panels."
+      ],
+      "pitfallsAndLimits": [
+        "Complexity Burden in Structural Tests: Testing every four-way moderator interaction requires large, well-powered stratified samples.",
+        "Misses Autonomous Delegation Risk: Treating generative AI agents solely via Expectancy scales overlooks verification failure and liability shifts.",
+        "Cross-Sectional Saturation: Top IS journals increasingly reject descriptive single-organization UTAUT replications without novel theoretical mechanisms."
+      ],
       "relatedPapers": [
         {
           "title": "User Acceptance of Information Technology: Toward a Unified View (UTAUT)",
@@ -81,71 +135,182 @@
       ]
     },
     {
-      "id": "concept-doi-rogers",
-      "name": "Diffusion of Innovations (DOI)",
-      "origin": "Everett Rogers (1995); Greenhalgh et al. (2004)",
+      "id": "concept-task-technology-fit",
+      "groupTitle": "2. Task Fit, Value & Effective Use",
+      "name": "Task–Technology Fit (TTF)",
+      "origin": "Goodhue & Thompson (1995)",
       "era": "Foundational Classic",
-      "levelOfAnalysis": "Population, Network & Organization",
+      "levelOfAnalysis": "Individual & Task",
       "isCoreCanon": true,
       "isCrossTopic": false,
-      "shortSummary": "Explains how new ideas and technologies spread over time through social networks via five innovation attributes and distinct adopter categories.",
-      "tags": ["DOI", "S-Curve", "Early Adopters", "Diffusion"],
+      "shortSummary": "Argues that a tool only improves performance when its capabilities directly match the specific demands and complexity of the user's task.",
+      "tags": ["TTF", "Task Fit", "Performance", "Productivity"],
       "keyConstructs": [
-        "Relative Advantage",
-        "Compatibility & Complexity",
-        "Trialability & Observability",
-        "Adopter Categories (Innovators to Laggards)",
-        "Opinion Leaders & Channels"
+        "Task Characteristics (Non-Routineness & Interdependence)",
+        "Technology Characteristics",
+        "Task–Technology Fit (TTF) Alignment",
+        "System Utilization",
+        "Individual Performance Impact"
       ],
-      "whatItDoes": "Maps the S-curve of technology spread across a population or organization, showing why technically superior tools stall if they lack compatibility, visible wins, or safe trialability.",
-      "usedToday": "Used to plan phased enterprise rollouts, identify internal champions in clinical and engineering teams, and analyze why generative AI tools spread virally ('shadow AI') before formal IT approval.",
-      "memoryHook": "Recall 'R-C-C-T-O': Relative advantage, Compatibility, Complexity, Trialability, Observability—the five levers that speed up or stall the S-curve.",
-      "whenToUseAndLimits": "Strong for macro spread, peer influence, and rollout strategy. Less suited for modeling deep post-adoption task restructuring or power conflicts inside a firm.",
+      "whatItDoes": "Bridges the gap between 'people use the tool' and 'people perform better'—showing that high usage of a poorly matched tool actually hurts productivity.",
+      "usedToday": "Directly underpins modern 'Jagged Frontier' AI evaluations, helping managers decide which subtasks belong to LLMs/agents and which require human judgment.",
+      "memoryHook": "Remember 'Usage != Value': A hammer is easy to use, but it only boosts performance when the task is actually a nail.",
+      "whenToUseAndLimits": "Great for auditing why an adopted tool fails to move KPIs. Less useful for studying macro institutional or regulatory forces.",
+      "definitionAndMechanism": [
+        "Technology-to-Performance Chain (TPC): Combines utilization psychology with task-fit engineering so high adoption without task fit yields zero or negative productivity.",
+        "Eight Diagnostic Fit Factors: Evaluates data quality, locatability, authorization, compatibility, timeliness, systems reliability, training, and user-developer relationship.",
+        "Subtask Granularity: Recognizes that an IT tool fits high-structure analysis poorly suited for ambiguous non-routine exceptions.",
+        "Synergy Condition: Performance rises highest when high TTF pairs cleanly with active utilization."
+      ],
+      "architectureFlow": [
+        { "stage": "1. Task & Technology Inputs", "detail": "Task complexity/interdependence interacts with specific software capabilities" },
+        { "stage": "2. Task–Technology Fit Score", "detail": "Diagnostic match assesses whether system features actually help execute task demands" },
+        { "stage": "3. Utilization Channel", "detail": "Perceived fit drives thoughtful tool usage rather than forced compliance" },
+        { "stage": "4. Performance Impact", "detail": "Speed, error reduction, and decision accuracy emerge strictly when Fit is high" }
+      ],
+      "whereUsedToday": [
+        "Enterprise GenAI 'Jagged Frontier' Task Mapping: Auditing which coding, legal, or analytical subtasks fit LLM strengths versus fail quietly.",
+        "Dashboard & BI Adoption Diagnostics: Explaining why feature-rich analytics platforms sit unused or create interpretation friction across regional managers.",
+        "Hybrid TAM + TTF Empirical Models: Combining UTAUT/TAM adoption drivers with TTF fit diagnostics to predict post-adoption KPIs."
+      ],
+      "empiricalHighlights": [
+        "Goodhue & Thompson (1995, MISQ): Validated across 600+ managers in multiple firms that TTF explains variance in perceived performance impact far beyond utilization alone.",
+        "GenAI Connection: Modern field RCTs (Dell'Acqua et al., 2023) directly echo TTF by showing -19 pp accuracy penalties when consultants use GenAI on low-fit tasks."
+      ],
+      "pitfallsAndLimits": [
+        "Dynamic Drift in Generative AI: Unlike static ERP reports, LLM task-fit shifts rapidly across model versions and prompt architectures.",
+        "Ignore Social Power at Your Peril: TTF diagnoses functional fit well but cannot explain political sabotage or labor resistance."
+      ],
       "relatedPapers": [
         {
-          "title": "Diffusion of Innovations: Core Theoretical Framework for Attribute Perceptions and Adopter Categorization",
-          "authors": "Everett M. Rogers / Innovation Studies Synthesis",
+          "title": "Task-Technology Fit and Individual Performance",
+          "authors": "Dale L. Goodhue, Ronald L. Thompson (MIS Quarterly)",
           "year": 1995,
-          "url": "https://doi.org/10.1111/j.1467-6486.2004.00445.x"
-        },
-        {
-          "title": "Diffusion of Innovations in Service Organizations: Systematic Review and Recommendations",
-          "authors": "Trisha Greenhalgh, Glenn Robert, Fraser Macfarlane, Paul Bate, Olivia Kyriakidou (Milbank Quarterly)",
-          "year": 2004,
-          "url": "https://doi.org/10.1111/j.0887-378x.2004.00325.x"
+          "url": "https://doi.org/10.2307/249689"
         }
       ]
     },
     {
-      "id": "concept-toe-framework",
-      "name": "Technology–Organization–Environment (TOE) Framework",
-      "origin": "Tornatzky & Fleischer (1990)",
+      "id": "concept-is-success",
+      "groupTitle": "2. Task Fit, Value & Effective Use",
+      "name": "Information Systems Success Model (DeLone & McLean)",
+      "origin": "DeLone & McLean (1992, 2003)",
       "era": "Foundational Classic",
-      "levelOfAnalysis": "Organization & Firm",
+      "levelOfAnalysis": "System & Organization",
       "isCoreCanon": true,
       "isCrossTopic": false,
-      "shortSummary": "Evaluates firm-level technology adoption across three lenses: what the tech offers, what the organization can support, and what the external market/regulators demand.",
-      "tags": ["TOE", "Firm Adoption", "Readiness", "Strategy"],
+      "shortSummary": "Evaluates whether an information system succeeds by linking three quality dimensions—system, information, and service—to user satisfaction and net organizational benefits.",
+      "tags": ["IS Success", "System Quality", "Information Quality", "Net Benefits"],
       "keyConstructs": [
-        "Technological Context (Readiness & Compatibility)",
-        "Organizational Context (Slack, Size, Leadership)",
-        "Environmental Context (Competition & Regulation)"
+        "System Quality (Speed, Reliability, UI)",
+        "Information Quality (Accuracy, Relevance)",
+        "Service Quality (Support & Responsiveness)",
+        "Intention to Use & User Satisfaction",
+        "Net Benefits (Individual & Organizational)"
       ],
-      "whatItDoes": "Provides a balanced, firm-level checklist explaining why two companies with the exact same software budget achieve totally different adoption outcomes due to internal slack and external regulatory pressure.",
-      "usedToday": "Heavily used in enterprise cloud, ERP, and firm-level AI adoption studies to separate technical readiness from executive sponsorship, data governance, and competitive pressure.",
-      "memoryHook": "Think 'Inside, Outside, and the Tool itself': Tech (capabilities), Org (resources/culture), Environment (rivals/regulators).",
-      "whenToUseAndLimits": "Excellent for firm-level strategy and cross-company comparisons. Too coarse-grained to explain individual worker behavior or micro-level human-AI teaming.",
+      "whatItDoes": "Provides a complete causal scorecard so evaluators do not mistake system uptime or login counts for real organizational value.",
+      "usedToday": "Used to benchmark enterprise data platforms, RAG knowledge bases, and internal AI assistants where answer accuracy (information quality) and support (service quality) determine net ROI.",
+      "memoryHook": "Recall '3 Qualities -> Use/Satisfaction -> Net Benefits': Fast UI + accurate outputs + responsive support = real business impact.",
+      "whenToUseAndLimits": "Ideal for post-implementation IT and AI platform audits. Assumes relatively stable system outputs unless updated for probabilistic AI hallucination rates.",
+      "definitionAndMechanism": [
+        "Causal Process Taxonomy (1992): Organized dozens of fragmented IS success metrics into an ordered multi-stage causal & temporal chain.",
+        "Ten-Year Update (2003): Added Service Quality to reflect internal IT helpdesks/enablement and consolidated Individual/Org impacts into 'Net Benefits'.",
+        "Reciprocal Feedback Loop: Positive Net Benefits strengthen sustained Use and User Satisfaction, whereas poor Information Quality triggers abandonment.",
+        "Explicit Quality Decoupling: Separates engineering uptime (System Quality) from semantic truthfulness (Information Quality)."
+      ],
+      "architectureFlow": [
+        { "stage": "1. Three Quality Pillars", "detail": "System Quality + Information Quality + Service Quality enter evaluation" },
+        { "stage": "2. Reciprocal Behavioral Core", "detail": "Intention to Use / Actual Use co-evolves with cumulative User Satisfaction" },
+        { "stage": "3. Net Benefits Realization", "detail": "Balanced scorecard captures productivity gains minus maintenance/rework costs" },
+        { "stage": "4. Continuous Feedback", "detail": "Net Benefits reinforce or erode future system utilization across cohorts" }
+      ],
+      "whereUsedToday": [
+        "Enterprise RAG & Internal Knowledge Copilots: Evaluating latency (System Quality) separately from citation hallucination rates (Information Quality).",
+        "Digital Government & Citizen Portals: Auditing public-sector AI portals across accessibility, answer accuracy, and human escalation service quality.",
+        "SaaS Renewal & IT Portfolio Governance: Measuring true Net Benefits rather than raw seat-license activation."
+      ],
+      "empiricalHighlights": [
+        "DeLone & McLean (2003, JMIS): Synthesized over 100 empirical studies proving Information Quality dominates long-term satisfaction in analytical systems.",
+        "Modern AI Relevance: When chatbots deliver fluent prose with poor Information Quality, initial curiosity usage collapses into distrust."
+      ],
+      "pitfallsAndLimits": [
+        "Confusing 'Use' with Benefit: High usage under mandatory workflows does not imply positive Net Benefits—both dimensions must be scored separately.",
+        "Specify Whose 'Net Benefit': Define explicitly whether gains accrue to employees, firm shareholders, or end consumers—conflicts often hide inside aggregated scores."
+      ],
       "relatedPapers": [
         {
-          "title": "The Processes of Technological Innovation: Technological, Organizational, and Environmental (TOE) Framework",
-          "authors": "Louis G. Tornatzky, Mitchell Fleischer (Lexington Books / Research Policy Review)",
-          "year": 1990,
-          "url": "https://doi.org/10.1016/0048-7333(91)90042-4"
+          "title": "Information Systems Success: The Quest for the Dependent Variable",
+          "authors": "William H. DeLone, Ephraim R. McLean (Information Systems Research)",
+          "year": 1992,
+          "url": "https://doi.org/10.1287/isre.3.1.60"
+        },
+        {
+          "title": "The DeLone and McLean Model of Information Systems Success: A Ten-Year Update",
+          "authors": "William H. DeLone, Ephraim R. McLean (Journal of Management Information Systems)",
+          "year": 2003,
+          "url": "https://doi.org/10.1080/07421222.2003.11045748"
+        }
+      ]
+    },
+    {
+      "id": "concept-effective-use",
+      "groupTitle": "2. Task Fit, Value & Effective Use",
+      "name": "Effective Use & Representation Theory",
+      "origin": "Burton-Jones & Grange (2013)",
+      "era": "Foundational Classic",
+      "levelOfAnalysis": "Individual & Workgroup",
+      "isCoreCanon": true,
+      "isCrossTopic": false,
+      "shortSummary": "Distinguishes mere screen-time from 'effective use'—meaning the user faithfully understands what the system represents and acts on it to achieve real goals.",
+      "tags": ["Effective Use", "Representation", "Transparent Interaction", "IS"],
+      "keyConstructs": [
+        "Transparent Interaction",
+        "Representational Fidelity",
+        "Informed Action",
+        "Adaptation & Learning Actions",
+        "Goal Achievement Performance"
+      ],
+      "whatItDoes": "Explains why two employees spending the same hours in an analytics or AI tool get vastly different results: effective users verify what the model actually represents instead of blindly copying outputs.",
+      "usedToday": "Used in enterprise BI, clinical decision support, and generative AI literacy programs to measure whether workers verify model assumptions before taking action.",
+      "memoryHook": "Think 'See Through, Verify, Act': Transparent interaction -> Faithful representation -> Informed action.",
+      "whenToUseAndLimits": "Powerful for studying skill gaps and automation bias after adoption. Requires richer behavioral measurement than simple click counts.",
+      "definitionAndMechanism": [
+        "Three Nested Hierarchical Dimensions: Effective Use climbs sequentially from Transparent Interaction -> Representational Fidelity -> Informed Action.",
+        "Transparent Interaction: Minimizing interface friction so the user focuses cleanly on the domain problem rather than fighting menus or prompt quirks.",
+        "Representational Fidelity: Ensuring the user understands accurately what real-world entity, uncertainty, or bias a dashboard metric or LLM summary reflects.",
+        "Feedback Learning Loops: Effective users run Adaptation Actions (tweaking tool configs/prompts) and Learning Actions (building domain intuition)."
+      ],
+      "architectureFlow": [
+        { "stage": "1. Learning & Adaptation Actions", "detail": "User studies system limitations and refines interface/prompt configurations" },
+        { "stage": "2. Transparent Interaction", "detail": "Smooth human-system access frees cognitive focus from mechanical tool friction" },
+        { "stage": "3. Representational Fidelity", "detail": "User accurately decodes what real-world state and caveats outputs represent" },
+        { "stage": "4. Informed Action & Value", "detail": "Verified domain choices turn into measurable effectiveness & efficiency gains" }
+      ],
+      "whereUsedToday": [
+        "Generative AI Prompt & Verification Literacy: Separating superficial copy-pasters from skilled practitioners who interrogate source assumptions.",
+        "Hospital Decision-Support Audits: Studying why nurses or physicians misread automated triage risk scores when interface context is obscured.",
+        "Executive BI Governance: Measuring decision hygiene when interpreting noisy customer churn or credit-risk dashboards."
+      ],
+      "empiricalHighlights": [
+        "Burton-Jones & Grange (2013, ISR): Resolved the 'IS post-adoption paradox' by proving mere extent/frequency of system use misses representational errors that ruin outcomes.",
+        "AI Alignment Link: Directly predicts who thrives vs. loses in 'Jagged Frontier' knowledge tasks depending on Representational Fidelity checks."
+      ],
+      "pitfallsAndLimits": [
+        "Measurement Complexity: Cannot be proxied simply with API call counts or daily login metrics; demands task-based observation or qualitative audits.",
+        "Illusion of Fidelity with Fluent LLMs: Polished generative language deceives users into assuming high representational fidelity when models confabulate."
+      ],
+      "relatedPapers": [
+        {
+          "title": "From Use to Effective Use: A Representation Theory Perspective",
+          "authors": "Andrew Burton-Jones, Camille Grange (Information Systems Research)",
+          "year": 2013,
+          "url": "https://doi.org/10.1287/isre.2013.0487"
         }
       ]
     },
     {
       "id": "concept-sts-theory",
+      "groupTitle": "3. Work Design & Practice Lenses",
       "name": "Socio-Technical Systems (STS) Theory",
       "origin": "Trist & Bamforth (1951)",
       "era": "Foundational Classic",
@@ -158,12 +323,38 @@
         "Joint Optimization",
         "Technical Subsystem",
         "Social Subsystem (Roles, Norms, Autonomy)",
+        "Responsible Autonomy",
         "Boundary Management"
       ],
       "whatItDoes": "Demonstrates that introducing a new machine or AI system into an organization disrupts social cohesion, role clarity, and tacit coordination unless work roles and incentives are redesigned alongside the tech.",
       "usedToday": "Foundational to modern AI safety, healthcare IT redesign, DevOps platform teams, and human-AI workflow design where technical accuracy alone fails without aligned human roles.",
       "memoryHook": "Remember 'Joint Optimization': Upgrading the tech without upgrading the team structure creates friction, workarounds, and hidden errors.",
       "whenToUseAndLimits": "Essential whenever new technology changes team boundaries, autonomy, or accountability. Requires qualitative or multi-method fieldwork rather than simple survey scores.",
+      "definitionAndMechanism": [
+        "Tavistock Institute Origins (1951): Studied British coal-mining mechanization and showed mechanical longwall specialization destroyed tight-knit peer coordination and lowered safety.",
+        "Equifinality Principle: Multiple social configurations can operate the same technical tool—managers should select team structures maximizing dignity and adaptability.",
+        "Joint Optimization Law: Trying to squeeze 100% technical throughput regardless of human stress breeds absenteeism, sabotage, and silent variance errors.",
+        "Modern AI Fairness Extension (Selbst et al., 2019): Proves mathematical fairness definitions fail if detached from institutional legal and social deployment contexts."
+      ],
+      "architectureFlow": [
+        { "stage": "1. Technical Subsystem", "detail": "Algorithms, models, sensors, and software workflows enter the workplace" },
+        { "stage": "2. Social Subsystem", "detail": "Worker roles, authority norms, psychological safety, and shift incentives interact" },
+        { "stage": "3. Joint Optimization Design", "detail": "Co-design autonomy, handoffs, and error-recovery ownership across both pillars" },
+        { "stage": "4. Resilient System Performance", "detail": "High productivity, safety compliance, and adaptability emerge together" }
+      ],
+      "whereUsedToday": [
+        "Socio-Technical AI Safety Audits: Evaluating frontier agents not just by benchmark MMLU scores, but by human operator fatigue and organizational error recovery.",
+        "DevOps & Platform Engineering Teams: Designing modular software teams ('Team Topologies') aligned to cognitive load and technical boundaries.",
+        "Healthcare Clinical Workflow Re-Design: Preventing alarm fatigue when rolling out sepsis or radiology triage algorithms."
+      ],
+      "empiricalHighlights": [
+        "Trist & Bamforth (1951, Human Relations): Autonomous multi-skilled workgroups running new machinery outperformed hyper-fragmented factory-style crews cleanly.",
+        "Selbst et al. (2019, ACM FAT*): Formalized five 'Abstraction Traps' (Framing, Portability, Formalism, Ripple, Solutionism) caught only by STS design."
+      ],
+      "pitfallsAndLimits": [
+        "The Solutionism Trap: Assuming pure software patches can solve deeply rooted organizational incentive mismatches or trust deficits.",
+        "Requires Co-Design Time: STS interventions take field observation and participatory redesign rather than top-down weekend software launches."
+      ],
       "relatedPapers": [
         {
           "title": "Some Social and Psychological Consequences of the Longwall Method of Coal-Getting: The Socio-Technical Paradigm",
@@ -181,6 +372,7 @@
     },
     {
       "id": "concept-structuration-practice-lens",
+      "groupTitle": "3. Work Design & Practice Lenses",
       "name": "Duality of Technology & Practice Lens (Structuration)",
       "origin": "Wanda Orlikowski (1992, 2000); Stephen Barley (1986)",
       "era": "Foundational Classic",
@@ -193,12 +385,38 @@
         "Duality of Technology",
         "Interpretive Flexibility",
         "Technologies-in-Practice",
-        "Enacted Structures"
+        "Enacted Organizational Structures",
+        "Improvised Workarounds"
       ],
       "whatItDoes": "Shifts focus from what software was 'built to do' to what workers actually do with it day to day—explaining why the exact same AI or clinical scanner centralizes power in one unit and decentralizes it in another.",
       "usedToday": "Used in ethnographic studies of generative AI, radiology/clinical AI, and enterprise platforms to explain workarounds, shadow workflows, and emergent norms.",
       "memoryHook": "Think 'Same Tool, Different Enactment': Tech does not determine culture; daily habits turn the tech into whatever structure emerges.",
       "whenToUseAndLimits": "Best for explaining unexpected divergence across teams using the same system. Harder to turn into quick quantitative metrics without longitudinal observation.",
+      "definitionAndMechanism": [
+        "Technological Artifact vs. Technology-in-Practice (2000): Separates static engineered hardware/code from the dynamic routines workers repeatedly enact around it.",
+        "Interpretive Flexibility: Different professions read, repurpose, and politicize the same system differently during deployment.",
+        "Recursive Structuration (Giddens / Orlikowski 1992): Human agents build tech with baked-in rules; once deployed, users enact practices that either reinforce or subvert hierarchy.",
+        "Barley's Occasion for Structuring (1986): Identical CT scanners decentralized technician authority in one hospital while tightening radiologist hierarchy next door."
+      ],
+      "architectureFlow": [
+        { "stage": "1. Designed Technical Artifact", "detail": "Software ships with inscribed developer assumptions, rules, and affordances" },
+        { "stage": "2. Interpretive Engagement", "detail": "Professionals interpret capabilities via existing power norms and tacit skills" },
+        { "stage": "3. Enacted Technology-in-Practice", "detail": "Daily habits create compliance, selective workarounds, or improvised prompting" },
+        { "stage": "4. Emergent Social Structure", "detail": "Authority, status, and routines stabilize differently across seemingly identical sites" }
+      ],
+      "whereUsedToday": [
+        "Hospital & Legal Generative AI Ethnographies: Explaining why identical enterprise LLM licenses produce cautious drafting aids in one practice group and automated rubber-stamping in another.",
+        "Workaround & Shadow-AI Research: Tracing how frontline workers adapt unauthorized tools when corporate rules conflict with local time pressures.",
+        "Cross-Site Enterprise Rollout Comparisons: Understanding persistent site-to-site variance after software standardization."
+      ],
+      "empiricalHighlights": [
+        "Barley (1986, ASQ): Landmark ethnographic proof against technological determinism in medical imaging.",
+        "Orlikowski (2000, OrgSci): Showed Lotus Notes yielded defensive hoarding in competitive consulting cohorts yet collaborative sharing inside customer support units."
+      ],
+      "pitfallsAndLimits": [
+        "Avoid Ignoring Hard Technical Constraints: While humans enact practices creatively, hard permissions, API limits, and latent bias still exert material bounds.",
+        "Heavy Field Commitment: Demands deep qualitative observation or thick digital trace interviews rather than short surveys."
+      ],
       "relatedPapers": [
         {
           "title": "The Duality of Technology: Rethinking the Concept of Technology in Organizations",
@@ -221,101 +439,131 @@
       ]
     },
     {
-      "id": "concept-task-technology-fit",
-      "name": "Task–Technology Fit (TTF)",
-      "origin": "Goodhue & Thompson (1995)",
+      "id": "concept-doi-rogers",
+      "groupTitle": "4. Diffusion, Implementation & Institutional Spread",
+      "name": "Diffusion of Innovations (DOI)",
+      "origin": "Everett Rogers (1995); Greenhalgh et al. (2004)",
       "era": "Foundational Classic",
-      "levelOfAnalysis": "Individual & Task",
+      "levelOfAnalysis": "Population, Network & Organization",
       "isCoreCanon": true,
       "isCrossTopic": false,
-      "shortSummary": "Argues that a tool only improves performance when its capabilities directly match the specific demands and complexity of the user's task.",
-      "tags": ["TTF", "Task Fit", "Performance", "Productivity"],
+      "shortSummary": "Explains how new ideas and technologies spread over time through social networks via five innovation attributes and distinct adopter categories.",
+      "tags": ["DOI", "S-Curve", "Early Adopters", "Diffusion"],
       "keyConstructs": [
-        "Task Characteristics",
-        "Technology Characteristics",
-        "Task–Technology Fit",
-        "Utilization & Performance Impact"
+        "Relative Advantage",
+        "Compatibility & Complexity",
+        "Trialability & Observability",
+        "Adopter Categories (Innovators to Laggards)",
+        "Opinion Leaders & Channels"
       ],
-      "whatItDoes": "Bridges the gap between 'people use the tool' and 'people perform better'—showing that high usage of a poorly matched tool actually hurts productivity.",
-      "usedToday": "Directly underpins modern 'Jagged Frontier' AI evaluations, helping managers decide which subtasks belong to LLMs/agents and which require human judgment.",
-      "memoryHook": "Remember 'Usage != Value': A hammer is easy to use, but it only boosts performance when the task is actually a nail.",
-      "whenToUseAndLimits": "Great for auditing why an adopted tool fails to move KPIs. Less useful for studying macro institutional or regulatory forces.",
+      "whatItDoes": "Maps the S-curve of technology spread across a population or organization, showing why technically superior tools stall if they lack compatibility, visible wins, or safe trialability.",
+      "usedToday": "Used to plan phased enterprise rollouts, identify internal champions in clinical and engineering teams, and analyze why generative AI tools spread virally ('shadow AI') before formal IT approval.",
+      "memoryHook": "Recall 'R-C-C-T-O': Relative advantage, Compatibility, Complexity, Trialability, Observability—the five levers that speed up or stall the S-curve.",
+      "whenToUseAndLimits": "Strong for macro spread, peer influence, and rollout strategy. Less suited for modeling deep post-adoption task restructuring or power conflicts inside a firm.",
+      "definitionAndMechanism": [
+        "Five Innovation Perceptions: Adoption speed depends on perceived Relative Advantage, Compatibility with existing values/workflows, low Complexity, safe Trialability, and visible Observability.",
+        "S-Curve Social Contagion: Early champions absorb ambiguity; social proof spreads across peer opinion leaders until reaching critical mass inflection.",
+        "Adopter Bell Distribution: Segments populations into Innovators (2.5%), Early Adopters (13.5%), Early Majority (34%), Late Majority (34%), and Laggards (16%).",
+        "Service & Organizational Adaptation (Greenhalgh 2004): Distinguishes spontaneous 'diffusion' ('letting it happen') from structured 'dissemination' and organizational assimilation ('making it happen')."
+      ],
+      "architectureFlow": [
+        { "stage": "1. Five Perceived Innovation Attributes", "detail": "Relative Advantage, Compatibility, Complexity (-), Trialability & Observability" },
+        { "stage": "2. Social Communication Channels", "detail": "Mass exposure alerts; trusted peer opinion leaders actually persuade" },
+        { "stage": "3. Critical Mass Tipping Point", "detail": "Early Adopters normalize value until Early/Late Majority accelerate along S-curve" },
+        { "stage": "4. Reinvention & Assimilation", "detail": "Local teams adapt innovation features cleanly into routine operations" }
+      ],
+      "whereUsedToday": [
+        "Shadow GenAI Viral Diffusion Tracking: Explaining why low complexity and high immediate observability drove fastest consumer-to-workplace spillover in tech history.",
+        "Health Service Innovation Scale-Up: Greenhalgh's system-readiness extensions guide multi-hospital adoption of predictive screening tools.",
+        "Internal Developer Platform Evangelism: Empowering respected senior staff engineers as opinion leaders rather than top-down mandates."
+      ],
+      "empiricalHighlights": [
+        "Greenhalgh et al. (2004, Milbank Quarterly): Systematic review across 500+ sources proved 'compatibility with clinical identity' and 'observability' beat raw evidence quality in driving rollout speed.",
+        "Pro-Innovation Bias Critique: Rogers famously warned researchers often assume every innovation deserves adoption—ignoring valid reasons actors reject flawed tools."
+      ],
+      "pitfallsAndLimits": [
+        "Beware Pro-Innovation Bias: Never assume non-adopters ('Laggards') are irrational; resistance frequently protects tacit quality or safety norms.",
+        "Stop Confusing Spread with Impact: S-curve license counts measure diffusion, not whether employees use AI effectively after signing up."
+      ],
       "relatedPapers": [
         {
-          "title": "Task-Technology Fit and Individual Performance",
-          "authors": "Dale L. Goodhue, Ronald L. Thompson (MIS Quarterly)",
+          "title": "Diffusion of Innovations: Core Theoretical Framework for Attribute Perceptions and Adopter Categorization",
+          "authors": "Everett M. Rogers / Innovation Studies Synthesis",
           "year": 1995,
-          "url": "https://doi.org/10.2307/249689"
-        }
-      ]
-    },
-    {
-      "id": "concept-is-success",
-      "name": "Information Systems Success Model (DeLone & McLean)",
-      "origin": "DeLone & McLean (1992, 2003)",
-      "era": "Foundational Classic",
-      "levelOfAnalysis": "System & Organization",
-      "isCoreCanon": true,
-      "isCrossTopic": false,
-      "shortSummary": "Evaluates whether an information system succeeds by linking three quality dimensions—system, information, and service—to user satisfaction and net organizational benefits.",
-      "tags": ["IS Success", "System Quality", "Information Quality", "Net Benefits"],
-      "keyConstructs": [
-        "System Quality",
-        "Information Quality",
-        "Service Quality",
-        "Use & User Satisfaction",
-        "Net Benefits"
-      ],
-      "whatItDoes": "Provides a complete causal scorecard so evaluators do not mistake system uptime or login counts for real organizational value.",
-      "usedToday": "Used to benchmark enterprise data platforms, RAG knowledge bases, and internal AI assistants where answer accuracy (information quality) and support (service quality) determine net ROI.",
-      "memoryHook": "Recall '3 Qualities -> Use/Satisfaction -> Net Benefits': Fast UI + accurate outputs + responsive support = real business impact.",
-      "whenToUseAndLimits": "Ideal for post-implementation IT and AI platform audits. Assumes relatively stable system outputs unless updated for probabilistic AI hallucination rates.",
-      "relatedPapers": [
-        {
-          "title": "Information Systems Success: The Quest for the Dependent Variable",
-          "authors": "William H. DeLone, Ephraim R. McLean (Information Systems Research)",
-          "year": 1992,
-          "url": "https://doi.org/10.1287/isre.3.1.60"
+          "url": "https://doi.org/10.1111/j.1467-6486.2004.00445.x"
         },
         {
-          "title": "The DeLone and McLean Model of Information Systems Success: A Ten-Year Update",
-          "authors": "William H. DeLone, Ephraim R. McLean (Journal of Management Information Systems)",
-          "year": 2003,
-          "url": "https://doi.org/10.1080/07421222.2003.11045748"
+          "title": "Diffusion of Innovations in Service Organizations: Systematic Review and Recommendations",
+          "authors": "Trisha Greenhalgh, Glenn Robert, Fraser Macfarlane, Paul Bate, Olivia Kyriakidou (Milbank Quarterly)",
+          "year": 2004,
+          "url": "https://doi.org/10.1111/j.0887-378x.2004.00325.x"
         }
       ]
     },
     {
-      "id": "concept-effective-use",
-      "name": "Effective Use & Representation Theory",
-      "origin": "Burton-Jones & Grange (2013)",
+      "id": "concept-toe-framework",
+      "groupTitle": "4. Diffusion, Implementation & Institutional Spread",
+      "name": "Technology–Organization–Environment (TOE) Framework",
+      "origin": "Tornatzky & Fleischer (1990)",
       "era": "Foundational Classic",
-      "levelOfAnalysis": "Individual & Workgroup",
+      "levelOfAnalysis": "Organization & Firm",
       "isCoreCanon": true,
       "isCrossTopic": false,
-      "shortSummary": "Distinguishes mere screen-time from 'effective use'—meaning the user faithfully understands what the system represents and acts on it to achieve real goals.",
-      "tags": ["Effective Use", "Representation", "Transparent Interaction", "IS"],
+      "shortSummary": "Evaluates firm-level technology adoption across three lenses: what the tech offers, what the organization can support, and what the external market/regulators demand.",
+      "tags": ["TOE", "Firm Adoption", "Readiness", "Strategy"],
       "keyConstructs": [
-        "Transparent Interaction",
-        "Representational Fidelity",
-        "Informed Action",
-        "Learning & Adaptation"
+        "Technological Context (Readiness & Compatibility)",
+        "Organizational Context (Slack, Size, Leadership)",
+        "Environmental Context (Competition & Regulation)",
+        "Firm Adoption Decision"
       ],
-      "whatItDoes": "Explains why two employees spending the same hours in an analytics or AI tool get vastly different results: effective users verify what the model actually represents instead of blindly copying outputs.",
-      "usedToday": "Used in enterprise BI, clinical decision support, and generative AI literacy programs to measure whether workers verify model assumptions before taking action.",
-      "memoryHook": "Think 'See Through, Verify, Act': Transparent interaction -> Faithful representation -> Informed action.",
-      "whenToUseAndLimits": "Powerful for studying skill gaps and automation bias after adoption. Requires richer behavioral measurement than simple click counts.",
+      "whatItDoes": "Provides a balanced, firm-level checklist explaining why two companies with the exact same software budget achieve totally different adoption outcomes due to internal slack and external regulatory pressure.",
+      "usedToday": "Heavily used in enterprise cloud, ERP, and firm-level AI adoption studies to separate technical readiness from executive sponsorship, data governance, and competitive pressure.",
+      "memoryHook": "Think 'Inside, Outside, and the Tool itself': Tech (capabilities), Org (resources/culture), Environment (rivals/regulators).",
+      "whenToUseAndLimits": "Excellent for firm-level strategy and cross-company comparisons. Too coarse-grained to explain individual worker behavior or micro-level human-AI teaming.",
+      "definitionAndMechanism": [
+        "Three Interactive Enterprise Pillars (1990): Firm-level innovation adoption cannot be reduced to ROI projections; Tech, Internal Org, and External Environment constrain every choice simultaneously.",
+        "Technological Context: Covers both currently deployed legacy tech stacks and accessible external emerging technologies.",
+        "Organizational Context: Measures descriptive slack resources, formalization, top management championship, and cross-unit linking structures.",
+        "Environmental Context: Captures competitive rivalry intensity, vendor ecosystem maturity, and binding government regulation (e.g., privacy or safety mandates)."
+      ],
+      "architectureFlow": [
+        { "stage": "1. Technological Context", "detail": "Assess legacy API integration readiness, data quality, and relative advantage" },
+        { "stage": "2. Organizational Context", "detail": "Audit leadership commitment, slack engineering budget, and governance roles" },
+        { "stage": "3. Environmental Context", "detail": "Evaluate rival urgency, regulatory rules (EU AI Act), and cloud vendor ecosystem" },
+        { "stage": "4. Firm Adoption & Assimilation", "detail": "Joint alignment determines whether pilots stall or scale enterprise-wide" }
+      ],
+      "whereUsedToday": [
+        "SME vs. Enterprise AI Readiness Benchmarks: Explaining why regulatory complexity (E) and talent slack (O) block mid-market adoption despite accessible APIs (T).",
+        "Cross-Industry Survey & fsQCA Configurations: Testing combinations of TOE conditions predicting cloud, MLOps, or agentic workflow deployment.",
+        "Executive Steering Committee Audits: Structuring quarterly readiness scorecards before funding multi-million infrastructure investments."
+      ],
+      "empiricalHighlights": [
+        "Empirical Meta-Pattern: Across hundreds of firm-level IS studies, Top Management Support (O) and Competitive Pressure (E) consistently show strongest interactive leverage.",
+        "Recent AI Extension: Scholars pair TOE with Resource-Based View (RBV) variables to link adoption directly to financial performance."
+      ],
+      "pitfallsAndLimits": [
+        "Generic Taxonomy Trap: TOE lists broad buckets rather than fixed constructs—researchers must operationalize context-specific indicators cleanly.",
+        "Do Not Test Individuals with TOE: TOE models firm/business-unit decisions; use UTAUT, TTF, or Practice Lens for individual employee studies."
+      ],
       "relatedPapers": [
         {
-          "title": "From Use to Effective Use: A Representation Theory Perspective",
-          "authors": "Andrew Burton-Jones, Camille Grange (Information Systems Research)",
-          "year": 2013,
-          "url": "https://doi.org/10.1287/isre.2013.0487"
+          "title": "The Processes of Technological Innovation: Technological, Organizational, and Environmental (TOE) Framework",
+          "authors": "Louis G. Tornatzky, Mitchell Fleischer (Lexington Books / Research Policy Review)",
+          "year": 1990,
+          "url": "https://doi.org/10.1016/0048-7333(91)90042-4"
+        },
+        {
+          "title": "What Drives Firm-Level AI Adoption? Evidence from Startups",
+          "authors": "James Bessen, Stephen Impink, Lydia Reichensperger, Robert Seamans (Research Policy)",
+          "year": 2023,
+          "url": "https://doi.org/10.1016/j.respol.2022.104612"
         }
       ]
     },
     {
       "id": "concept-cfir-reaim",
+      "groupTitle": "4. Diffusion, Implementation & Institutional Spread",
       "name": "Implementation Frameworks (CFIR 2.0 & RE-AIM)",
       "origin": "Damschroder et al. (2009, 2022); Glasgow et al. (1999)",
       "era": "Modern Implementation",
@@ -325,15 +573,41 @@
       "shortSummary": "Structured playbooks for translating validated innovations into real-world settings by auditing inner/outer context (CFIR 2.0) and reach/maintenance (RE-AIM).",
       "tags": ["CFIR 2.0", "RE-AIM", "Implementation Science", "Scale-Up"],
       "keyConstructs": [
-        "Innovation Characteristics",
+        "Innovation Domain (Evidence & Adaptability)",
         "Outer & Inner Setting (CFIR 2.0)",
         "Individuals & Implementation Process",
-        "Reach, Effectiveness, Adoption, Implementation, Maintenance (RE-AIM)"
+        "Reach, Effectiveness, Adoption (RE-AIM)",
+        "Implementation Fidelity & Maintenance"
       ],
       "whatItDoes": "Closes the 'pilot-to-production' valley of death by giving teams a rigorous taxonomy of organizational barriers, workflow fit, and long-term sustainability metrics.",
       "usedToday": "The gold-standard implementation science frameworks in digital health, public-sector AI, and multi-site enterprise rollouts.",
       "memoryHook": "Think 'CFIR explains WHY it stuck or stalled; RE-AIM scores HOW FAR and HOW LONG it lasted.'",
       "whenToUseAndLimits": "Best for multi-site rollouts and regulated deployments. Can feel heavy if applied to rapid early-stage software prototypes.",
+      "definitionAndMechanism": [
+        "Deterministic Barrier Taxonomy (CFIR 2.0, 2022): Evaluates 48+ updated constructs across Five Domains—Innovation, Outer Setting, Inner Setting, Individuals (Roles/Characteristics), and Implementation Process.",
+        "CFIR 2.0 Recentering: Strengthens focus on equity, patient/recipient voice, critical incidents, and post-implementation sustainability.",
+        "Outcome Planning Matrix (RE-AIM, 1999): Ensures efficacy in controlled labs translates to real-world impact across Reach (% population), Effectiveness, Adoption (sites), Implementation (fidelity), and Maintenance (long-term persistence).",
+        "Natural Pairing: Teams use RE-AIM to track multi-site impact metrics and CFIR 2.0 to diagnose WHY low-performing sites stumbled."
+      ],
+      "architectureFlow": [
+        { "stage": "1. Contextual Barrier Audit (CFIR 2.0)", "detail": "Map Innovation adaptability alongside Outer policy & Inner culture readiness" },
+        { "stage": "2. Tailored Implementation Process", "detail": "Co-design champion workflows, site adaptation, and training checkpoints" },
+        { "stage": "3. Multi-Site Execution (RE-AIM)", "detail": "Measure population Reach, workflow Fidelity, and real-world Effectiveness" },
+        { "stage": "4. Longitudinal Maintenance Check", "detail": "Audit 6–24 month persistence after initial rollout hype fades" }
+      ],
+      "whereUsedToday": [
+        "Clinical AI & Hospital System Rollouts: Auditing why an FDA-cleared diagnostic algorithm achieves 85% adoption at Hub A yet 12% at Rural Clinic B.",
+        "Civic & Educational AI Equity Programs: Tracking whether public-sector digital tools reach underserved populations equitably (RE-AIM).",
+        "Hybrid Process Evaluations: Standard methodology in NIH, NSF, and health-informatics multi-site RCT protocols."
+      ],
+      "empiricalHighlights": [
+        "Damschroder et al. (2022, Implementation Science): Synthesized user feedback across 300+ field studies to refine Inner/Outer boundary equity determinants.",
+        "RE-AIM Legacy: Proved interventions boasting high clinical Efficacy frequently deliver weak public impact when Adoption and Maintenance dimensions are ignored."
+      ],
+      "pitfallsAndLimits": [
+        "Construct Overload: Never measure all 48 CFIR constructs blindly—justify selecting the 8–12 most relevant theoretical barriers.",
+        "Pilot-Tunnel Vision: Stopping evaluation immediately after initial 'Adoption' misses long-run workflow 'Maintenance' decay."
+      ],
       "relatedPapers": [
         {
           "title": "The Updated Consolidated Framework for Implementation Research (CFIR 2.0)",
@@ -357,6 +631,7 @@
     },
     {
       "id": "concept-institutional-isomorphism",
+      "groupTitle": "4. Diffusion, Implementation & Institutional Spread",
       "name": "Institutional Isomorphism (Coercive, Mimetic, Normative)",
       "origin": "DiMaggio & Powell (1983)",
       "era": "Foundational Classic",
@@ -368,12 +643,39 @@
       "keyConstructs": [
         "Coercive Isomorphism (Laws & Mandates)",
         "Mimetic Isomorphism (Copying Peers Under Uncertainty)",
-        "Normative Isomorphism (Professional Standards)"
+        "Normative Isomorphism (Professional Standards)",
+        "Ceremonial Decoupling",
+        "Organizational Field Legitimacy"
       ],
       "whatItDoes": "Reveals why firms rush to adopt AI tools or ethics boards that look identical to competitors'—often creating 'ceremonial adoption' where surface compliance outpaces real workflow change.",
       "usedToday": "Used to analyze corporate AI hype, EU AI Act compliance convergence, and why boards adopt standardized AI governance frameworks during high uncertainty.",
       "memoryHook": "Remember the 3 pressures: 'Forced by rules (Coercive), Copying peers in the fog (Mimetic), Trained by professions (Normative).'",
       "whenToUseAndLimits": "Crucial for understanding macro industry convergence and 'AI washing'. Does not explain internal technical architecture or individual task performance.",
+      "definitionAndMechanism": [
+        "Shift from Competitive Efficiency to Legitimacy: Once an organizational field matures, structural resemblance stems from survival legitimacy rather than technical efficiency.",
+        "Coercive Pressure: Formal laws, EU AI Act mandates, procurement clauses, and investor ESG checklists forcing uniform compliance disclosures.",
+        "Mimetic Pressure: When technologies like generative AI feel blurry and risky, executives imitate visible industry leaders to avoid boardroom blame.",
+        "Normative Pressure & Decoupling: Shared university curricula, audit certifications, and CISO playbooks standardize practices—sometimes leaving daily operations loosely 'decoupled' from official policies."
+      ],
+      "architectureFlow": [
+        { "stage": "1. Field Uncertainty & Institutional Forces", "detail": "Laws (Coercive), Peer Hype (Mimetic), & Certifications (Normative) exert field pressure" },
+        { "stage": "2. Organizational Legitimacy Drive", "detail": "Leadership adopts visible AI policies, tools, or governance boards for external signaling" },
+        { "stage": "3. Structural Convergence", "detail": "Competing organizations converge rapidly toward identical templates & org charts" },
+        { "stage": "4. Substantive Integration vs. Decoupling", "detail": "Actual operations either adapt deeply OR remain symbolic compliance theater" }
+      ],
+      "whereUsedToday": [
+        "Diagnosing Corporate 'AI Washing' & 'Safetywashing': Explaining why boards announce Responsible AI Principles faster than engineering red-team budgets.",
+        "EU AI Act & ISO/IEC 42001 Global Harmonization: Tracing how multinational procurement rules trigger coercive worldwide compliance convergence.",
+        "FOMO Enterprise Copilot Procurement: Studying waves of rushed generative AI enterprise seat licenses signed ahead of clear productivity ROI."
+      ],
+      "empiricalHighlights": [
+        "DiMaggio & Powell (1983, ASR): Foundation stone of neo-institutional sociology (>75,000 citations) proving structural homogenization rises under technical ambiguity.",
+        "Safetywashing Parallels: Contemporary AI audit studies confirm superficial benchmark signaling mirrors institutional ceremonial decoupling."
+      ],
+      "pitfallsAndLimits": [
+        "Separate Rhetoric from Production Logs: Institutional analysis requires checking whether formal adoption actually altered internal resource allocation or remained symbolic.",
+        "Underplays Entrepreneurial Agency: Field challengers occasionally break isomorphism intentionally to forge differentiated strategic capabilities."
+      ],
       "relatedPapers": [
         {
           "title": "The Iron Cage Revisited: Institutional Isomorphism and Collective Rationality in Organizational Fields",

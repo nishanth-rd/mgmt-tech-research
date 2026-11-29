@@ -20,6 +20,7 @@ The application separates the static user interface from content data to optimiz
 * `data/topics/adoption.json` - Technology & AI Adoption in Organizations and Workplaces.
 * `data/topics/frameworks.json` - Socio-Technical & Diffusion Evaluation Frameworks.
 * `data/topics/systems-innovation.json` - Bridging Engineering Systems Design, Management & Innovation.
+* `data/topics/human-ai.json` - Human-AI: Strategic Organizing, Management & Technology.
 * `data/topics/agentic-organizing.json` - Agentic AI & Multi-Agent Organizing.
 * `data/topics/ai-governance.json` - AI Governance, Regulation & Socio-Technical Assurance.
 * `data/topics/research-tools.json` - Academic & GenAI Research Tools across all five domains.
@@ -38,6 +39,7 @@ When requested to add or update research records, execute these steps in a singl
 * Workplace / AI Adoption / Deskilling / Productivity $\rightarrow$ `data/topics/adoption.json`
 * Formal Models / TAM / UTAUT / STS / TOE / CFIR $\rightarrow$ `data/topics/frameworks.json`
 * Systems Design / Conway's Law / Modularity / Compute & Platform Strategy $\rightarrow$ `data/topics/systems-innovation.json`
+* Strategic Human-AI Decision Rights / Complementarity / Situated AI $\rightarrow$ `data/topics/human-ai.json`
 * Agentic AI / Multi-Agent Coordination / Delegation / Context Architecture $\rightarrow$ `data/topics/agentic-organizing.json`
 * AI Governance / EU AI Act / Auditing / Safety Assurance $\rightarrow$ `data/topics/ai-governance.json`
 * Active Academic & GenAI Research Tools $\rightarrow$ `data/topics/research-tools.json`

@@ -11,7 +11,7 @@ const path = require('path');
 
 const ROOT_DIR = __dirname;
 const DATA_DIR = path.join(ROOT_DIR, 'data');
-const EXPECTED_TABS = ['adoption', 'frameworks', 'systems-innovation', 'agentic-organizing', 'ai-governance'];
+const EXPECTED_TABS = ['adoption', 'frameworks', 'systems-innovation', 'human-ai', 'agentic-organizing', 'ai-governance'];
 
 console.log('🔍 Running Strategic Technology Management & Adaptation Guardrails (Nordic Forest Edition)...\n');
 
@@ -172,6 +172,36 @@ function validateTopicRelevance(rel, context) {
       error(`${context} topicRelevance missing or too short field "${field}"`);
     }
   });
+  validateFivePointGroups(rel.groups, `${context} topicRelevance.groups`, 4);
+}
+
+// Helper: Validate Multi-Group 5-Point Synthesis Sections (Macro Trends & Topic Relevance)
+function validateFivePointGroups(groups, context, minGroups = 3) {
+  if (!Array.isArray(groups) || groups.length < minGroups) {
+    error(`${context} must contain at least ${minGroups} thematic groups (5 points per group) for vertical scroll depth`);
+    return;
+  }
+  groups.forEach((grp, idx) => {
+    if (!grp.groupTitle || typeof grp.groupTitle !== 'string' || grp.groupTitle.trim().length < 5) {
+      error(`${context}[${idx}] missing valid groupTitle`);
+    }
+    if (!Array.isArray(grp.points) || grp.points.length !== 5) {
+      error(`${context}[${idx}] (${grp.groupTitle || 'unnamed'}) must contain exactly 5 points, found ${Array.isArray(grp.points) ? grp.points.length : 0}`);
+    }
+  });
+}
+
+// Helper: Validate Vertical Architecture Stages
+function validateArchitectureStages(stages, context) {
+  if (!Array.isArray(stages) || stages.length < 3) {
+    error(`${context} must contain at least 3 vertical architectureFlow steps`);
+    return;
+  }
+  stages.forEach((st, idx) => {
+    if (!st.stage || !st.detail || typeof st.stage !== 'string' || typeof st.detail !== 'string') {
+      error(`${context}[${idx}] must contain valid stage and detail strings`);
+    }
+  });
 }
 
 // 5. Validate Domain Data Files in data/topics/
@@ -217,6 +247,7 @@ EXPECTED_TABS.forEach(tabId => {
     if (!mt.disclaimer || !mt.disclaimer.includes('AI-Generated')) {
       error(`data/topics/${fileName} macroTrends missing required AI disclaimer text`);
     }
+    validateFivePointGroups(mt.groups, `data/topics/${fileName} macroTrends.groups`, 4);
   }
 
   // Topic Relevance Today Check
@@ -277,6 +308,20 @@ EXPECTED_TABS.forEach(tabId => {
       error(`${prefix}: summaryPoints must contain at least 3 bullet points`);
     }
 
+    if (!item.modalGroups || typeof item.modalGroups !== 'object') {
+      error(`${prefix}: missing modalGroups structured popup object`);
+    } else {
+      const mg = item.modalGroups;
+      if (!Array.isArray(mg.objective) || mg.objective.length === 0) error(`${prefix}: modalGroups.objective missing`);
+      if (!Array.isArray(mg.outcomes) || mg.outcomes.length === 0) error(`${prefix}: modalGroups.outcomes missing`);
+      if (!Array.isArray(mg.importantConcepts) || mg.importantConcepts.length === 0) error(`${prefix}: modalGroups.importantConcepts missing`);
+      if (!Array.isArray(mg.futureScope) || mg.futureScope.length === 0) error(`${prefix}: modalGroups.futureScope missing`);
+      if (!mg.whyImportant || typeof mg.whyImportant !== 'string' || mg.whyImportant.trim().length < 15) {
+        error(`${prefix}: modalGroups.whyImportant missing or too short`);
+      }
+      validateArchitectureStages(mg.architectureFlow, `${prefix}.modalGroups.architectureFlow`);
+    }
+
     // Peer-Reviewed vs Non-Peer-Reviewed Validation
     if (typeof item.isPeerReviewed !== 'boolean') {
       error(`${prefix}: missing boolean property isPeerReviewed`);
@@ -321,8 +366,11 @@ if (!fs.existsSync(toolsFilePath)) {
     }
     if (!toolsData.macroTrends || !toolsData.macroTrends.title || !Array.isArray(toolsData.macroTrends.points) || toolsData.macroTrends.points.length === 0) {
       error('data/topics/research-tools.json missing complete macroTrends object');
-    } else if (!toolsData.macroTrends.disclaimer || !toolsData.macroTrends.disclaimer.includes('AI-Generated')) {
-      error('data/topics/research-tools.json macroTrends missing required AI disclaimer text');
+    } else {
+      if (!toolsData.macroTrends.disclaimer || !toolsData.macroTrends.disclaimer.includes('AI-Generated')) {
+        error('data/topics/research-tools.json macroTrends missing required AI disclaimer text');
+      }
+      validateFivePointGroups(toolsData.macroTrends.groups, 'data/topics/research-tools.json macroTrends.groups', 4);
     }
 
     validateTopicRelevance(toolsData.topicRelevance, 'data/topics/research-tools.json');
@@ -373,6 +421,17 @@ if (!fs.existsSync(toolsFilePath)) {
           error(`${prefix}: missing or too short field "${field}"`);
         }
       });
+      if (!tool.modalGroups || typeof tool.modalGroups !== 'object') {
+        error(`${prefix}: missing modalGroups structured popup object`);
+      } else {
+        const mg = tool.modalGroups;
+        ['whyUsedPoints', 'whereItHelpsPoints', 'topicLeveragePoints', 'limitationsAndFuture'].forEach(f => {
+          if (!Array.isArray(mg[f]) || mg[f].length === 0) {
+            error(`${prefix}: modalGroups.${f} missing`);
+          }
+        });
+        validateArchitectureStages(mg.workflowArchitecture, `${prefix}.modalGroups.workflowArchitecture`);
+      }
     });
 
     const genAiCount = tools.filter(t => t.isGenAI).length;
@@ -430,11 +489,18 @@ EXPECTED_LEARNING_FILES.forEach(({ id: tabId, minCount }) => {
       globalIds.add(c.id);
     }
 
-    ['name', 'origin', 'era', 'levelOfAnalysis', 'shortSummary', 'whatItDoes', 'usedToday', 'memoryHook', 'whenToUseAndLimits'].forEach(field => {
+    ['name', 'groupTitle', 'origin', 'era', 'levelOfAnalysis', 'shortSummary', 'whatItDoes', 'usedToday', 'memoryHook', 'whenToUseAndLimits'].forEach(field => {
       if (!c[field] || typeof c[field] !== 'string' || c[field].trim().length < 4) {
         error(`${prefix}: missing or too short field "${field}"`);
       }
     });
+
+    ['definitionAndMechanism', 'whereUsedToday', 'empiricalHighlights', 'pitfallsAndLimits'].forEach(arrField => {
+      if (!Array.isArray(c[arrField]) || c[arrField].length === 0) {
+        error(`${prefix}: missing vertical scroll array "${arrField}"`);
+      }
+    });
+    validateArchitectureStages(c.architectureFlow, `${prefix}.architectureFlow`);
 
     if (!Array.isArray(c.tags) || c.tags.length === 0) {
       error(`${prefix}: missing tags array`);

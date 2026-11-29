@@ -32,6 +32,7 @@ const TABS = {
   adoption: { file: './data/topics/adoption.json' },
   frameworks: { file: './data/topics/frameworks.json' },
   'systems-innovation': { file: './data/topics/systems-innovation.json' },
+  'human-ai': { file: './data/topics/human-ai.json' },
   'agentic-organizing': { file: './data/topics/agentic-organizing.json' },
   'ai-governance': { file: './data/topics/ai-governance.json' },
   'research-tools': { file: './data/topics/research-tools.json' }
@@ -170,8 +171,7 @@ async function loadTab(tabId) {
     }
 
     const items = cache[tabId].papers || [];
-    const availableYears = [...new Set(items.map(p => p.year))].sort((a, b) => b - a);
-    selectedYear = availableYears.length > 0 ? String(availableYears[0]) : 'all';
+    selectedYear = 'all';
 
     renderYearPills();
     renderCurrentTab();
@@ -292,15 +292,23 @@ function renderCurrentTab() {
       return false;
     }
     if (!currentSearch) return true;
-    const matchTitle = p.title.toLowerCase().includes(currentSearch);
-    const matchTeaser = p.teaser.toLowerCase().includes(currentSearch);
-    const matchTags = p.tags.some(t => t.toLowerCase().includes(currentSearch));
-    const matchAuthors = p.authors.toLowerCase().includes(currentSearch);
-    const matchYear = String(p.year).includes(currentSearch);
-    const matchLevel = (p.levelOfAnalysis || '').toLowerCase().includes(currentSearch);
-    const matchType = (p.publicationType || '').toLowerCase().includes(currentSearch);
-    const matchPoints = (p.summaryPoints || []).some(pt => pt.toLowerCase().includes(currentSearch));
-    return matchTitle || matchTeaser || matchTags || matchAuthors || matchYear || matchLevel || matchType || matchPoints;
+    const mg = p.modalGroups || {};
+    const haystack = [
+      p.title,
+      p.teaser,
+      ...(p.tags || []),
+      p.authors || '',
+      String(p.year),
+      p.levelOfAnalysis || '',
+      p.publicationType || '',
+      ...(p.summaryPoints || []),
+      ...(mg.objective || []),
+      ...(mg.outcomes || []),
+      ...(mg.importantConcepts || []),
+      ...(mg.futureScope || []),
+      mg.whyImportant || ''
+    ].join(' ').toLowerCase();
+    return haystack.includes(currentSearch);
   });
 
   if (filteredPapers.length === 0) {
@@ -311,24 +319,17 @@ function renderCurrentTab() {
   }
 
   const years = [...new Set(filteredPapers.map(p => p.year))].sort((a, b) => b - a);
+  const forceExpanded = currentSearch.length > 0;
 
-  years.forEach(year => {
+  years.forEach((year, idx) => {
     const yearPapers = filteredPapers.filter(p => p.year === year);
-    html += `
-      <section class="year-section" id="year-${year}">
-        <h3 class="year-heading">
-          <span>${year} Research & Industry Milestones</span>
-          <span class="year-count-badge">${yearPapers.length}</span>
-        </h3>
-        <div class="articles-stack">
-          ${yearPapers.map(paper => renderArticleTile(paper)).join('')}
-        </div>
-      </section>
-    `;
+    const innerHtml = `<div class="articles-stack">${yearPapers.map(paper => renderArticleTile(paper)).join('')}</div>`;
+    html += renderCollapsibleSection(`year-${year}`, `${year} Research & Industry Milestones`, yearPapers.length, innerHtml, idx, forceExpanded);
   });
 
   contentContainer.innerHTML = html;
   attachCardListeners(data);
+  attachCollapsibleListeners();
 }
 
 // Render Macro Trends Card
@@ -479,22 +480,53 @@ function renderToolsTab(data) {
     });
   }
 
-  sections.forEach(sec => {
-    html += `
-      <section class="year-section">
-        <h3 class="year-heading">
-          <span>${escapeHtml(sec.heading)}</span>
-          <span class="year-count-badge">${sec.items.length}</span>
-        </h3>
-        <div class="articles-stack">
-          ${sec.items.map(tool => renderToolTile(tool)).join('')}
-        </div>
-      </section>
-    `;
+  const forceExpanded = currentSearch.length > 0;
+  sections.forEach((sec, idx) => {
+    const innerHtml = `<div class="articles-stack">${sec.items.map(tool => renderToolTile(tool)).join('')}</div>`;
+    html += renderCollapsibleSection(`tool-group-${idx}`, sec.heading, sec.items.length, innerHtml, idx, forceExpanded);
   });
 
   contentContainer.innerHTML = html;
   attachCardListeners(data);
+  attachCollapsibleListeners();
+}
+
+// Shared Collapsible Group Builder (First 3 groups expanded, 4th+ collapsed by default)
+function renderCollapsibleSection(sectionId, title, count, innerHtml, groupIndex, forceExpanded = false) {
+  const isCollapsed = !forceExpanded && groupIndex >= 3;
+  const chevron = isCollapsed ? '▸' : '▾';
+  const hintText = isCollapsed ? 'Expand group' : 'Collapse group';
+  return `
+    <section class="year-section" id="${escapeHtml(sectionId)}">
+      <button class="group-header-btn" type="button" aria-expanded="${!isCollapsed}" data-group-target="${escapeHtml(sectionId)}-body" data-group-count="${count}">
+        <span class="group-header-left">
+          <span class="group-chevron">${chevron}</span>
+          <span class="group-header-title">${escapeHtml(title)}</span>
+          <span class="year-count-badge">${count}</span>
+        </span>
+        <span class="group-toggle-hint">${hintText}</span>
+      </button>
+      <div class="group-body ${isCollapsed ? 'collapsed' : ''}" id="${escapeHtml(sectionId)}-body">
+        ${innerHtml}
+      </div>
+    </section>
+  `;
+}
+
+function attachCollapsibleListeners() {
+  contentContainer.querySelectorAll('.group-header-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const targetId = btn.getAttribute('data-group-target');
+      const body = document.getElementById(targetId);
+      if (!body) return;
+      const nowCollapsed = body.classList.toggle('collapsed');
+      btn.setAttribute('aria-expanded', String(!nowCollapsed));
+      const chev = btn.querySelector('.group-chevron');
+      const hint = btn.querySelector('.group-toggle-hint');
+      if (chev) chev.textContent = nowCollapsed ? '▸' : '▾';
+      if (hint) hint.textContent = nowCollapsed ? 'Expand group' : 'Collapse group';
+    });
+  });
 }
 
 // Render Individual Research Tool Tile
@@ -563,27 +595,85 @@ function attachCardListeners(data) {
   });
 }
 
-// Open Macro Trends Modal
+// Helper: Format label: detail list item
+function formatLabeledPointHtml(pt) {
+  const idx = pt.indexOf(': ');
+  if (idx > 0 && idx < 65) {
+    return `<li class="modal-group-item"><strong>${escapeHtml(pt.slice(0, idx))}:</strong> ${escapeHtml(pt.slice(idx + 2))}</li>`;
+  }
+  return `<li class="modal-group-item">${escapeHtml(pt)}</li>`;
+}
+
+// Helper: Render a Group Card in Modal
+function renderModalGroupCard(title, points, badgeLabel = '', accentClass = 'accent-green') {
+  const badge = badgeLabel ? `<span class="modal-group-badge">${escapeHtml(badgeLabel)}</span>` : '';
+  return `
+    <div class="modal-group-card ${accentClass}">
+      <div class="modal-group-title">
+        <span>${escapeHtml(title)}</span>
+        ${badge}
+      </div>
+      <ul class="modal-group-list">
+        ${(points || []).map(pt => formatLabeledPointHtml(pt)).join('')}
+      </ul>
+    </div>
+  `;
+}
+
+// Helper: Render Vertical Textual Architecture Diagram (Zero Horizontal Scroll)
+function renderVerticalArchDiagram(title, stages) {
+  if (!Array.isArray(stages) || stages.length === 0) return '';
+  const nodesHtml = stages.map((st, idx) => {
+    const arrow = idx < stages.length - 1 ? '<div class="arch-arrow" aria-hidden="true">&darr;</div>' : '';
+    return `
+      <div class="arch-node">
+        <div class="arch-node-stage">${escapeHtml(st.stage)}</div>
+        <div class="arch-node-detail">${escapeHtml(st.detail)}</div>
+      </div>
+      ${arrow}
+    `;
+  }).join('');
+
+  return `
+    <div class="modal-group-card accent-green">
+      <div class="modal-group-title">
+        <span>${escapeHtml(title)}</span>
+        <span class="modal-group-badge">Vertical Architecture Flow</span>
+      </div>
+      <div class="vertical-arch-diagram">${nodesHtml}</div>
+    </div>
+  `;
+}
+
+// Open Macro Trends Modal (Grouped 5-point sections, vertical scroll)
 function openMacroTrendsModal(trends) {
   resetModalContainers();
   modalTitle.textContent = trends.title;
   modalMeta.textContent = `Horizon: ${trends.timeframe}`;
-  
+
   modalWarningBox.classList.remove('genai-advantage-box');
   modalWarningBox.style.display = 'block';
   modalWarningBox.textContent = trends.disclaimer;
 
-  modalPointsList.className = 'modal-points-list';
-  modalPointsList.innerHTML = trends.points.map(pt => `
-    <li class="modal-point-item">${escapeHtml(pt)}</li>
-  `).join('');
+  if (Array.isArray(trends.groups) && trends.groups.length > 0 && modalLearningBody) {
+    modalPointsList.style.display = 'none';
+    modalLearningBody.innerHTML = trends.groups.map(grp =>
+      renderModalGroupCard(grp.groupTitle, grp.points, `${(grp.points || []).length} Key Shifts`, 'accent-green')
+    ).join('');
+    modalLearningBody.style.display = 'flex';
+  } else {
+    modalPointsList.className = 'modal-points-list';
+    modalPointsList.innerHTML = (trends.points || []).map(pt => `
+      <li class="modal-point-item">${escapeHtml(pt)}</li>
+    `).join('');
+  }
 
   modalPaperLink.style.display = 'none';
   if (modalFooter) modalFooter.style.display = 'none';
   modalOverlay.classList.add('active');
 }
 
-// Open Topic Relevance Today Modal
+// Open Topic Relevance Today Modal (Grouped 5-point sections, zero horizontal scroll)
 function openRelevanceModal(rel) {
   resetModalContainers();
   modalTitle.textContent = rel.title;
@@ -593,28 +683,37 @@ function openRelevanceModal(rel) {
   modalWarningBox.style.display = 'block';
   modalWarningBox.textContent = `🕒 Time-Server Verified Assessment (${rel.verifiedDate}): ${rel.verdict}`;
 
-  const qaItems = [
-    { q: 'Is This Topic Worth Looking Into?', a: rel.worthLookingInto },
-    { q: 'What Are the Publishing Trends?', a: rel.publishingTrends },
-    { q: 'Who Are the Top / Leading Researchers?', a: rel.topResearchers },
-    { q: 'What Is the Future Trend of This Topic?', a: rel.futureTrend },
-    { q: 'Does This Topic Remain Relevant for Researchers to Pursue (and Caveats)?', a: rel.researcherRelevance },
-    { q: 'What Are the Most Potential / Critical / Core Outcomes?', a: rel.coreOutcomes }
-  ];
+  if (Array.isArray(rel.groups) && rel.groups.length > 0 && modalLearningBody) {
+    modalPointsList.style.display = 'none';
+    modalLearningBody.innerHTML = rel.groups.map(grp =>
+      renderModalGroupCard(grp.groupTitle, grp.points, `${(grp.points || []).length} Insights`, 'accent-amber')
+    ).join('');
+    modalLearningBody.style.display = 'flex';
+  } else {
+    const qaItems = [
+      { q: 'Is This Topic Worth Looking Into?', a: rel.worthLookingInto },
+      { q: 'What Are the Publishing Trends?', a: rel.publishingTrends },
+      { q: 'Who Are the Top / Leading Researchers?', a: rel.topResearchers },
+      { q: 'What Is the Future Trend of This Topic?', a: rel.futureTrend },
+      { q: 'Does This Topic Remain Relevant for Researchers to Pursue (and Caveats)?', a: rel.researcherRelevance },
+      { q: 'What Are the Most Potential / Critical / Core Outcomes?', a: rel.coreOutcomes }
+    ];
 
-  modalPointsList.className = 'relevance-qa-list';
-  modalPointsList.innerHTML = qaItems.map(item => `
-    <li class="relevance-qa-item">
-      <div class="relevance-qa-label">${escapeHtml(item.q)}</div>
-      <div class="relevance-qa-answer">${escapeHtml(item.a)}</div>
-    </li>
-  `).join('');
+    modalPointsList.className = 'relevance-qa-list';
+    modalPointsList.innerHTML = qaItems.map(item => `
+      <li class="relevance-qa-item">
+        <div class="relevance-qa-label">${escapeHtml(item.q)}</div>
+        <div class="relevance-qa-answer">${escapeHtml(item.a)}</div>
+      </li>
+    `).join('');
+  }
 
   modalPaperLink.style.display = 'none';
+  if (modalFooter) modalFooter.style.display = 'none';
   modalOverlay.classList.add('active');
 }
 
-// Open Paper Modal (with Red Warning Box for Non-Peer-Reviewed items)
+// Open Paper Modal (Grouped Quick-Read Sections + Vertical Architecture Flow)
 function openPaperModal(item) {
   resetModalContainers();
   modalTitle.textContent = item.title;
@@ -628,14 +727,38 @@ function openPaperModal(item) {
     modalWarningBox.style.display = 'none';
   }
 
-  modalPointsList.className = 'modal-points-list';
-  modalPointsList.innerHTML = item.summaryPoints.map(pt => {
-    const parts = pt.split(': ');
-    if (parts.length > 1) {
-      return `<li class="modal-point-item"><strong>${escapeHtml(parts[0])}:</strong> ${escapeHtml(parts.slice(1).join(': '))}</li>`;
-    }
-    return `<li class="modal-point-item">${escapeHtml(pt)}</li>`;
-  }).join('');
+  const mg = item.modalGroups;
+  if (mg && modalLearningBody) {
+    modalPointsList.style.display = 'none';
+    const conceptsChips = (mg.importantConcepts || []).map(c => `<span class="construct-pill">${escapeHtml(c)}</span>`).join('');
+    modalLearningBody.innerHTML = `
+      ${renderModalGroupCard('1. Core Objective & Research Question', mg.objective || [], 'Objective', 'accent-green')}
+      ${renderModalGroupCard('2. Key Outcomes & Empirical Findings', mg.outcomes || [], 'Outcomes', 'accent-green')}
+      <div class="modal-group-card accent-amber">
+        <div class="modal-group-title">
+          <span>3. Important Concepts Used</span>
+          <span class="modal-group-badge">${(mg.importantConcepts || []).length} Concepts</span>
+        </div>
+        <div class="learning-constructs-row">${conceptsChips}</div>
+      </div>
+      ${renderVerticalArchDiagram('4. Core Architecture & Research Design', mg.architectureFlow || [])}
+      ${renderModalGroupCard('5. Future Scope of Research', mg.futureScope || [], 'Research Agenda', 'accent-amber')}
+      <div class="why-important-box">
+        <strong>6. Why Read &amp; Learn This Paper</strong>
+        ${escapeHtml(mg.whyImportant || '')}
+      </div>
+    `;
+    modalLearningBody.style.display = 'flex';
+  } else {
+    modalPointsList.className = 'modal-points-list';
+    modalPointsList.innerHTML = item.summaryPoints.map(pt => {
+      const parts = pt.split(': ');
+      if (parts.length > 1) {
+        return `<li class="modal-point-item"><strong>${escapeHtml(parts[0])}:</strong> ${escapeHtml(parts.slice(1).join(': '))}</li>`;
+      }
+      return `<li class="modal-point-item">${escapeHtml(pt)}</li>`;
+    }).join('');
+  }
 
   if (item.paperUrl) {
     modalPaperLink.style.display = 'inline-flex';
@@ -663,17 +786,29 @@ function openToolModal(tool) {
     modalWarningBox.style.display = 'none';
   }
 
-  const points = [
-    { label: 'Why It Is Used', value: tool.whyUsed },
-    { label: 'Where It Helps', value: tool.whereItHelps },
-    { label: 'Features Connected to the Topic', value: tool.topicFeatures },
-    { label: 'How Researchers Use It', value: tool.howResearchersUse }
-  ];
+  const mg = tool.modalGroups;
+  if (mg && modalLearningBody) {
+    modalPointsList.style.display = 'none';
+    modalLearningBody.innerHTML = `
+      ${renderModalGroupCard('1. Why Researchers Use This Tool & Where It Helps', [...(mg.whyUsedPoints || []), ...(mg.whereItHelpsPoints || [])], 'Core Utility', 'accent-green')}
+      ${renderVerticalArchDiagram('2. Scholarly Workflow Architecture', mg.workflowArchitecture || [])}
+      ${renderModalGroupCard('3. Features & Topic Leverage', mg.topicLeveragePoints || [], 'Domain Fit', 'accent-amber')}
+      ${renderModalGroupCard('4. Methodological Rigor & Guardrails', mg.limitationsAndFuture || [], 'Best Practices', 'accent-amber')}
+    `;
+    modalLearningBody.style.display = 'flex';
+  } else {
+    const points = [
+      { label: 'Why It Is Used', value: tool.whyUsed },
+      { label: 'Where It Helps', value: tool.whereItHelps },
+      { label: 'Features Connected to the Topic', value: tool.topicFeatures },
+      { label: 'How Researchers Use It', value: tool.howResearchersUse }
+    ];
 
-  modalPointsList.className = 'modal-points-list';
-  modalPointsList.innerHTML = points.map(pt => `
-    <li class="modal-point-item"><strong>${escapeHtml(pt.label)}:</strong> ${escapeHtml(pt.value)}</li>
-  `).join('');
+    modalPointsList.className = 'modal-points-list';
+    modalPointsList.innerHTML = points.map(pt => `
+      <li class="modal-point-item"><strong>${escapeHtml(pt.label)}:</strong> ${escapeHtml(pt.value)}</li>
+    `).join('');
+  }
 
   if (tool.toolUrl) {
     modalPaperLink.style.display = 'inline-flex';
@@ -776,6 +911,7 @@ function renderLearningTab() {
       c.name,
       c.origin,
       c.era,
+      c.groupTitle || '',
       c.levelOfAnalysis,
       c.shortSummary,
       c.whatItDoes,
@@ -783,6 +919,10 @@ function renderLearningTab() {
       c.memoryHook,
       ...(c.tags || []),
       ...(c.keyConstructs || []),
+      ...(c.definitionAndMechanism || []),
+      ...(c.whereUsedToday || []),
+      ...(c.empiricalHighlights || []),
+      ...(c.pitfallsAndLimits || []),
       ...(c.relatedPapers || []).map(p => `${p.title} ${p.authors} ${p.year}`)
     ].join(' ').toLowerCase();
     return haystack.includes(currentSearch);
@@ -793,18 +933,19 @@ function renderLearningTab() {
     return;
   }
 
-  const headingTitle = `${topicData.tabTitle} — Sub-Concepts & Quick Reference`;
-  contentContainer.innerHTML = `
-    <section class="year-section">
-      <h3 class="year-heading">
-        <span>${escapeHtml(headingTitle)}</span>
-        <span class="year-count-badge">${filtered.length}</span>
-      </h3>
-      <div class="articles-stack">
-        ${filtered.map(concept => renderConceptTile(concept)).join('')}
-      </div>
-    </section>
-  `;
+  // Group concepts by groupTitle preserving insertion order (>=4 groups -> first 3 expanded, 4th+ collapsed)
+  const groupNames = [...new Set(filtered.map(c => c.groupTitle || `${topicData.tabTitle} — Sub-Concepts`))];
+  const forceExpanded = currentSearch.length > 0;
+  let html = '';
+
+  groupNames.forEach((groupName, idx) => {
+    const groupItems = filtered.filter(c => (c.groupTitle || `${topicData.tabTitle} — Sub-Concepts`) === groupName);
+    const innerHtml = `<div class="articles-stack">${groupItems.map(concept => renderConceptTile(concept)).join('')}</div>`;
+    html += renderCollapsibleSection(`learning-group-${idx}`, groupName, groupItems.length, innerHtml, idx, forceExpanded);
+  });
+
+  contentContainer.innerHTML = html;
+  attachCollapsibleListeners();
 
   contentContainer.querySelectorAll('.concept-tile').forEach(tile => {
     tile.addEventListener('click', () => {
@@ -884,6 +1025,26 @@ function openConceptModal(concept) {
   `).join('');
 
   if (modalLearningBody) {
+    const defGroup = Array.isArray(concept.definitionAndMechanism) && concept.definitionAndMechanism.length > 0
+      ? renderModalGroupCard('1. Core Definition, Theory & How It Works', concept.definitionAndMechanism, 'Core Theory', 'accent-green')
+      : `<div class="learning-section-card"><h4>What This Framework / Concept Does</h4><p>${escapeHtml(concept.whatItDoes)}</p></div>`;
+
+    const archDiagram = Array.isArray(concept.architectureFlow) && concept.architectureFlow.length > 0
+      ? renderVerticalArchDiagram('2. Conceptual Architecture & Structural Flow', concept.architectureFlow)
+      : '';
+
+    const usedGroup = Array.isArray(concept.whereUsedToday) && concept.whereUsedToday.length > 0
+      ? renderModalGroupCard('3. Where It Is Used Today & Organizational Practice', concept.whereUsedToday, 'Active Use', 'accent-green')
+      : `<div class="learning-section-card"><h4>Where It Is Used Today &amp; Practical Use</h4><p>${escapeHtml(concept.usedToday)}</p></div>`;
+
+    const empGroup = Array.isArray(concept.empiricalHighlights) && concept.empiricalHighlights.length > 0
+      ? renderModalGroupCard('4. Empirical Evidence & Landmark Findings', concept.empiricalHighlights, 'Evidence', 'accent-amber')
+      : '';
+
+    const pitfallGroup = Array.isArray(concept.pitfallsAndLimits) && concept.pitfallsAndLimits.length > 0
+      ? renderModalGroupCard('5. When to Use, Pitfalls & Reviewer Traps', concept.pitfallsAndLimits, 'Guardrails', 'accent-amber')
+      : `<div class="learning-section-card"><h4>When to Use &amp; Common Pitfalls</h4><p>${escapeHtml(concept.whenToUseAndLimits)}</p></div>`;
+
     modalLearningBody.innerHTML = `
       <div class="learning-modal-hook">
         <strong>Memory Hook:</strong> ${escapeHtml(concept.memoryHook)}
@@ -894,20 +1055,11 @@ function openConceptModal(concept) {
         <div class="learning-constructs-row">${constructsHtml}</div>
       </div>
 
-      <div class="learning-section-card">
-        <h4>What This Framework / Concept Does</h4>
-        <p>${escapeHtml(concept.whatItDoes)}</p>
-      </div>
-
-      <div class="learning-section-card">
-        <h4>Where It Is Used Today &amp; Practical Use</h4>
-        <p>${escapeHtml(concept.usedToday)}</p>
-      </div>
-
-      <div class="learning-section-card">
-        <h4>When to Use &amp; Common Pitfalls</h4>
-        <p>${escapeHtml(concept.whenToUseAndLimits)}</p>
-      </div>
+      ${defGroup}
+      ${archDiagram}
+      ${usedGroup}
+      ${empGroup}
+      ${pitfallGroup}
 
       <div class="learning-constructs-wrap">
         <div class="learning-section-label">Related Canonical &amp; Recent Papers (Opens in New Tab)</div>

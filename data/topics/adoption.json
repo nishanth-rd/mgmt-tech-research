@@ -9,12 +9,54 @@
       "The Automation-Augmentation Duality: Shift from discrete software tooling to continuous cognitive co-agents reconfigures decision rights, task boundaries, and managerial oversight across knowledge-intensive sectors.",
       "Absorptive Capacity & Cognitive Friction: Empirical evidence demonstrates that uncalibrated model integration triggers organizational deskilling and epistemic opacity unless mitigated by structured institutional learning routines.",
       "Algorithmic Control & Invisible Labor: Emerging workplace surveillance and metric-driven workflow optimization create contested terrains of autonomy, necessitating new frameworks for worker psychological safety and trust calibration."
+    ],
+    "groups": [
+      {
+        "groupTitle": "1. Productivity Dispersion, Jagged Frontiers & Cybernetic Teaming",
+        "points": [
+          "Novice-Expert Skill Compression: Large-scale field trials in customer support and software engineering consistently show generative AI lifts lower-baseline workers by 25–34% while yielding modest direct speedups for top veterans.",
+          "Jagged Technological Frontier Navigation: Algorithmic capabilities vary erratically across superficially similar tasks, elevating worker performance inside the frontier while causing sharp accuracy drops when users blindly trust out-of-frontier outputs.",
+          "Cybernetic Teammates & Silo Bridging: Generative systems increasingly operate as cross-functional team partners, enabling solo specialists to match two-person team quality and bridging R&D-commercial knowledge divides.",
+          "Centaur vs. Cyborg Work Modes: High-performing professionals split either cleanly between human and machine subtasks (Centaur) or weave continuous iterative prompts into live judgment loops (Cyborg).",
+          "Modest Macroeconomic TFP Bounds: Task-based macroeconomic models project cumulative 10-year TFP gains under 1% because context-dependent, non-verifiable organizational routines resist frictionless automation."
+        ]
+      },
+      {
+        "groupTitle": "2. Cognitive Offloading, Deskilling & Talent Pipeline Erosion",
+        "points": [
+          "Automation Complacency Trap: Empirical recruiter experiments prove that ultra-accurate AI induces users to fall asleep at the wheel, degrading edge-case error detection below moderately flawed tools.",
+          "Critical Thinking Reallocation: Survey evidence from knowledge workers indicates higher trust in generative outputs lowers self-reported analytical effort, shifting human cognition from drafting to response stewardship.",
+          "Knowledge Acquisition & Epistemic Atrophy: Junior practitioners who uncritically accept algorithmic recommendations risk bypassing the formative struggle needed to internalize tacit diagnostic judgment.",
+          "Early-Career Pipeline Contraction: High-frequency payroll microdata reveal 13–16% relative employment declines among ages 22–25 in AI-exposed roles, signaling quiet erosion of traditional apprenticeship rungs.",
+          "AI as Instructional Scaffolding: Natural experiments in strategic domains demonstrate that when paired with transparent evaluation benchmarks, superhuman AI accelerates human decision learning under high uncertainty."
+        ]
+      },
+      {
+        "groupTitle": "3. Algorithmic Control, Epistemic Resistance & Invisible Labor",
+        "points": [
+          "The 6Rs Control Architecture: Algorithmic management extends workplace governance through automated Directing (restricting, recommending), Evaluating (recording, rating), and Disciplining (replacing, rewarding).",
+          "Digital Exhaust & Surveillance Asymmetry: Remote collaboration platforms harvest continuous behavioral metadata, rendering employee tempo transparent to leadership while keeping evaluative criteria opaque.",
+          "Epistemic Invisibility of Curation Work: Encapsulating analytics inside black-box pipelines obscures the human data cleaning, contextual framing, and exception handling essential to model reliability.",
+          "Professional Identity & Jurisdictional Pushback: High-status experts in medicine, surgery, and enterprise sales resist opaque models via bypassing, cynical compliance, or re-asserting embodied clinical intuition.",
+          "Contested Algorithmic Legitimacy: Mandated deployments falter when workers lack recourse, voice, or psychological safety to challenge non-deterministic machine ratings."
+        ]
+      },
+      {
+        "groupTitle": "4. Enterprise Architecture, Mutual Learning & Governance Reality",
+        "points": [
+          "Prediction-Judgment Complementarity: As statistical prediction becomes abundant and cheap, organizational value concentrates in human judgment—defining payoff matrices, ethics, and strategic exceptions.",
+          "Proprietary Context Over Raw Compute: Standardized foundation models commoditize baseline technical access, shifting durable firm moats toward proprietary workflow data and embedded institutional context.",
+          "Mutual Human-Machine Learning Loops: Enterprises realizing measurable P&L returns redesign end-to-end processes around bidirectional feedback and psychological safety rather than bolting copilots onto legacy routines.",
+          "Composite AI & TCO Discipline: Production deployments migrate past pilot hype by combining generative models with deterministic business logic while accounting for token, evaluation, and verification overhead.",
+          "Capabilities-Governance Divergence: Rapid enterprise capital inflows and industry model dominance outpace standardized red-teaming, auditability harnesses, and accountable human override protocols."
+        ]
+      }
     ]
   },
   "topicRelevance": {
     "title": "Topic Relevance Today: Technology & AI Adoption in Organizations",
-    "verifiedDate": "2026-11-28",
-    "verifiedUtc": "2026-11-28T07:04:30Z",
+    "verifiedDate": "2026-11-29",
+    "verifiedUtc": "2026-11-29T08:51:42Z",
     "timeServer": "time.cloudflare.com (NTP UDP:123)",
     "verdict": "Anchor pillar of contemporary management scholarship: in late 2026, research has matured from short-term individual speedups toward longitudinal labor-pipeline erosion, cognitive deskilling, and team restructuring.",
     "worthLookingInto": "Yes—vital for organizational theorists, labor economists, and CIOs. While early 2023 studies proved immediate individual task gains, 2025–2026 empirical evidence reveals puzzling aggregate P&L gaps, junior hiring slowdowns, and oversight atrophy.",
@@ -22,7 +64,49 @@
     "topResearchers": "Erik Brynjolfsson, Danielle Li & Lindsey Raymond (workplace productivity & labor 'canaries'); Fabrizio Dell'Acqua, Ethan Mollick & Karim Lakhani (jagged frontier & cybernetic teammates); Daron Acemoglu (macroeconomic task limits); Katherine Kellogg, Paul Leonardi & Sarah Lebovitz (algorithmic control & invisible work); Sebastian Raisch & Sebastian Krakowski (automation-augmentation paradox).",
     "futureTrend": "Transition from single-task randomized trials toward multi-year panel econometrics tracking entry-level talent pipeline contraction, organizational learning traps, and how AI reshapes cross-functional team sizes.",
     "researcherRelevance": "Strongly relevant for management, economics, and HCI scholars. However, avoid running generic 'does ChatGPT speed up writing' surveys (already saturated); high-impact studies isolate downstream quality verification costs, entry-level apprenticeship loss, or multi-month organizational adaptation.",
-    "coreOutcomes": "Causal estimates of novice-expert skill compression; identification of cognitive offloading ('falling asleep at the wheel'); evidence of early-career employment contraction in AI-exposed occupations; and actionable Centaur/Cyborg team designs."
+    "coreOutcomes": "Causal estimates of novice-expert skill compression; identification of cognitive offloading ('falling asleep at the wheel'); evidence of early-career employment contraction in AI-exposed occupations; and actionable Centaur/Cyborg team designs.",
+    "groups": [
+      {
+        "groupTitle": "1. Strategic Worth & 2026 Organizational Inflection",
+        "points": [
+          "From Individual Speedups to Structural Redesign: By late 2026, technology adoption research has moved decisively beyond single-task time savings toward firm-level P&L gaps, team downsizing, and workflow re-engineering.",
+          "Resolution of the Productivity Paradox: Empirical divergence between worker-level speedups and muted firm-wide returns highlights intangible co-investment, verification costs, and legacy process inertia.",
+          "Workforce Demographics & Apprenticeship Risk: Early-career hiring freezes in AI-exposed occupations make adoption strategy an urgent talent-pipeline governance issue for CHROs and COOs.",
+          "Managing the Jagged Frontier at Scale: Organizations now recognize that uncalibrated deployment produces silent quality failures on complex exceptions even as routine throughput climbs.",
+          "Cross-Disciplinary Executive Priority: Findings bridge labor economics, organization theory, HCI ergonomics, and enterprise IT architecture for senior decision-makers."
+        ]
+      },
+      {
+        "groupTitle": "2. Publishing Trends & Leading Scholarly Voices",
+        "points": [
+          "Surge in Flagship Management & Economics Journals: 2025–2026 saw landmark peer-reviewed releases in Organization Science, Management Science, Strategic Management Journal, Economic Policy, and ACM CHI.",
+          "Productivity & Labor Economists: Erik Brynjolfsson, Danielle Li, Lindsey Raymond, Daron Acemoglu, Ajay Agrawal, Avi Goldfarb, and Robert Seamans anchor causal field and macroeconomic modeling.",
+          "Frontier Work & Cybernetic Teaming Scholars: Fabrizio Dell'Acqua, Ethan Mollick, Karim Lakhani, Hila Lifshitz-Assaf, and Raffaella Sadun lead randomized workplace experiments on knowledge work.",
+          "Organization & Ethnographic Theorists: Katherine Kellogg, Paul Leonardi, Sarah Lebovitz, Natalia Levina, Callen Anthony, Samer Faraj, and Stella Pachidi uncover control, resistance, and invisible labor.",
+          "Paradox, Trust & Decision Architects: Sebastian Raisch, Sebastian Krakowski, Phanish Puranam, Georg von Krogh, Ella Glikson, and Anita Williams Woolley formalize hybrid organizing and trust dynamics."
+        ]
+      },
+      {
+        "groupTitle": "3. Researcher Viability & Methodological Pitfalls",
+        "points": [
+          "Saturation of Generic Prompt Surveys: Cross-sectional questionnaires asking whether chatbots speed up drafting face desk rejection unless tied to objective quality audits or organizational mechanisms.",
+          "Need for Downstream Verification Metrics: Rigorous studies track error propagation, rework time, and supervisor review bottlenecks rather than isolated first-draft completion minutes.",
+          "Longitudinal & Multi-Cohort Designs: High-impact work pairs administrative payroll panels or multi-month field deployments to capture learning curves, complacency onset, and junior-senior divergence.",
+          "Separating Hype from Causal Identification: Distinguish credible staggered rollouts, natural experiments, and preregistered RCTs from vendor-sponsored self-report benchmarks.",
+          "Contextualizing Qualitative Mechanisms: Ethnographic precision around epistemic friction, workaround rituals, and status threats remains indispensable for explaining why technically sound tools fail in practice."
+        ]
+      },
+      {
+        "groupTitle": "4. Future Trajectory & Core Practical Outcomes",
+        "points": [
+          "Entry-Level Apprenticeship Redesign: Future studies will test structured mentorship and unassisted practice drills that preserve novice skill formation alongside AI copilots.",
+          "Team Topology Compression: Research increasingly examines how AI shrinks cross-functional team sizes while expanding individual spans of coordination across technical and commercial domains.",
+          "Intentional Cognitive Friction Interfaces: HCI and management scholars are prototyping explainable, contestable interfaces that combat automation complacency and prompt active verification.",
+          "Organizational Learning Traps & Variety Loss: Multi-year panels will measure whether widespread AI adoption homogenizes strategic ideation and narrows long-run firm innovation.",
+          "Actionable Governance Blueprints: Core practical deliverables include Centaur/Cyborg task-routing protocols, human-override thresholds, and proprietary data moat architectures."
+        ]
+      }
+    ]
   },
   "papers": [
     {
@@ -47,7 +131,45 @@
         "Learning Curve Acceleration: Novice workers with AI assistance advanced along the experiential learning curve within two months equivalent to six months of unassisted tenure.",
         "Managerial Implication: AI functions primarily as an organizational capability equalizer rather than an expert amplifier in standardized knowledge workflows."
       ],
-      "isPeerReviewed": true
+      "isPeerReviewed": true,
+      "modalGroups": {
+        "objective": [
+          "Measure the causal impact of deploying a generative AI conversational assistant on real-world enterprise customer support productivity.",
+          "Evaluate how productivity gains and learning trajectories differ across novice versus highly experienced knowledge workers."
+        ],
+        "outcomes": [
+          "Increased resolved customer issues per hour by 14% on average across 5,179 support agents over a staggered enterprise rollout.",
+          "Delivered 34% productivity gains for bottom-quintile novices—compressing six months of tenure learning into two months—with minimal direct gains for top veterans."
+        ],
+        "importantConcepts": [
+          "Tacit Knowledge Codification — Capturing best practices of top performers into real-time prompts for novices",
+          "Skill Compression — Disproportionate capability uplift for lower-tenure workers narrowing performance dispersion",
+          "Staggered Difference-in-Differences — Quasi-experimental causal identification across phased team rollouts"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Staggered Enterprise Rollout",
+            "detail": "Phased deployment of an LLM support assistant across 5,179 customer service agents"
+          },
+          {
+            "stage": "2. Real-Time Prompt Suggestion",
+            "detail": "Model surfaces response drafts and troubleshooting cues distilled from top-agent histories"
+          },
+          {
+            "stage": "3. Heterogeneity Analysis",
+            "detail": "Bottom-quintile workers gain 34% throughput while senior experts experience near-zero lift"
+          },
+          {
+            "stage": "4. Accelerated Learning Curve",
+            "detail": "AI acts as an organizational capability equalizer that speeds novice onboarding and retention"
+          }
+        ],
+        "futureScope": [
+          "Test whether novices trained with AI retain independent troubleshooting fluency when system guidance is unavailable or paused.",
+          "Investigate wage bargaining and promotion shifts when AI redistributes veteran tacit knowledge across the firm."
+        ],
+        "whyImportant": "The foundational real-world field study proving generative AI acts primarily as a capability equalizer for novices rather than a uniform multiplier for experts."
+      }
     },
     {
       "id": "dellacqua-jagged-technological-frontier-2023",
@@ -72,7 +194,45 @@
         "Workforce Heterogeneity: Lower-baseline performers experienced a 43% quality improvement versus a 17% gain for top-tier performers, compressing expert-novice skill dispersion.",
         "Socio-Technical Archetypes: Identifies two distinct user behavioral modes: 'Centaur' divide-and-conquer task allocation versus 'Cyborg' continuous real-time human-machine integration."
       ],
-      "isPeerReviewed": true
+      "isPeerReviewed": true,
+      "modalGroups": {
+        "objective": [
+          "Map how generative AI affects speed, task volume, and solution quality across realistic high-skill management consulting workflows.",
+          "Identify behavioral collaboration patterns and failure modes when professionals operate near the boundary of LLM reliability."
+        ],
+        "outcomes": [
+          "Inside the capability frontier, AI-assisted consultants worked 25.1% faster, completed 12.2% more tasks, and produced 40% higher quality deliverables.",
+          "Outside the frontier on nuanced analytical synthesis, AI users were 19 percentage points less likely to select the correct solution than unassisted peers."
+        ],
+        "importantConcepts": [
+          "Jagged Technological Frontier — Unpredictable boundary where AI excels at one task yet fails at an equally complex neighbor",
+          "Centaur Collaboration — Strategic division of labor cleanly separating human subtasks from AI subtasks",
+          "Cyborg Collaboration — Continuous real-time co-mingling of human judgment and iterative AI prompting"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Randomized Field Design",
+            "detail": "758 management consultants randomly assigned to no-AI, AI-only, or AI-with-training conditions"
+          },
+          {
+            "stage": "2. Dual-Task Benchmark",
+            "detail": "Participants execute 18 creative ideation tasks inside the frontier plus deceptive analytical tasks outside it"
+          },
+          {
+            "stage": "3. Frontier Divergence",
+            "detail": "Massive +40% quality lift inside the frontier contrasts with a -19 percentage point accuracy drop outside it"
+          },
+          {
+            "stage": "4. Behavioral Archetypes",
+            "detail": "Successful users adopt Centaur partitioning or Cyborg iteration while exercising active boundary vigilance"
+          }
+        ],
+        "futureScope": [
+          "Design interface affordances that signal real-time frontier reliability before professionals delegate high-stakes analysis.",
+          "Track how the jagged frontier shifts longitudinally across successive model generations and domain fine-tuning."
+        ],
+        "whyImportant": "Essential reading that coined the Jagged Frontier, Centaur, and Cyborg concepts, demonstrating why blind trust outside AI boundaries actively degrades expert accuracy."
+      }
     },
     {
       "id": "noy-zhang-productivity-generative-ai-2023",
@@ -96,7 +256,45 @@
         "Subjective Well-Being: Participants reported marked increases in task satisfaction and job self-efficacy alongside reduced cognitive exhaustion during synthesis tasks.",
         "Economic Takeaway: Demonstrates rapid technological substitution for low-level cognitive synthesis and text generation without harming qualitative coherence."
       ],
-      "isPeerReviewed": true
+      "isPeerReviewed": true,
+      "modalGroups": {
+        "objective": [
+          "Quantify causal productivity, output quality, and time-allocation shifts from generative AI across realistic mid-level professional writing tasks.",
+          "Assess whether conversational AI widens or compresses skill inequality among college-educated knowledge workers."
+        ],
+        "outcomes": [
+          "Reduced task completion time by 40% (27 to 17 minutes) while raising blinded evaluator quality scores by 0.45 standard deviations.",
+          "Substantially compressed performance dispersion by lifting lower-scoring writers while shifting effort from drafting to editing and evaluation."
+        ],
+        "importantConcepts": [
+          "Task Time Reallocation — Shifting human labor from initial text drafting toward framing and critical editing",
+          "Quality-Speed Twin Gain — Simultaneous reduction in completion duration and elevation of external quality ratings",
+          "Inequality Compression — Narrowing performance gaps between weaker and stronger baseline professionals"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Preregistered RCT Setup",
+            "detail": "453 professionals across HR, marketing, and analysis complete occupation-specific writing tasks"
+          },
+          {
+            "stage": "2. Treatment Exposure",
+            "detail": "Half receive access to conversational LLM tools for their second writing assignment"
+          },
+          {
+            "stage": "3. Blinded Expert Grading",
+            "detail": "Domain evaluators score outputs on quality alongside telemetry of drafting versus editing time"
+          },
+          {
+            "stage": "4. Labor Restructuring",
+            "detail": "40% faster delivery, +0.45 SD quality gain, and higher job self-efficacy among treated workers"
+          }
+        ],
+        "futureScope": [
+          "Examine whether sustained multi-month reliance alters organizational writing norms and stylistic homogenization.",
+          "Measure downstream reader trust and persuasion penalties when audiences detect AI-assisted corporate prose."
+        ],
+        "whyImportant": "The landmark Science randomized trial establishing causal proof that generative AI simultaneously accelerates professional writing and compresses baseline skill gaps."
+      }
     },
     {
       "id": "raisch-krakowski-automation-augmentation-paradox-2021",
@@ -120,7 +318,45 @@
         "Structural Integration: Advises organizational architects to establish ambivalent organizational designs that maintain structural separation while orchestrating contextual synthesis.",
         "Governance Takeaway: Sustainable enterprise AI strategy requires balancing both poles of the paradox rather than optimizing unilaterally for near-term labor displacement."
       ],
-      "isPeerReviewed": true
+      "isPeerReviewed": true,
+      "modalGroups": {
+        "objective": [
+          "Challenge the prevailing management assumption that firms must choose between AI automation (substitution) and human augmentation.",
+          "Formulate a paradox-theory model explaining how automation and augmentation co-evolve cyclically inside organizations."
+        ],
+        "outcomes": [
+          "Demonstrates that automating routine cognitive tasks generates higher-order interpretive exceptions that intensify demand for human judgment.",
+          "Shows that prioritizing either pole unilaterally traps organizations in short-term efficiency myopia or unscaled artisanal experimentation."
+        ],
+        "importantConcepts": [
+          "Automation-Augmentation Paradox — Interdependent tension where machine substitution and human enhancement reinforce one another",
+          "Cyclical Co-Evolution — Iterative loop from machine codification to new human exploration and back again",
+          "Ambivalent Org Design — Structural balance combining automated execution cores with flexible human interpretive oversight"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Critique Binary Framing",
+            "detail": "Expose limits of treating automation and augmentation as mutually exclusive strategic paths"
+          },
+          {
+            "stage": "2. Identify Paradoxical Tension",
+            "detail": "Automated efficiency creates novel edge cases and opacity requiring escalated human sensemaking"
+          },
+          {
+            "stage": "3. Model Cyclical Feedback",
+            "detail": "Human exploration discovers new decision rules that subsequently feed next-wave machine codification"
+          },
+          {
+            "stage": "4. Architectural Synthesis",
+            "detail": "Leaders govern dynamic equilibrium across both poles rather than optimizing solely for headcount cuts"
+          }
+        ],
+        "futureScope": [
+          "Test empirically how top-management teams sustain structural ambidexterity across rapid generative model cycles.",
+          "Identify governance triggers that alert leaders when automation drift hollows out human exploratory capacity."
+        ],
+        "whyImportant": "Cornerstone Academy of Management Review theory paper that reframed the automation-versus-augmentation debate into a dynamic, manageable organizational paradox."
+      }
     },
     {
       "id": "puranam-human-ai-organizations-2021",
@@ -144,7 +380,45 @@
         "Authority Relations: Evaluates the institutional legitimacy of algorithm-to-human managerial authority versus traditional human supervisory hierarchies.",
         "Design Blueprint: Proposes explicit organizational boundaries and verification nodes for hybrid human-algorithmic production workflows."
       ],
-      "isPeerReviewed": true
+      "isPeerReviewed": true,
+      "modalGroups": {
+        "objective": [
+          "Integrate algorithmic agents directly into classical organization design theory alongside human employees.",
+          "Analyze how machine learning systems reshape task division, task allocation, reward systems, and exception handling."
+        ],
+        "outcomes": [
+          "Classifies AI systems along an agency spectrum from passive informational tools to autonomous non-deterministic decision actors.",
+          "Reveals that algorithmic error distributions differ qualitatively from human mistakes, breaking traditional supervisory exception-handling hierarchies."
+        ],
+        "importantConcepts": [
+          "Universal Organizing Problems — Task division, allocation, reward provision, and information flow applied to algorithms",
+          "Algorithmic Agency Spectrum — Distinguishing deterministic advice conduits from autonomous choice-making agents",
+          "Exception-Handling Asymmetry — Coordination breakdown when humans cannot intuitively diagnose non-human failure modes"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Org Design Mapping",
+            "detail": "Position algorithmic actors inside formal organizational charts and division-of-labor primitives"
+          },
+          {
+            "stage": "2. Agency Classification",
+            "detail": "Separate informational assistance from autonomous binding decision rights"
+          },
+          {
+            "stage": "3. Coordination Audit",
+            "detail": "Trace how non-deterministic model errors disrupt legacy human escalation and verification routines"
+          },
+          {
+            "stage": "4. Hybrid Blueprint",
+            "detail": "Establish explicit authority boundaries, verification gates, and accountability nodes"
+          }
+        ],
+        "futureScope": [
+          "Formalize optimal span-of-control ratios when middle managers supervise fleets of semi-autonomous software agents.",
+          "Investigate employee acceptance and legitimacy when algorithms exercise formal supervisory authority over humans."
+        ],
+        "whyImportant": "Provides the foundational Strategy Science design vocabulary for treating AI not merely as IT software, but as a structural actor inside the organizational hierarchy."
+      }
     },
     {
       "id": "leonardi-covid19-technologies-organizing-2021",
@@ -168,7 +442,45 @@
         "Epistemic Visibility Asymmetry: While employees become increasingly visible to senior leadership through automated metrics, algorithmic evaluation criteria remain opaque to workers.",
         "Organizational Remedy: Proposes deliberate design of communicative spaces that shield informal ideation from uncalibrated algorithmic scrutiny."
       ],
-      "isPeerReviewed": true
+      "isPeerReviewed": true,
+      "modalGroups": {
+        "objective": [
+          "Analyze how rapid enterprise migration to remote collaboration suites reshapes workplace surveillance, social networks, and algorithmic management.",
+          "Examine the organizational consequences of continuous metadata harvesting generated by daily digital communication."
+        ],
+        "outcomes": [
+          "Shows how digital exhaust shifts supervisory control from physical observation toward automated metrics of response speed and online presence.",
+          "Documents erosion of serendipitous weak-tie communication and growing epistemic asymmetry between monitored workers and opaque analytics."
+        ],
+        "importantConcepts": [
+          "Digital Exhaust — Behavioral metadata trails automatically captured by enterprise collaboration platforms",
+          "Epistemic Visibility Asymmetry — Management gaining granular behavioral visibility while algorithmic scoring rules remain hidden",
+          "Weak-Tie Erosion — Decline of cross-departmental informal ideation in hyper-scheduled digital workflows"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Platform Institutionalization",
+            "detail": "Remote work embeds chat, video, and document suites across every micro-interaction"
+          },
+          {
+            "stage": "2. Metadata Capture",
+            "detail": "Collaboration tools continuously log response latency, network ties, and active window telemetry"
+          },
+          {
+            "stage": "3. Algorithmic Control Shift",
+            "detail": "Leadership converts behavioral exhaust into automated productivity dashboards and nudges"
+          },
+          {
+            "stage": "4. Social Capital Strain",
+            "detail": "Unshielded surveillance chills informal exploration unless leaders carve out unmonitored ideation spaces"
+          }
+        ],
+        "futureScope": [
+          "Quantify how AI meeting summarization and copilot telemetry amplify or mitigate digital exhaust surveillance.",
+          "Evaluate worker privacy covenants that separate developmental coaching analytics from punitive performance appraisal."
+        ],
+        "whyImportant": "Crucial Journal of Management Studies analysis explaining how everyday collaboration software quietly turns knowledge work into a continuous source of algorithmic surveillance."
+      }
     },
     {
       "id": "kellogg-algorithms-at-work-2020",
@@ -192,7 +504,45 @@
         "Labor Process Theory Shift: Extends Edwards' classic theory of workplace control from technical and bureaucratic modes to continuous computational governance.",
         "Research Agenda: Calls for empirical focus on professional and white-collar occupations increasingly subjected to automated productivity monitoring."
       ],
-      "isPeerReviewed": true
+      "isPeerReviewed": true,
+      "modalGroups": {
+        "objective": [
+          "Synthesize cross-disciplinary scholarship on algorithmic management to build a unified taxonomy of workplace control mechanisms.",
+          "Catalog how workers, professionals, and collective movements resist or game computational oversight."
+        ],
+        "outcomes": [
+          "Introduces the influential 6Rs control framework—Restricting, Recommending, Recording, Rating, Replacing, and Rewarding.",
+          "Documents frontline counter-tactics including algorithmic gaming, data obfuscation, and selective non-compliance."
+        ],
+        "importantConcepts": [
+          "6Rs of Algorithmic Control — Directing (restrict/recommend), Evaluating (record/rate), and Disciplining (replace/reward)",
+          "Algorithmic Opacity — Black-box evaluation rules that impede traditional grievance and labor negotiation",
+          "Algoactivism — Coordinated worker tactics that manipulate, bypass, or contest computational management"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Labor Process Grounding",
+            "detail": "Extend classic technical and bureaucratic control theory into continuous computational governance"
+          },
+          {
+            "stage": "2. Directing & Evaluating",
+            "detail": "Algorithms constrain choices via nudges while scoring real-time worker telemetry"
+          },
+          {
+            "stage": "3. Disciplining & Opacity",
+            "detail": "Automated ranking triggers rewards or deactivation with minimal due-process transparency"
+          },
+          {
+            "stage": "4. Contested Resistance",
+            "detail": "Workers deploy gaming, obfuscation, and collective organizing to reclaim workplace autonomy"
+          }
+        ],
+        "futureScope": [
+          "Extend the 6Rs taxonomy from gig platforms into white-collar generative AI copilots and automated performance reviews.",
+          "Study regulatory disclosure mandates that render algorithmic evaluation weights auditable by labor representatives."
+        ],
+        "whyImportant": "The definitive Academy of Management Annals synthesis giving researchers and HR leaders a precise vocabulary—the 6Rs—to diagnose algorithmic power and worker pushback."
+      }
     },
     {
       "id": "lebovitz-role-of-expert-knowledge-2022",
@@ -216,7 +566,45 @@
         "The Knowledge Trap: Inexperienced practitioners uncritically incorporate algorithmic suggestions, suppressing the developmental acquisition of tacit expert judgment.",
         "Implementation Guidance: Recommends engineering interactive AI explainability that exposes diagnostic evidence graphs rather than categorical confidence percentages."
       ],
-      "isPeerReviewed": true
+      "isPeerReviewed": true,
+      "modalGroups": {
+        "objective": [
+          "Investigate how seasoned medical specialists evaluate, interrogate, and selectively incorporate machine learning diagnostic advice in clinical practice.",
+          "Compare how expert tacit knowledge interacts with opaque statistical predictions across different levels of practitioner experience."
+        ],
+        "outcomes": [
+          "Discovers that domain experts invent informal interrogation drills to reconcile correlational AI scores with causal clinical reasoning.",
+          "Reveals a troubling knowledge trap: junior practitioners uncritically accept AI advice, stifling the development of independent diagnostic mastery."
+        ],
+        "importantConcepts": [
+          "Epistemic Friction — Clash between correlational machine predictions and causal professional reasoning",
+          "Engaged Augmentation — Active expert interrogation drills used to probe and contextualize AI outputs",
+          "Novice Knowledge Trap — Premature reliance on algorithmic scores suppressing experiential tacit skill formation"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Three-Year Ethnography",
+            "detail": "Longitudinal field observation of medical diagnosticians adopting ML imaging tools"
+          },
+          {
+            "stage": "2. Epistemic Collision",
+            "detail": "Opaque probability scores conflict with physicians' causal, patient-specific interpretive logic"
+          },
+          {
+            "stage": "3. Divergent Practice",
+            "detail": "Veterans run informal validation checks while novices defer passively to model flags"
+          },
+          {
+            "stage": "4. Explainable Redesign",
+            "detail": "Advocates evidence-graph interfaces that surface underlying clinical signals over bare confidence scores"
+          }
+        ],
+        "futureScope": [
+          "Design training curricula that safeguard diagnostic apprenticeship when junior clinicians work alongside generative clinical copilots.",
+          "Test whether interactive causal evidence displays reduce uncritical acceptance among time-pressured novices."
+        ],
+        "whyImportant": "Classic Organization Science ethnography exposing how opaque AI threatens novice skill development unless tools support active professional interrogation."
+      }
     },
     {
       "id": "bailey-theorists-of-technology-2022",
@@ -240,7 +628,45 @@
         "Methodological Imperatives: Challenges management researchers to deploy computational ethnography and longitudinal tracking to capture algorithmic emergence.",
         "Theoretical Synthesis: Unifies perspectives across information systems, sociology of technology, and institutional management theory."
       ],
-      "isPeerReviewed": true
+      "isPeerReviewed": true,
+      "modalGroups": {
+        "objective": [
+          "Re-examine foundational assumptions in organization theory in light of opaque, mutable, and autonomous computational technologies.",
+          "Chart an updated ontological and methodological research agenda for studying emerging workplace technologies."
+        ],
+        "outcomes": [
+          "Argues that self-updating machine learning systems invalidate static tool-use assumptions embedded in legacy organizational routine theory.",
+          "Establishes relational agency as an emergent property produced through situated human-algorithm interactions."
+        ],
+        "importantConcepts": [
+          "Mutable Materiality — Software systems whose logic and behavior evolve dynamically after deployment",
+          "Relational Agency — Action capacity emerging from situated entanglement of humans and algorithms rather than either alone",
+          "Computational Ethnography — Longitudinal mixed-methods combining field observation with trace-log modeling"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Ontological Critique",
+            "detail": "Show why fixed industrial artifact models fail for adaptive, non-deterministic algorithms"
+          },
+          {
+            "stage": "2. Relational Shift",
+            "detail": "Recast technology agency as co-constituted across human practices and computational updates"
+          },
+          {
+            "stage": "3. Routine Destabilization",
+            "detail": "Trace how autonomous parameter drift rewrites organizational routines without formal redesign"
+          },
+          {
+            "stage": "4. Methodological Call",
+            "detail": "Urge scholars to pair qualitative fieldwork with longitudinal digital-trace analysis"
+          }
+        ],
+        "futureScope": [
+          "Apply relational agency frameworks to multi-agent LLM ecosystems that alter prompts and tool bindings autonomously.",
+          "Develop standardized protocols for computational ethnography inside regulated enterprise environments."
+        ],
+        "whyImportant": "A landmark theoretical manifesto urging management scholars to retire static tool metaphors and study algorithms as dynamic, relational participants in organizing."
+      }
     },
     {
       "id": "murray-conjoined-agency-2021",
@@ -264,7 +690,45 @@
         "Accountability Dilemmas: Analyzes structural breakdowns in legal, moral, and organizational liability when autonomous configurations execute disastrous actions.",
         "Managerial Framework: Provides decision matrices for executives allocating discretionary decision rights across human specialists and automated algorithms."
       ],
-      "isPeerReviewed": true
+      "isPeerReviewed": true,
+      "modalGroups": {
+        "objective": [
+          "Construct a systematic typology classifying how human intent and technological execution combine in modern organizations.",
+          "Determine the strategic boundary conditions and accountability risks governing different human-machine agency configurations."
+        ],
+        "outcomes": [
+          "Defines conjoined agency across three primary configurations: Assisted, Augmented, and Autonomous systems.",
+          "Maps how task programmability and environmental uncertainty dictate which agency mode yields superior performance without accountability collapse."
+        ],
+        "importantConcepts": [
+          "Conjoined Agency — Joint exercise of organizational intent and execution across human actors and technologies",
+          "Assisted vs. Augmented vs. Autonomous — Progressive shift from human-directed tools to machine-initiated action",
+          "Liability Diffusion — Moral and legal accountability gaps emerging under autonomous machine execution"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Agency Decomposition",
+            "detail": "Separate protocol development (intent) from operational execution (action) in organizing"
+          },
+          {
+            "stage": "2. Three-Mode Typology",
+            "detail": "Classify human-technology pairing into Assisted, Augmented, and Autonomous regimes"
+          },
+          {
+            "stage": "3. Contingency Matching",
+            "detail": "Align agency mode to environmental turbulence and task codifiability"
+          },
+          {
+            "stage": "4. Accountability Design",
+            "detail": "Embed explicit discretionary decision rights and escalation liabilities for executive governance"
+          }
+        ],
+        "futureScope": [
+          "Empirically test performance penalties when organizations misalign agency mode with rapidly shifting market ambiguity.",
+          "Integrate generative agentic delegation into corporate liability and board-level risk frameworks."
+        ],
+        "whyImportant": "Provides executives and theorists with a clean, enduring Academy of Management Review framework for allocating decision intent versus execution between people and AI."
+      }
     },
     {
       "id": "bessen-firm-level-ai-adoption-2023",
@@ -288,7 +752,45 @@
         "Competitive Moats: Concludes that standardized foundational models reduce baseline technical barriers while accentuating proprietary workflow data as the sole defensible moat.",
         "Policy Implication: Discusses anti-trust concerns regarding data concentration among incumbent cloud platform conglomerates."
       ],
-      "isPeerReviewed": true
+      "isPeerReviewed": true,
+      "modalGroups": {
+        "objective": [
+          "Identify the primary firm-level resource and capability drivers explaining why some startups adopt AI rapidly while peers lag.",
+          "Evaluate the relative importance of proprietary organizational data versus raw computing hardware or generic model access."
+        ],
+        "outcomes": [
+          "Finds that access to proprietary institutional data repositories outweighs raw compute capital as the decisive predictor of AI adoption.",
+          "Shows firms pairing domain specialists with machine learning engineers achieve 2.3x higher adoption efficacy."
+        ],
+        "importantConcepts": [
+          "Proprietary Data Primacy — Firm-specific workflow datasets serving as the binding constraint and competitive moat",
+          "Complementary Talent Pairing — Cross-functional integration of institutional domain experts and ML builders",
+          "Architectural Agility — Unencumbered startup technical stacks enabling faster modular AI embedding"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Startup Survey Econometrics",
+            "detail": "Analyze firm-level AI adoption determinants across entrepreneurial ventures"
+          },
+          {
+            "stage": "2. Resource Comparison",
+            "detail": "Contrast predictive power of proprietary training data against hardware compute budgets"
+          },
+          {
+            "stage": "3. Human Capital Multiplier",
+            "detail": "Measure 2.3x efficacy boost when domain and ML expertise co-exist inside teams"
+          },
+          {
+            "stage": "4. Competitive Moat Logic",
+            "detail": "Standardized foundation models shift defensibility toward proprietary data and regulatory access"
+          }
+        ],
+        "futureScope": [
+          "Track whether data-licensing consortia or synthetic data generation weaken incumbent proprietary data advantages.",
+          "Examine antitrust implications of cloud hyperscaler bundling on startup AI entry and scaling."
+        ],
+        "whyImportant": "Empirical Research Policy evidence proving that proprietary institutional data and hybrid talent—not raw compute spend—determine successful firm-level AI adoption."
+      }
     },
     {
       "id": "felten-occupational-exposure-ai-2021",
@@ -312,7 +814,45 @@
         "Firm Reorganization: Predicts enterprise restructuring where traditional apprentice roles are compressed while senior strategic evaluators manage larger automated spans.",
         "Macro Labor Implications: Provides foundational empirical benchmark for academic economists modeling labor share shifts in the algorithmic economy."
       ],
-      "isPeerReviewed": true
+      "isPeerReviewed": true,
+      "modalGroups": {
+        "objective": [
+          "Construct a granular empirical index measuring occupational exposure to advances across distinct artificial intelligence capabilities.",
+          "Distinguish white-collar professional tasks exposed to complementary augmentation from roles facing direct task displacement."
+        ],
+        "outcomes": [
+          "Builds the AI Occupational Exposure (AIOE) index linking 10 technical AI benchmarks to 774 standardized O*NET occupations.",
+          "Demonstrates that highly educated, well-compensated professions (finance, legal, management, software) carry the highest algorithmic exposure."
+        ],
+        "importantConcepts": [
+          "AI Occupational Exposure (AIOE) — Standardized empirical score linking ML benchmark progress to O*NET task profiles",
+          "White-Collar Vulnerability — Inversion of historical automation waves from manual labor to cognitive professions",
+          "Span-of-Control Expansion — Compression of apprentice layers beneath senior strategic evaluators"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Capability Benchmarks",
+            "detail": "Track technical progress across 10 core AI domains including vision, language, and reasoning"
+          },
+          {
+            "stage": "2. O*NET Task Mapping",
+            "detail": "Link algorithmic capabilities to granular skill matrices across 774 U.S. occupations"
+          },
+          {
+            "stage": "3. Exposure Scoring",
+            "detail": "Compute relative exposure revealing sharp concentration in cognitive professional services"
+          },
+          {
+            "stage": "4. Labor Forecasting",
+            "detail": "Inform firm-level workforce planning on complementarity versus apprenticeship compression"
+          }
+        ],
+        "futureScope": [
+          "Continuously recalibrate AIOE weights for multimodal reasoning and tool-using autonomous coding agents.",
+          "Link occupational exposure scores directly to regional wage polarization and educational curriculum reform."
+        ],
+        "whyImportant": "The foundational Management Science measurement instrument cited across labor economics and corporate workforce strategy to benchmark white-collar AI exposure."
+      }
     },
     {
       "id": "agrawal-prediction-decision-making-ai-2023",
@@ -336,7 +876,45 @@
         "Systemic Redesign: Explains why simply plugging AI into existing business workflows yields muted returns until the entire institutional process is redesigned around prediction abundance.",
         "Strategic Strategy: Recommends leaders focus organizational investments on defining payoff functions rather than attempting to compete with predictive algorithms."
       ],
-      "isPeerReviewed": true
+      "isPeerReviewed": true,
+      "modalGroups": {
+        "objective": [
+          "Decompose organizational decision-making into economic primitives to clarify where AI creates value versus where human judgment remains indispensable.",
+          "Explain why plugging predictive AI into legacy business processes yields muted productivity gains."
+        ],
+        "outcomes": [
+          "Establishes AI economically as a radical drop in the marginal cost of statistical prediction, raising the complementary value of human judgment.",
+          "Shows that capturing transformative ROI requires redesigning entire institutional workflows around prediction abundance."
+        ],
+        "importantConcepts": [
+          "Prediction-Judgment Split — Separating statistical forecasting of states from human valuation of payoffs and trade-offs",
+          "Point-Solution Trap — Limited returns from inserting AI into unchanged legacy workflows",
+          "System-Level Redesign — Re-architecting firm boundaries and decision pipelines when prediction becomes cheap"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Economic Framing",
+            "detail": "Model modern machine intelligence strictly as low-cost, high-accuracy statistical prediction"
+          },
+          {
+            "stage": "2. Decision Anatomy",
+            "detail": "Decompose choices into data input, prediction, human judgment, action, and outcome feedback"
+          },
+          {
+            "stage": "3. Complementarity Proof",
+            "detail": "Cheaper machine prediction increases scarcity value of human payoff and ethical evaluation"
+          },
+          {
+            "stage": "4. Process Re-Architecture",
+            "detail": "Restructure enterprise operations end-to-end rather than automating isolated tasks"
+          }
+        ],
+        "futureScope": [
+          "Analyze how generative agents that bundle prediction with action execution alter the classical judgment boundary.",
+          "Quantify organizational coordination costs during transitions from point solutions to system-wide redesign."
+        ],
+        "whyImportant": "Crystal-clear economic lens helping executives focus human capital on judgment and payoff design rather than competing with machine prediction."
+      }
     },
     {
       "id": "acemoglu-ai-and-jobs-vacancies-2022",
@@ -360,7 +938,45 @@
         "Skill Polarization: Adopting establishments shift hiring composition toward specialized engineering roles while thinning junior administrative and analytical cadres.",
         "Theoretical Grounding: Validates task-based economic frameworks of automation where technology substitutes for labor in routine cognitive task components."
       ],
-      "isPeerReviewed": true
+      "isPeerReviewed": true,
+      "modalGroups": {
+        "objective": [
+          "Test whether rapid AI adoption between 2010 and 2018 altered establishment-level hiring, skill composition, and aggregate employment.",
+          "Evaluate task-displacement versus productivity-expansion effects using granular online job vacancy microdata."
+        ],
+        "outcomes": [
+          "Finds establishments with high AI exposure measurably cut postings for non-AI roles matching algorithmic capabilities.",
+          "Observes no statistically significant net employment expansion at adopting establishments, alongside thinning of junior analytical cadres."
+        ],
+        "importantConcepts": [
+          "Establishment Vacancy Econometrics — Tracking 200M+ job postings to detect real-time labor demand shifts",
+          "Task Displacement Effect — Reduction in hiring for cognitive routines matched by algorithmic capabilities",
+          "Skill Composition Polarization — Simultaneous growth in specialized ML engineering alongside thinning entry-level roles"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Vacancy Dataset Assembly",
+            "detail": "Link 200M+ Burning Glass U.S. job postings (2010–2018) to occupational AI exposure"
+          },
+          {
+            "stage": "2. Establishment Identification",
+            "detail": "Compare hiring trajectories across high-exposure versus low-exposure firms"
+          },
+          {
+            "stage": "3. Substitution Detection",
+            "detail": "Document targeted declines in non-AI task postings inside adopting establishments"
+          },
+          {
+            "stage": "4. Aggregate Neutrality",
+            "detail": "Confirm absence of immediate employment windfalls despite localized skill restructuring"
+          }
+        ],
+        "futureScope": [
+          "Extend establishment vacancy tracking into the post-2023 generative AI wave across mid-market firms.",
+          "Separate genuine productivity-enhancing AI adoption from defensive cost-cutting hiring freezes."
+        ],
+        "whyImportant": "Landmark Journal of Labor Economics empirical baseline tempering overly optimistic job-creation claims with hard establishment-level hiring evidence."
+      }
     },
     {
       "id": "chui-economic-potential-generative-ai-2023",
@@ -384,7 +1000,45 @@
         "Implementation Roadblocks: Identifies organizational inertia, data governance, intellectual property exposure, and hallucination risk as prime blockers to enterprise realization.",
         "Executive Agenda: Prescribes a three-tier adoption architecture: Maker (custom foundation models), Shaper (fine-tuned models), and Taker (off-the-shelf APIs)."
       ],
-      "isPeerReviewed": true
+      "isPeerReviewed": true,
+      "modalGroups": {
+        "objective": [
+          "Estimate the global economic value potential of generative AI across corporate functions and industry sectors.",
+          "Identify structural technical, organizational, and risk bottlenecks governing enterprise implementation."
+        ],
+        "outcomes": [
+          "Projects $2.6T–$4.4T in annual global productivity value, with 75% concentrated in Customer Operations, Marketing & Sales, Software Engineering, and R&D.",
+          "Establishes the Maker-Shaper-Taker architectural taxonomy for enterprise foundation model adoption."
+        ],
+        "importantConcepts": [
+          "Functional Value Concentration — Three-quarters of enterprise upside clustering in four language- and code-intensive functions",
+          "Maker-Shaper-Taker Stack — Strategic choice between building custom models, fine-tuning, or consuming APIs",
+          "Hallucination & IP Friction — Core governance blockers delaying enterprise production scaling"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Use-Case Granularity",
+            "detail": "Evaluate 63 enterprise generative AI use cases across global industry verticals"
+          },
+          {
+            "stage": "2. Functional Sizing",
+            "detail": "Quantify $2.6T–$4.4T potential led by engineering, customer ops, marketing, and R&D"
+          },
+          {
+            "stage": "3. Bottleneck Audit",
+            "detail": "Catalog data governance, IP liability, and organizational inertia barriers"
+          },
+          {
+            "stage": "4. Architectural Selection",
+            "detail": "Guide CIOs across Maker, Shaper, and Taker deployment archetypes"
+          }
+        ],
+        "futureScope": [
+          "Reconcile bottom-up functional potential estimates with actual audited corporate P&L and inference cost trajectories.",
+          "Track enterprise migration from standalone Taker chat interfaces toward Shaper domain-grounded RAG pipelines."
+        ],
+        "whyImportant": "Widely cited cross-industry benchmark mapping where generative AI value concentrates functionally and framing the Maker-Shaper-Taker build-versus-buy choice."
+      }
     },
     {
       "id": "anthony-invisible-knowledge-work-2021",
@@ -408,7 +1062,45 @@
         "Cross-Functional Fracture: Highlights deep epistemological tensions between computational model builders and legacy domain specialists.",
         "Organizational Design Warning: Alerts leadership that rendering expertise invisible leads to retention crises among the institutional knowledge holders foundational to system integrity."
       ],
-      "isPeerReviewed": true
+      "isPeerReviewed": true,
+      "modalGroups": {
+        "objective": [
+          "Investigate how automating analytical workflows alters the organizational visibility and perceived status of specialized human expertise.",
+          "Uncover how technical and domain experts respond when black-box systems obscure their behind-the-scenes labor."
+        ],
+        "outcomes": [
+          "Demonstrates that encapsulating analytics in automated pipelines renders human data curation, debugging, and contextualization invisible to senior leaders.",
+          "Shows that management misattributes institutional breakthroughs to software while undervaluing the experts sustaining model viability."
+        ],
+        "importantConcepts": [
+          "Epistemic Invisibility — Concealment of essential human judgment and curation behind seemingly autonomous algorithms",
+          "Credit Misattribution — Leadership attributing system success purely to software rather than domain maintainers",
+          "Defensive Re-Articulation — Expert rituals designed to make tacit maintenance labor legible to management"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Longitudinal Field Study",
+            "detail": "Observe corporate technologists and analysts operating inside automated analytical workflows"
+          },
+          {
+            "stage": "2. Black-Box Encapsulation",
+            "detail": "Software pipelines absorb and conceal human data cleaning and edge-case validation"
+          },
+          {
+            "stage": "3. Status Devaluation",
+            "detail": "Executives celebrate algorithmic efficiency while overlooking human infrastructural stewardship"
+          },
+          {
+            "stage": "4. Visibility Recovery",
+            "detail": "Experts stage formal reviews to assert indispensable tacit contributions and prevent attrition"
+          }
+        ],
+        "futureScope": [
+          "Examine how prompt engineering, RAG curation, and RLHF auditing create new forms of invisible maintenance labor.",
+          "Design organizational recognition metrics that credit data stewardship and model babysitting."
+        ],
+        "whyImportant": "Eye-opening Administrative Science Quarterly study warning leaders that celebrating \"autonomous\" AI while hiding human maintenance risks losing indispensable talent."
+      }
     },
     {
       "id": "pachidi-coping-with-algorithmic-technologies-2021",
@@ -432,7 +1124,45 @@
         "Professional Stratification: Drives an intra-organizational wedge between quantitative analytics evangelists and seasoned frontline relationship managers.",
         "Management Lesson: Mandated technology rollouts fail unless organizational change agents realign the technology with professional identity and autonomy."
       ],
-      "isPeerReviewed": true
+      "isPeerReviewed": true,
+      "modalGroups": {
+        "objective": [
+          "Examine how established professionals experience identity threat when management mandates machine learning analytics in client-facing work.",
+          "Classify the behavioral coping strategies professionals adopt to preserve jurisdiction and autonomy."
+        ],
+        "outcomes": [
+          "Identifies four distinct coping mechanisms: Bypassing, Complying with Cynicism, Selective Exploitation, and Epistemic Reskilling.",
+          "Reveals decoupled adoption where sales staff formally logged tool compliance while secretly relying on personal relationship heuristics."
+        ],
+        "importantConcepts": [
+          "Jurisdictional Threat — Encroachment of quantitative algorithms onto entrenched occupational expertise and intuition",
+          "Decoupled Compliance — Surface-level software logging paired with covert continuation of legacy work practices",
+          "Occupational Coping Taxonomy — Four behavioral responses ranging from cynical compliance to epistemic reskilling"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Mandated Rollout",
+            "detail": "Enterprise introduces predictive sales analytics into relationship-driven commercial teams"
+          },
+          {
+            "stage": "2. Identity Friction",
+            "detail": "Experienced specialists perceive statistical scoring as delegitimizing tacit intuition"
+          },
+          {
+            "stage": "3. Coping Divergence",
+            "detail": "Workers split across bypassing, cynical box-checking, selective use, or reskilling"
+          },
+          {
+            "stage": "4. Internal Stratification",
+            "detail": "Cultural rift forms between analytics evangelists and seasoned frontline practitioners"
+          }
+        ],
+        "futureScope": [
+          "Test participatory co-design interventions that align generative assistants with professional craft identities.",
+          "Study long-term career sorting as cynical non-compliers exit or adapt across AI-first commercial organizations."
+        ],
+        "whyImportant": "Essential Organization Science fieldwork explaining why top-down AI mandates trigger quiet decoupling unless aligned with professional identity and autonomy."
+      }
     },
     {
       "id": "faraj-datafication-organization-science-2018",
@@ -456,7 +1186,45 @@
         "Emergence of Algorithmic Bureaucracy: Conceptualizes a novel institutional structure where algorithms execute rules continuously without human bureaucratic bias.",
         "Foundational Research Imperatives: Outlines critical research directions concerning power asymmetries, deskilling, and ethical boundaries in data-driven organizing."
       ],
-      "isPeerReviewed": true
+      "isPeerReviewed": true,
+      "modalGroups": {
+        "objective": [
+          "Theorize how pervasive datafication and learning algorithms fundamentally transform organizational structures, knowledge hierarchies, and power.",
+          "Identify structural risks introduced when computational optimization replaces human interpretive ambiguity."
+        ],
+        "outcomes": [
+          "Shows that algorithms actively re-order organizational authority rather than merely speeding up existing bureaucratic rules.",
+          "Warns that relentless datafication eliminates generative indeterminacy—the creative leeway crucial for institutional innovation."
+        ],
+        "importantConcepts": [
+          "Datafication — Converting qualitative lived work experiences into quantified, optimizable digital traces",
+          "Loss of Indeterminacy — Elimination of productive ambiguity needed for organizational learning and adaptation",
+          "Algorithmic Bureaucracy — Continuous computational rule enforcement operating without traditional human discretion"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Ubiquitous Datafication",
+            "detail": "Organizations capture granular behavioral, communicative, and operational traces"
+          },
+          {
+            "stage": "2. Knowledge Re-Ordering",
+            "detail": "Quantitative model correlations supersede experiential narrative authority"
+          },
+          {
+            "stage": "3. Indeterminacy Squeeze",
+            "detail": "Hyper-optimization narrows informal experimentation and contextual exception-making"
+          },
+          {
+            "stage": "4. Power & Ethics Agenda",
+            "detail": "Establishes research imperatives around deskilling, accountability, and algorithmic governance"
+          }
+        ],
+        "futureScope": [
+          "Investigate how unstructured generative language models re-introduce or further standardize interpretive ambiguity.",
+          "Develop governance safeguards preserving creative organizational slack inside highly datafied firms."
+        ],
+        "whyImportant": "Foundational Information and Organization essay that anticipated how continuous datafication reshapes workplace power, bureaucracy, and innovative slack."
+      }
     },
     {
       "id": "shrestha-organizational-decision-making-ai-2019",
@@ -480,7 +1248,45 @@
         "Auditability Architecture: Prescribes institutional mechanisms for continuous algorithmic monitoring, calibration reviews, and emergency human overrides.",
         "Executive Leadership Mandate: Argues that the senior executive role transitions from direct decision-making to the design and oversight of decision architectures."
       ],
-      "isPeerReviewed": true
+      "isPeerReviewed": true,
+      "modalGroups": {
+        "objective": [
+          "Establish a clear managerial governance framework for structuring human-AI hybrid decision-making inside organizations.",
+          "Specify contingency criteria guiding when firms should delegate fully, sequence handoffs, or ensemble human and algorithmic votes."
+        ],
+        "outcomes": [
+          "Defines three structural archetypes: Full Human-to-AI Delegation, Hybrid Sequential Decision-Making, and Aggregated Voting.",
+          "Maps archetype selection to decision reversibility, speed pressure, interpretability requirements, and asymmetric error costs."
+        ],
+        "importantConcepts": [
+          "Three Decision Archetypes — Full Delegation, Sequential Gatekeeping, and Aggregated Human-AI Voting",
+          "Error Cost Asymmetry — Matching governance structure to the severity and reversibility of false positives/negatives",
+          "Algorithmic Drift Audits — Institutional calibration routines preventing feedback loops from diverging from strategy"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Contingency Assessment",
+            "detail": "Score decisions on speed necessity, reversibility, interpretability, and error asymmetry"
+          },
+          {
+            "stage": "2. Archetype Selection",
+            "detail": "Route choices to Full Delegation, Sequential Handoff, or Aggregated Ensemble"
+          },
+          {
+            "stage": "3. Auditability Embedding",
+            "detail": "Institute override triggers, calibration tracking, and feedback-loop safeguards"
+          },
+          {
+            "stage": "4. Executive Evolution",
+            "detail": "Shift senior leadership from making individual calls to designing decision architectures"
+          }
+        ],
+        "futureScope": [
+          "Adapt sequential and aggregated archetypes for multi-step agentic workflows where models initiate tool calls autonomously.",
+          "Empirically benchmark firm performance differences between rigid delegation rules and dynamic routing."
+        ],
+        "whyImportant": "Practical California Management Review blueprint widely used by executives and scholars to structure human-AI decision authority cleanly."
+      }
     },
     {
       "id": "glikson-human-trust-in-ai-2020",
@@ -504,7 +1310,45 @@
         "Explainability Paradox: Highlights that exposing raw algorithmic logic frequently decreases user trust unless contextualized within user-centric mental models.",
         "Team Cohesion Impact: Analyzes how the introduction of intelligent agents alters psychological safety, status hierarchies, and collaborative norms within human work groups."
       ],
-      "isPeerReviewed": true
+      "isPeerReviewed": true,
+      "modalGroups": {
+        "objective": [
+          "Synthesize empirical research across psychology, HCI, and management on how humans form, calibrate, and lose trust in AI.",
+          "Differentiate trust dynamics across robotic, virtual avatar, and embedded software embodiments."
+        ],
+        "outcomes": [
+          "Separates cognitive trust (perceived reliability and competence) from affective trust (emotional comfort and relational rapport).",
+          "Uncovers the explainability paradox: raw technical explanations can lower user trust when poorly matched to human mental models."
+        ],
+        "importantConcepts": [
+          "Cognitive vs. Affective Trust — Competence-based reliance contrasted with emotional psychological comfort",
+          "Embodiment Effects — How physical robots, virtual avatars, or invisible code shape error forgiveness",
+          "Explainability Paradox — Raw algorithmic transparency backfiring when detached from user mental models"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Literature Synthesis",
+            "detail": "Integrate empirical trust studies across physical, virtual, and embedded AI systems"
+          },
+          {
+            "stage": "2. Dual-Trust Dissection",
+            "detail": "Distinguish analytical reliability calibration from affective anthropomorphism cues"
+          },
+          {
+            "stage": "3. Aversion vs. Over-Reliance",
+            "detail": "Map behavioral triggers shifting users from irrational rejection to blind automation bias"
+          },
+          {
+            "stage": "4. Team Cohesion Impact",
+            "detail": "Analyze how intelligent agents reshape status hierarchies and psychological safety in teams"
+          }
+        ],
+        "futureScope": [
+          "Examine how fluent conversational persona design in LLMs triggers misplaced affective trust in factual tasks.",
+          "Design trust-calibration nudges that dynamically raise skepticism during low-confidence model generations."
+        ],
+        "whyImportant": "Authoritative Academy of Management Annals review unpacking why humans swing between irrational algorithm aversion and dangerous over-trust."
+      }
     },
     {
       "id": "sergeeva-epistemic-resistance-in-surgery-2020",
@@ -528,7 +1372,45 @@
         "Professional Socialization: Documents how junior residents exposed continuously to algorithmic prompts struggle to internalize visceral surgical confidence.",
         "Socio-Technical Lesson: High-status professionals actively resist tools that threaten their institutionalized claims to authoritative epistemic superiority."
       ],
-      "isPeerReviewed": true
+      "isPeerReviewed": true,
+      "modalGroups": {
+        "objective": [
+          "Investigate how high-status medical specialists respond when real-time AI vision systems enter deeply embodied surgical practices.",
+          "Examine the interplay between professional identity preservation, epistemic authority, and resident skill formation."
+        ],
+        "outcomes": [
+          "Shows expert surgeons deploy epistemic resistance—challenging training data boundaries and asserting embodied intuition over pixel alerts.",
+          "Documents how continuous algorithmic prompting undermines junior surgical residents' development of tactile, visceral confidence."
+        ],
+        "importantConcepts": [
+          "Epistemic Resistance — Active contestation of algorithmic authority to defend embodied professional expertise",
+          "Embodied Intuition — Tacit sensory judgment cultivated through direct physical practice rather than screen analytics",
+          "Socialization Disruption — Junior practitioners struggling to internalize autonomous confidence under constant AI prompts"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Operating Room Fieldwork",
+            "detail": "Observe expert and trainee surgeons working with real-time computer-vision guidance"
+          },
+          {
+            "stage": "2. Authority Collision",
+            "detail": "Visual overlays challenge veteran surgeons' sovereign claims to clinical judgment"
+          },
+          {
+            "stage": "3. Identity Framing",
+            "detail": "Adoption succeeds only when reframed as passive administrative logging rather than peer advice"
+          },
+          {
+            "stage": "4. Training Tension",
+            "detail": "Highlights risks to surgical apprenticeship when novices defer to visual cues prematurely"
+          }
+        ],
+        "futureScope": [
+          "Design surgical and high-risk training protocols incorporating intentional AI-off blocks for resident confidence.",
+          "Study epistemic resistance patterns across legal, architectural, and creative professions adopting multimodal copilots."
+        ],
+        "whyImportant": "Rich Information and Organization study proving that high-status experts resist AI framed as a peer rival, while warning of apprenticeship erosion among trainees."
+      }
     },
     {
       "id": "stanford-hai-ai-index-2024",
@@ -553,7 +1435,45 @@
         "Investment Concentration: Enterprise private investment surged into infrastructure optimization and specialized domain workflows rather than foundational model training.",
         "Geographic and Sectoral Disparity: Highlights high concentration of enterprise AI adoption across technology, finance, and professional services in North America and Western Europe.",
         "Institutional Policy Impact: Documents exponential rise in regulatory compliance overhead (EU AI Act, US Executive Orders) influencing corporate enterprise adoption architectures."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Benchmark global enterprise generative AI adoption velocity, private capital allocation, and technical capability milestones in 2024.",
+          "Track emerging gaps between executive productivity optimism, aggregate labor output, and regulatory compliance demands."
+        ],
+        "outcomes": [
+          "Reports 55% of surveyed global organizations using generative AI in at least one business function in 2024, jumping from 33% in 2023.",
+          "Documents sharp divergence between self-reported 20–40% worker efficiency claims and measured firm-wide aggregate productivity."
+        ],
+        "importantConcepts": [
+          "Enterprise Diffusion Surge — Rapid jump from 33% to 55% functional AI adoption within a single year",
+          "Self-Report vs. Aggregate Gap — Divergence between managerial speedup perceptions and audited corporate output",
+          "Compliance Architecture Overhead — Rising operational weight of EU AI Act and national regulatory frameworks"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Multi-Source Aggregation",
+            "detail": "Compile enterprise surveys, private investment flows, model benchmarks, and legislative trackers"
+          },
+          {
+            "stage": "2. Adoption & Capital Tracking",
+            "detail": "Document surging spend on infrastructure optimization and applied enterprise workflows"
+          },
+          {
+            "stage": "3. Geographic Concentration",
+            "detail": "Highlight clustering of adoption across North American and European finance, tech, and services"
+          },
+          {
+            "stage": "4. Policy Signal Integration",
+            "detail": "Map how emerging AI regulations reshape enterprise procurement and governance roadmaps"
+          }
+        ],
+        "futureScope": [
+          "Link enterprise investment datasets directly to audited corporate earnings and unit labor cost changes.",
+          "Expand benchmark coverage across emerging markets and mid-sized non-tech enterprises."
+        ],
+        "whyImportant": "Indispensable empirical reference capturing the 2023–2024 enterprise adoption inflection and highlighting the gap between survey enthusiasm and macro output."
+      }
     },
     {
       "id": "oecd-ai-and-the-workplace-2023",
@@ -578,7 +1498,45 @@
         "Skill Complementarity: Identifies critical demand shifts toward socio-emotional problem-solving and cross-domain critical evaluation over routine analytical competencies.",
         "Collective Bargaining Mechanics: Evaluates modern tripartite negotiation frameworks where labor unions and management co-design algorithmic transparency protocols.",
         "Policy Recommendations: Prescribes national lifelong learning vouchers and mandated algorithmic impact assessments for high-risk corporate workplace software."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Assess cross-national worker experiences, job quality shifts, and skill anxieties during workplace AI adoption across OECD economies.",
+          "Evaluate how institutional labor protections and collective bargaining moderate algorithmic work intensification."
+        ],
+        "outcomes": [
+          "Finds 80% of AI-using workers report improved job performance, yet 60% simultaneously express anxiety over deskilling and wage stagnation.",
+          "Demonstrates that unbuffered algorithmic optimization intensifies mental strain and work pace unless mitigated by managerial safeguards."
+        ],
+        "importantConcepts": [
+          "Performance-Anxiety Paradox — Workers experiencing simultaneous productivity gains and heightened career insecurity",
+          "Algorithmic Work Intensification — Acceleration of cognitive pace and monitoring strain under automated optimization",
+          "Tripartite Algorithmic Governance — Co-design of workplace transparency protocols across unions, employers, and regulators"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Cross-National Survey",
+            "detail": "Collect worker and employer data across seven OECD countries spanning manufacturing and finance"
+          },
+          {
+            "stage": "2. Job Quality Audit",
+            "detail": "Measure autonomy, work pace intensity, physical safety, and psychological well-being"
+          },
+          {
+            "stage": "3. Skill Shift Mapping",
+            "detail": "Identify rising premium on socio-emotional reasoning and critical oversight over routine analysis"
+          },
+          {
+            "stage": "4. Policy Prescription",
+            "detail": "Recommend lifelong learning vouchers and mandatory workplace algorithmic impact assessments"
+          }
+        ],
+        "futureScope": [
+          "Monitor post-2024 generative AI rollout effects on collective bargaining clauses across European and North American sectors.",
+          "Evaluate which worker training voucher designs yield durable wage resilience in AI-exposed regions."
+        ],
+        "whyImportant": "Crucial international policy evidence proving that worker productivity gains often coexist with acute job-quality strain and deskilling anxiety."
+      }
     },
     {
       "id": "wef-future-of-jobs-2023",
@@ -603,7 +1561,45 @@
         "Core Skill Trajectory: Analytical thinking and creative thinking remain the top cognitive skills demanded by employers, outpacing purely technical coding abilities.",
         "Reskilling Timeframes: 44% of workers' core skills are expected to change within five years; six in ten workers will require extensive training before 2027.",
         "Strategic Governance Challenge: Highlights severe capital gaps in corporate reskilling initiatives compared to capital allocated to direct software procurement."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Forecast five-year global labor market churn, technology adoption priorities, and corporate reskilling demands across major industries.",
+          "Compare employer skill expectations against capital budgets committed to workforce retraining."
+        ],
+        "outcomes": [
+          "Projects 23% structural labor market churn over 2023–2028 across surveyed employers representing over 11 million workers.",
+          "Estimates 44% of workers' core skills will disrupt within five years while exposing severe underfunding of corporate reskilling."
+        ],
+        "importantConcepts": [
+          "Structural Job Churn — Combined displacement and creation reshaping nearly a quarter of enterprise roles",
+          "Cognitive Skill Primacy — Analytical and creative thinking outranking narrow technical coding in employer demand",
+          "Reskilling Capital Deficit — Wide gap between software procurement spend and human capability investment"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Global Employer Panel",
+            "detail": "Survey 803 global corporations employing over 11 million workers across 45 economies"
+          },
+          {
+            "stage": "2. Frontier Tech Ranking",
+            "detail": "Confirm over 85% of firms accelerating cloud, big data, and AI integration"
+          },
+          {
+            "stage": "3. Five-Year Skill Forecast",
+            "detail": "Quantify 44% core skill disruption and retraining needs for six in ten workers"
+          },
+          {
+            "stage": "4. Governance Gap Flag",
+            "detail": "Alert boards to severe underinvestment in workforce reskilling relative to IT capex"
+          }
+        ],
+        "futureScope": [
+          "Audit realized 2023–2028 job churn against employer forecasts as generative agents mature.",
+          "Evaluate ROI metrics for internal talent marketplaces and modular reskilling academies."
+        ],
+        "whyImportant": "Macro-strategic benchmark quantifying the scale of five-year skill disruption and highlighting corporate underinvestment in human reskilling."
+      }
     },
     {
       "id": "microsoft-research-new-future-of-work-2023",
@@ -628,7 +1624,45 @@
         "Meeting Transformation Dynamics: Automated meeting summarization enables asynchronous participation, decoupling team collaboration from rigid calendar synchrony.",
         "Social Fabric Vulnerability: Alerts organizations that excessive reliance on automated synthesis risks attenuating spontaneous interpersonal interactions and apprenticeship models.",
         "Workplace Architecture Recommendations: Advises enterprise CIOs to institute formal cognitive verification guidelines rather than treating copilot output as authoritative facts."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Synthesize behavioral telemetry and field studies on how enterprise generative copilots reshape information work, meetings, and attention.",
+          "Identify hidden cognitive verification costs and social-fabric risks introduced by automated summarization and drafting."
+        ],
+        "outcomes": [
+          "Shows copilots dramatically compress first-draft ideation time while shifting heavy metacognitive effort into fact-checking and hallucination detection.",
+          "Warns that asynchronous automated meeting recaps risk eroding spontaneous interpersonal rapport and junior apprenticeship."
+        ],
+        "importantConcepts": [
+          "First-Draft Velocity — Steep acceleration of initial prose, code, and spreadsheet generation",
+          "Cognitive Verification Shift — Rising human mental effort required to audit fluent synthetic drafts for subtle errors",
+          "Asynchronous Social Attenuation — Weakening of team cohesion and informal mentorship under automated meeting summaries"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Workplace Telemetry",
+            "detail": "Analyze large-scale behavioral usage data and controlled studies inside information work suites"
+          },
+          {
+            "stage": "2. Drafting Compression",
+            "detail": "Measure rapid time savings during initial ideation and document synthesis"
+          },
+          {
+            "stage": "3. Verification Burden",
+            "detail": "Track heightened metacognitive vigilance needed to catch plausible hallucinations"
+          },
+          {
+            "stage": "4. CIO Guidelines",
+            "detail": "Mandate structured verification protocols and deliberate synchronous mentorship norms"
+          }
+        ],
+        "futureScope": [
+          "Measure long-term organizational trust and onboarding outcomes in teams relying heavily on async AI meeting recaps.",
+          "Test UI provenance links that lower human cognitive verification fatigue."
+        ],
+        "whyImportant": "Empirical industry synthesis highlighting the hidden cognitive tax of verifying fluent AI drafts and the risk to informal workplace apprenticeship."
+      }
     },
     {
       "id": "google-deepmind-human-ai-collaboration-2024",
@@ -653,7 +1687,45 @@
         "Mixed-Initiative Interaction: Defines protocols for balancing autonomous agent initiative against human user control to minimize disruptive workflow interruptions.",
         "Trust Calibration Interfaces: Recommends visual uncertainty affordances (e.g. highlighted confidence intervals, alternative source citations) over monolithic answers.",
         "Enterprise Workflow Integration: Provides architectural blueprints for orchestrating specialized domain agents across enterprise security and permission perimeters."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Establish interaction ergonomics and architectural guidelines for enterprise knowledge teams collaborating with multi-agent generative systems.",
+          "Overcome the cognitive limits of linear turn-based text chat in complex workflows."
+        ],
+        "outcomes": [
+          "Proposes shifting from chatboxes to ambient, mixed-initiative interfaces that surface verifiable artifacts and uncertainty bounds.",
+          "Demonstrates that mismatched mental models of agent boundaries cause cascading workflow coordination failures."
+        ],
+        "importantConcepts": [
+          "Mixed-Initiative Ergonomics — Balancing proactive agent suggestions against uninterrupted human user control",
+          "Trust Calibration Affordances — Visual uncertainty cues and inline source citations replacing monolithic answers",
+          "Shared Mental Models — Explicit alignment between human expectations and an AI agent's true capability scope"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Chat Interface Limits",
+            "detail": "Diagnose cognitive bottlenecks of linear single-turn prompt boxes in enterprise contexts"
+          },
+          {
+            "stage": "2. Ambient Co-Creation",
+            "detail": "Design multi-agent workspaces surfacing contextual artifacts proactively"
+          },
+          {
+            "stage": "3. Uncertainty Signaling",
+            "detail": "Embed confidence intervals, alternative paths, and provenance links directly in UI"
+          },
+          {
+            "stage": "4. Permission Perimeter",
+            "detail": "Orchestrate specialized domain agents inside strict enterprise security boundaries"
+          }
+        ],
+        "futureScope": [
+          "Empirically test whether visual uncertainty affordances reduce automation bias across non-technical enterprise staff.",
+          "Standardize handoff protocols when human operators intervene mid-execution across multi-agent pipelines."
+        ],
+        "whyImportant": "Bridges HCI ergonomics and enterprise multi-agent design, showing why trust calibration requires uncertainty-aware interfaces beyond simple chat."
+      }
     },
     {
       "id": "mit-smr-bcg-organizational-learning-ai-2023",
@@ -678,7 +1750,45 @@
         "Process Re-invention Requirement: Passive deployment of algorithms into legacy workflows generates minimal ROI; high-value realization requires restructuring entire end-to-end routines.",
         "Psychological Safety as Moderator: Teams with high psychological safety adapt faster to algorithmic disruption and surface edge-case failures without defensive cover-ups.",
         "C-Suite Leadership Model: Recommends executive committees manage AI as an organizational learning transformation rather than a technical software procurement program."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Investigate why only a minority of enterprise AI adopters capture substantial financial value from their investments.",
+          "Test whether bidirectional human-machine learning loops differentiate high-ROI firms from passive software buyers."
+        ],
+        "outcomes": [
+          "Finds organizations practicing mutual human-machine learning are 6 times more likely to realize significant financial returns.",
+          "Confirms that high psychological safety accelerates team adaptation and surfaces model failure modes early."
+        ],
+        "importantConcepts": [
+          "Mutual Organizational Learning — Bidirectional loop where humans train models and machine insights reshape human routines",
+          "6x Financial Advantage — Empirical ROI gap separating adaptive learning firms from passive automation buyers",
+          "Psychological Safety Moderator — Team climate enabling candid reporting of algorithmic flaws without blame"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Global Executive Survey",
+            "detail": "Analyze 3,000+ executive responses linking AI operating practices to financial ROI"
+          },
+          {
+            "stage": "2. Learning Mode Split",
+            "detail": "Contrast one-way tool deployment against mutual human-machine adaptive feedback"
+          },
+          {
+            "stage": "3. Process Re-Invention",
+            "detail": "Demonstrate muted returns when models sit atop unaltered legacy workflows"
+          },
+          {
+            "stage": "4. C-Suite Mandate",
+            "detail": "Govern AI as an organizational learning transformation anchored by psychological safety"
+          }
+        ],
+        "futureScope": [
+          "Track longitudinally how mutual learning loops decay or strengthen as foundation models shift toward continuous online tuning.",
+          "Measure micro-level team behaviors that foster psychological safety around algorithmic error reporting."
+        ],
+        "whyImportant": "Persuasive cross-industry evidence proving AI ROI stems from mutual human-machine learning and psychological safety rather than software licensing alone."
+      }
     },
     {
       "id": "ibm-augmented-work-ai-world-2023",
@@ -703,7 +1813,45 @@
         "Augmentation Over Replacement: 87% of surveyed executives expect generative AI to augment rather than replace corporate employees, though routine analytical roles contract sharply.",
         "The Operating Model Shift: Prescribes an augmented operating model that groups workers into cross-functional agile pods supported by shared enterprise AI capabilities.",
         "Executive Action Roadmap: Outlines a four-step framework: prioritize skill gaps, modernize workflow pipelines, redesign career pathways, and institutionalize trust."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Quantify C-suite and worker expectations regarding generative AI workforce reskilling, job augmentation, and operating-model redesign.",
+          "Identify shifting leadership skill priorities as routine analytical competencies become automated."
+        ],
+        "outcomes": [
+          "Executives estimate 40% of their workforce will require formal reskilling within three years due to AI implementation.",
+          "Reports 87% expect AI to augment rather than simply replace staff, shifting skill priorities toward ethics, team building, and people leadership."
+        ],
+        "importantConcepts": [
+          "40% Reskilling Horizon — Massive near-term workforce retraining scope projected by corporate leadership",
+          "Human-Centric Skill Shift — People management and ethical judgment overtaking narrow technical skills in executive priority",
+          "Agile Pod Operating Model — Cross-functional teams backed by shared internal enterprise AI services"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Dual-Cohort Survey",
+            "detail": "Poll 3,000 C-suite leaders and 21,000 workers on AI readiness and skill shifts"
+          },
+          {
+            "stage": "2. Skill Re-Ranking",
+            "detail": "Capture rising demand for communication, ethics, and change leadership"
+          },
+          {
+            "stage": "3. Operating Model Shift",
+            "detail": "Transition silos into cross-functional pods connected to centralized AI platforms"
+          },
+          {
+            "stage": "4. Four-Step Roadmap",
+            "detail": "Prioritize skill gaps, modernize pipelines, redesign career paths, and build trust"
+          }
+        ],
+        "futureScope": [
+          "Audit actual corporate reskilling completion rates against the projected 40% three-year target.",
+          "Measure retention and promotion equity inside agile AI-augmented pod structures."
+        ],
+        "whyImportant": "Large-scale executive and worker benchmark highlighting the shift in valued human skills from routine technical execution toward leadership and ethics."
+      }
     },
     {
       "id": "anthropic-frontier-deployment-enterprise-2024",
@@ -728,7 +1876,45 @@
         "Red-Teaming Methodologies: Prescribes structured adversarial testing combining automated probe suites with specialized human domain experts before production deployment.",
         "Auditing and Telemetry Governance: Recommends continuous monitoring of agent reasoning chains and automated detection of behavioral policy drift.",
         "Enterprise Accountability Blueprint: Outlines governance structures ensuring human operators retain ultimate operational responsibility for agentic workflow outputs."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Define sociotechnical risk evaluation standards and alignment safeguards for deploying frontier LLM agents in enterprise workflows.",
+          "Provide operational red-teaming, monitoring, and accountability protocols for production AI systems."
+        ],
+        "outcomes": [
+          "Classifies enterprise deployment risks across hallucination, prompt injection, confidential data leakage, and systemic bias.",
+          "Prescribes combining automated adversarial probes with domain-expert red-teaming and continuous reasoning-chain telemetry."
+        ],
+        "importantConcepts": [
+          "Constitutional Safeguards — Explicit behavioral principles guiding model self-critique and unsafe-action refusal",
+          "Hybrid Red-Teaming — Pairing automated adversarial evaluation suites with human domain specialists",
+          "Policy Drift Telemetry — Continuous auditing of production reasoning traces to detect silent behavioral degradation"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Risk Taxonomy",
+            "detail": "Map enterprise threats across injection attacks, privacy leaks, bias, and hallucination"
+          },
+          {
+            "stage": "2. Constitutional Guardrails",
+            "detail": "Embed explicit normative rules governing refusal and escalation boundaries"
+          },
+          {
+            "stage": "3. Pre-Deploy Red-Teaming",
+            "detail": "Execute automated plus human-expert adversarial stress tests prior to launch"
+          },
+          {
+            "stage": "4. Runtime Governance",
+            "detail": "Monitor reasoning chains continuously while keeping human operators legally accountable"
+          }
+        ],
+        "futureScope": [
+          "Develop standardized cross-vendor safety benchmarks for tool-calling enterprise agents with database write access.",
+          "Evaluate trade-offs between strict refusal guardrails and legitimate enterprise workflow completion."
+        ],
+        "whyImportant": "Pragmatic technical-governance blueprint showing CIOs and risk officers how to pair frontier capabilities with adversarial red-teaming and runtime telemetry."
+      }
     },
     {
       "id": "hbs-generative-readiness-workforce-2024",
@@ -753,7 +1939,45 @@
         "Core Capability Building: Argues that enterprise competitive moats depend on proprietary operational context embeddings rather than raw commercial model access.",
         "Change Management Resistance: Analyzes middle-management friction where department heads resist software that reduces their direct headcount and budgetary span.",
         "Executive Playbook: Prescribes creating centralized platform teams that package model APIs into secure, domain-specific internal enterprise developer tools."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Analyze how enterprise operating architectures convert individual generative AI time savings into durable firm-level strategic value.",
+          "Diagnose middle-management resistance and organizational bottlenecks blocking scale."
+        ],
+        "outcomes": [
+          "Introduces the Cognitive Reallocation metric tracking whether saved drafting hours shift to high-value customer work or vanish into admin churn.",
+          "Shows middle managers frequently resist AI initiatives perceived as shrinking headcount budgets and departmental authority."
+        ],
+        "importantConcepts": [
+          "AI Factory Evolution — Extending centralized data-and-model cores to power semi-autonomous worker copilots",
+          "Cognitive Reallocation — Measuring whether rescued employee hours convert into strategic value creation",
+          "Middle-Management Friction — Structural resistance when efficiency tools threaten managerial span and budget status"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. AI Factory Upgrade",
+            "detail": "Adapt centralized enterprise data architectures to serve conversational foundation models"
+          },
+          {
+            "stage": "2. Context Embedding",
+            "detail": "Ground generic models in proprietary operational workflows for defensible differentiation"
+          },
+          {
+            "stage": "3. Time Reallocation Audit",
+            "detail": "Track where saved employee hours flow to prevent dissipation into low-value busywork"
+          },
+          {
+            "stage": "4. Platform Enablement",
+            "detail": "Empower central platform teams to ship secure, domain-specific internal developer tools"
+          }
+        ],
+        "futureScope": [
+          "Quantify enterprise-wide P&L variance explained by cognitive reallocation discipline across multi-year cohorts.",
+          "Design incentive structures that reward middle managers for productivity per unit rather than headcount size."
+        ],
+        "whyImportant": "Actionable strategic diagnosis explaining why time savings fail to hit the bottom line without deliberate cognitive reallocation and incentive realignment."
+      }
     },
     {
       "id": "gartner-generative-ai-workplace-roadmap-2024",
@@ -778,7 +2002,45 @@
         "Composite AI Strategy: Advises combining generative models with symbolic rules, graph knowledge bases, and deterministic business logic to eliminate hallucination risks.",
         "Total Cost of Ownership (TCO): Warns that inference token costs and continuous evaluation harness maintenance frequently exceed initial vendor license budgets.",
         "Implementation Phasing: Prescribes a three-horizon rollout roadmap: Everyday AI (productivity apps), Game-Changing AI (custom workflows), and Frontier AI (autonomous agents)."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Position enterprise generative AI capabilities along an architectural maturity curve to guide corporate CIO investment timing.",
+          "Compare technical deployment topologies, total cost of ownership (TCO), and hallucination-mitigation patterns."
+        ],
+        "outcomes": [
+          "Identifies generative AI entering the Trough of Disillusionment as experimental pilots collide with technical debt, security gates, and unclear ROI.",
+          "Prescribes Composite AI—blending LLMs with knowledge graphs and deterministic rules—plus a three-horizon adoption roadmap."
+        ],
+        "importantConcepts": [
+          "Trough of Disillusionment — Post-hype phase where pilots stall on technical debt, security compliance, and TCO shocks",
+          "Composite AI Architecture — Combining probabilistic LLMs with symbolic knowledge graphs and deterministic business logic",
+          "Three-Horizon Roadmap — Phased progression across Everyday AI, Game-Changing workflows, and Frontier agents"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Hype Cycle Calibration",
+            "detail": "Separate speculative vendor promises from production-ready enterprise capabilities"
+          },
+          {
+            "stage": "2. Topology Decision Tree",
+            "detail": "Select among public multitenant APIs, private hosted models, and on-prem open weights"
+          },
+          {
+            "stage": "3. Composite Guardrails",
+            "detail": "Anchor generative outputs in deterministic rules and graph databases to curb hallucinations"
+          },
+          {
+            "stage": "4. TCO & Horizon Phasing",
+            "detail": "Budget ongoing inference/eval maintenance across Everyday, Custom, and Frontier phases"
+          }
+        ],
+        "futureScope": [
+          "Track how rapidly falling token inference prices alter build-versus-buy thresholds against evaluation harness costs.",
+          "Benchmark failure rates of pure LLM pipelines versus composite neuro-symbolic enterprise architectures."
+        ],
+        "whyImportant": "Clear CIO decision matrix curbing pilot sprawl by spotlighting hidden inference TCO, composite symbolic guardrails, and phased architecture."
+      }
     },
     {
       "id": "dellacqua-cybernetic-teammate-2026",
@@ -803,7 +2065,45 @@
         "Empirical Findings: Solo individuals equipped with AI matched the overall solution quality of two-person human teams, while teams with AI achieved the highest likelihood of producing top-decile concepts.",
         "Socio-Technical Mechanisms: AI dismantled functional silos—enabling technical specialists and commercial staff to produce balanced proposals—and elicited positive emotional engagement comparable to human teammates.",
         "Executive & Practical Implications: Organizations can redesign cross-functional workflows around smaller AI-augmented units while reserving human judgment for downstream evaluative selection."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Test experimentally whether generative AI can function as a \"cybernetic teammate\" that reshapes team performance, expertise sharing, and emotional engagement.",
+          "Compare solo workers and two-person human teams operating with and without generative AI on complex innovation tasks."
+        ],
+        "outcomes": [
+          "Solo professionals equipped with AI matched the overall solution quality of two-person human teams, while AI-assisted teams produced the most top-decile ideas.",
+          "AI bridged deep functional silos between R&D and commercial staff while eliciting positive emotional engagement rivaling human teammates."
+        ],
+        "importantConcepts": [
+          "Cybernetic Teammate — AI acting not as passive software but as a collaborative partner altering team boundaries and morale",
+          "Cross-Functional Silo Bridging — Enabling technical R&D and commercial marketers to generate balanced, cross-domain solutions",
+          "Solo-to-Team Parity — Individual with AI matching the output quality of an unassisted two-person human team"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Preregistered Field RCT",
+            "detail": "776 R&D and commercial professionals randomized across solo/team and AI/no-AI conditions"
+          },
+          {
+            "stage": "2. Product Innovation Task",
+            "detail": "Participants develop real new-product proposals requiring both technical and commercial framing"
+          },
+          {
+            "stage": "3. Quality & Silo Outcomes",
+            "detail": "AI lifts solo workers to human-team parity and eliminates cross-functional output skew"
+          },
+          {
+            "stage": "4. Org Restructure",
+            "detail": "Organizations can deploy leaner AI-augmented units while reserving human judgment for final selection"
+          }
+        ],
+        "futureScope": [
+          "Investigate whether reduced reliance on human cross-functional teammates weakens long-run interpersonal trust across departments.",
+          "Examine team coordination dynamics when multiple human members interact with divergent AI outputs simultaneously."
+        ],
+        "whyImportant": "Landmark 2026 Organization Science study proving generative AI alters team boundaries itself—allowing solo specialists to perform like cross-functional teams."
+      }
     },
     {
       "id": "cui-genai-high-skilled-work-2026",
@@ -828,7 +2128,45 @@
         "Empirical Findings: Developers provided with AI coding assistants achieved a 26.08% increase in completed tasks, alongside measurable gains in pull requests and code commits.",
         "Socio-Technical Mechanisms: Less experienced and junior developers exhibited higher tool adoption rates and significantly larger marginal productivity gains than senior engineers.",
         "Executive & Practical Implications: Enterprises deploying AI developer tooling capture the highest return by embedding tools into onboarding and junior engineering workflows while preserving senior architectural review."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Establish rigorous multi-firm causal estimates of how generative AI coding assistants affect productivity in complex software engineering.",
+          "Examine adoption and performance heterogeneity across junior versus senior enterprise developers."
+        ],
+        "outcomes": [
+          "Pooled analysis of three enterprise RCTs (4,867 developers) reveals a 26.08% increase in completed software tasks alongside higher pull requests and commits.",
+          "Junior and less experienced engineers exhibited markedly higher adoption rates and larger marginal productivity gains than senior architects."
+        ],
+        "importantConcepts": [
+          "Pooled Enterprise RCTs — Multi-firm randomized trials isolating causal coding assistant impact across 4,867 developers",
+          "26.08% Task Throughput Lift — Statistically robust productivity gain in real-world corporate engineering pipelines",
+          "Junior Adoption Gradient — Disproportionately higher usage and marginal output gains among early-career developers"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Multi-Firm RCT Pooling",
+            "detail": "Randomize AI coding assistant access across 4,867 developers inside three large enterprises"
+          },
+          {
+            "stage": "2. Repository Telemetry",
+            "detail": "Track completed tasks, commits, pull requests, and build metrics over production sprints"
+          },
+          {
+            "stage": "3. Heterogeneity Split",
+            "detail": "Observe +26.08% overall task completion led sharply by less experienced engineers"
+          },
+          {
+            "stage": "4. Engineering Governance",
+            "detail": "Embed assistants into junior onboarding while fortifying senior architectural code review"
+          }
+        ],
+        "futureScope": [
+          "Measure long-term code maintainability, technical debt, and defect rates two years after widespread coding-assistant adoption.",
+          "Test how senior code-review bottlenecks evolve when AI doubles junior pull-request volume."
+        ],
+        "whyImportant": "The gold-standard 2026 Management Science field evidence on high-skilled software work, proving substantial throughput gains alongside growing senior-review imperatives."
+      }
     },
     {
       "id": "acemoglu-simple-macroeconomics-of-ai-2025",
@@ -853,7 +2191,45 @@
         "Empirical Findings: Projects cumulative Total Factor Productivity (TFP) gains below 0.66% to 0.71% over a decade—and under 0.55% when accounting for hard-to-learn unstructured tasks.",
         "Socio-Technical Mechanisms: Argues that aggregate gains are constrained when automation shifts toward opaque tasks lacking clear evaluation criteria or introduces negative-value digital manipulation.",
         "Executive & Practical Implications: Tempering speculative GDP expectations, technology leaders should target verifiable task bottlenecks rather than assuming uniform firm-wide productivity windfalls."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Derive disciplined 10-year macroeconomic Total Factor Productivity (TFP) and GDP bounds for AI using task-based production theory.",
+          "Distinguish cleanly between easily verifiable routine tasks and hard-to-learn, context-dependent tasks."
+        ],
+        "outcomes": [
+          "Projects modest cumulative 10-year TFP gains below 0.66%–0.71%, dropping under 0.55% once unstructured tasks and negative-value manipulation are priced in.",
+          "Demonstrates that aggregate economic returns hinge on task verifiability rather than raw benchmark scores on closed problems."
+        ],
+        "importantConcepts": [
+          "Hulten's Theorem Task Bounds — Mapping task-level cost savings and labor share exposure into aggregate TFP limits",
+          "Hard-to-Learn Context Tasks — Complex workflows lacking clear evaluation labels where AI gains attenuate sharply",
+          "Negative-Value Digital Manipulation — GDP-neutral or welfare-reducing AI uses (e.g., addictive feeds, deepfake spam)"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Task-Based Production Model",
+            "detail": "Apply Hulten's theorem across routine verifiable vs. complex unstructured economic tasks"
+          },
+          {
+            "stage": "2. Exposure Calibration",
+            "detail": "Combine labor-share exposure estimates with empirical task cost-saving benchmarks"
+          },
+          {
+            "stage": "3. TFP Upper Bounding",
+            "detail": "Derive <0.71% baseline 10-year TFP lift, falling below 0.55% under context friction"
+          },
+          {
+            "stage": "4. Strategic Targeting",
+            "detail": "Advise leaders to focus AI capex on verifiable bottlenecks rather than expecting uniform windfalls"
+          }
+        ],
+        "futureScope": [
+          "Update task-verifiability parameters as reasoning models and formal verification tools tackle complex software and science workflows.",
+          "Quantify sectoral divergence between high-verifiability coding/finance and low-verifiability care/service sectors."
+        ],
+        "whyImportant": "Essential 2025 Economic Policy counterbalance to breathless GDP hype, anchoring strategic expectations in rigorous task-based macroeconomic accounting."
+      }
     },
     {
       "id": "choi-ai-improves-human-decision-making-2025",
@@ -878,7 +2254,45 @@
         "Empirical Findings: Professionals measurably improved decision quality and reduced both error frequency and magnitude, with the sharpest gains occurring during high-uncertainty opening phases.",
         "Socio-Technical Mechanisms: Younger professionals and lower-baseline performers captured disproportionately larger learning gains, revealing generational divergence in cognitive openness to algorithmic feedback.",
         "Executive & Practical Implications: Managers should deploy analytical AI as structured training scaffolding for ambiguous strategic decisions while designing targeted upskilling for tenured experts."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Test whether superhuman AI acts as an effective instructional catalyst improving unassisted human strategic decision-making.",
+          "Identify the uncertainty conditions and demographic cohorts capturing the largest cognitive learning gains."
+        ],
+        "outcomes": [
+          "Quasi-experimental analysis of 749,190 professional moves reveals measurable reductions in both error frequency and error magnitude post-AI release.",
+          "Learning gains peaked under high strategic uncertainty (opening phases) and favored younger, lower-baseline professionals."
+        ],
+        "importantConcepts": [
+          "Epistemic Scaffolding — AI serving as an objective benchmark that accelerates human strategic skill acquisition",
+          "Strategic Uncertainty Moderation — Superior human learning gains in ambiguous early-stage phases lacking rigid rules",
+          "Generational Cognitive Openness — Younger professionals adopting novel AI strategies faster than entrenched veterans"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Natural Experiment Shock",
+            "detail": "Track 749,190 professional moves before and after open-access superhuman AI release"
+          },
+          {
+            "stage": "2. Move-Quality Scoring",
+            "detail": "Benchmark every human decision against objective superhuman evaluation baselines"
+          },
+          {
+            "stage": "3. Uncertainty & Cohort Split",
+            "detail": "Confirm steepest error drops in ambiguous opening moves and among younger cohorts"
+          },
+          {
+            "stage": "4. Learning Design",
+            "detail": "Deploy analytical AI as structured training scaffolding paired with veteran upskilling"
+          }
+        ],
+        "futureScope": [
+          "Replicate instructional learning tests in ill-structured corporate strategy environments lacking clear payoff feedback.",
+          "Investigate whether AI-guided training converges human practitioners toward uniform strategic playbooks."
+        ],
+        "whyImportant": "Powerful 2025 Strategic Management Journal proof that AI need not deskill experts—when structured as transparent feedback, it measurably upgrades human judgment."
+      }
     },
     {
       "id": "stanford-hai-ai-index-2026",
@@ -903,7 +2317,45 @@
         "Empirical Findings: Private AI investment surged by over 127% with industry producing over 90% of notable frontier models, while specialized AI graduate programs grew alongside shifting labor skill requirements.",
         "Socio-Technical Mechanisms: Highlights a widening capabilities-governance gap as closed model transparency and compute concentration outpace standardized safety evaluations and educational adaptation.",
         "Executive & Practical Implications: Requires enterprise leaders to pair rapid AI capital allocation with independent evaluation harnesses, supply-chain resilience, and domain-specific governance protocols."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Track 2026 global AI investment trajectories, frontier model concentration, labor skill shifts, and institutional governance readiness.",
+          "Expose widening asymmetries between technical capability scaling and standardized enterprise safety evaluations."
+        ],
+        "outcomes": [
+          "Documents over 127% surge in private AI investment with industry producing more than 90% of notable frontier models.",
+          "Highlights a widening capabilities-governance gap as closed model opacity and compute concentration outpace independent safety auditing."
+        ],
+        "importantConcepts": [
+          "Capabilities-Governance Gap — Divergence between rapid frontier scaling and lagging standardized safety/audit readiness",
+          "Industry Frontier Dominance — Commercial labs producing >90% of milestone models amid rising compute concentration",
+          "Labor Skill Realignment — Expanding AI degree pipelines alongside shifting enterprise hiring specifications"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Longitudinal Benchmarking",
+            "detail": "Synthesize frontier evals, private capital datasets, Lightcast job postings, and policy metrics"
+          },
+          {
+            "stage": "2. Concentration Mapping",
+            "detail": "Document >127% investment jump and overwhelming industry share of frontier training"
+          },
+          {
+            "stage": "3. Governance Audit",
+            "detail": "Reveal lagging standardized safety harnesses and declining model transparency"
+          },
+          {
+            "stage": "4. Enterprise Mandate",
+            "detail": "Pair capital deployment with independent evaluation suites and supply-chain resilience"
+          }
+        ],
+        "futureScope": [
+          "Track international regulatory harmonization effects on enterprise open-weight versus proprietary model adoption.",
+          "Measure whether independent third-party evaluation bodies close the transparency gap in regulated sectors."
+        ],
+        "whyImportant": "The authoritative 2026 macro scorecard alerting executives and policymakers that capital deployment and model concentration have outrun governance readiness."
+      }
     },
     {
       "id": "dellacqua-falling-asleep-at-the-wheel-2022",
@@ -928,7 +2380,45 @@
         "Empirical Findings: Recruiters paired with very accurate AI became complacent, skipped independent evaluation, and performed worse on subtle edge cases than peers assisted by moderately flawed AI.",
         "Socio-Technical Mechanisms: Moderate friction preserves human epistemic engagement and continuous skill learning, whereas seamless automation erodes diagnostic capability.",
         "Executive & Practical Implications: Leaders must design intentional verification friction and periodic unassisted audits into AI workflows to prevent workforce deskilling."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Test experimentally how varying levels of AI predictive accuracy affect human vigilance, cognitive effort, and final decision quality.",
+          "Uncover whether highly accurate AI paradoxically degrades human oversight on subtle edge cases."
+        ],
+        "outcomes": [
+          "Recruiters paired with ultra-accurate AI became complacent, skipped independent candidate evaluation, and missed subtle flaws more often than peers using moderate AI.",
+          "Demonstrates that moderate friction sustains human epistemic engagement while seamless accuracy induces skill atrophy."
+        ],
+        "importantConcepts": [
+          "Falling Asleep at the Wheel — Cognitive disengagement and oversight atrophy triggered by consistently high AI accuracy",
+          "Beneficial Friction — Intentional imperfections or verification prompts preserving active human diagnostic scrutiny",
+          "Skill Atrophy Risk — Erosion of underlying domain judgment when workers stop practicing independent evaluation"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Three-Arm Field RCT",
+            "detail": "181 HR recruiters evaluate candidates under high-accuracy AI, moderate AI, or no-AI"
+          },
+          {
+            "stage": "2. Vigilance Erosion",
+            "detail": "High-accuracy AI users stop auditing candidate profiles and rubber-stamp recommendations"
+          },
+          {
+            "stage": "3. Edge-Case Penalty",
+            "detail": "Moderate-AI group outperforms high-AI group on deceptive cases by staying cognitively alert"
+          },
+          {
+            "stage": "4. Workflow Countermeasure",
+            "detail": "Embed deliberate verification friction and periodic unassisted audits into enterprise routines"
+          }
+        ],
+        "futureScope": [
+          "Test dynamic accuracy-perturbation or devil's-advocate nudges that sustain vigilance without sacrificing throughput.",
+          "Measure cumulative deskilling across multi-year horizons in recruiting, underwriting, and clinical triage."
+        ],
+        "whyImportant": "Classic field experiment exposing the counterintuitive danger of \"too good\" AI—showing why organizations must engineer deliberate verification friction."
+      }
     },
     {
       "id": "lee-genai-critical-thinking-chi-2025",
@@ -953,7 +2443,45 @@
         "Empirical Findings: Higher user confidence in GenAI significantly reduces self-reported critical thinking, whereas higher self-confidence in domain expertise increases critical oversight.",
         "Socio-Technical Mechanisms: Documents the emergence of cognitive offloading and homogenization of intellectual output when workers accept fluent drafts uncritically.",
         "Executive & Practical Implications: Calls on organizations to train workers in active response auditing and preserve domain mastery before scaling autonomous drafting tools."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Investigate how everyday workplace use of generative AI reshapes knowledge workers' critical thinking effort and cognitive workflows.",
+          "Identify psychological confidence drivers that determine whether workers blindly accept outputs or actively audit them."
+        ],
+        "outcomes": [
+          "Across 319 knowledge workers and 936 GenAI use cases, higher confidence in AI significantly reduced self-reported critical thinking effort.",
+          "Conversely, higher confidence in one's own domain expertise increased active verification, shifting cognition toward task stewardship."
+        ],
+        "importantConcepts": [
+          "Cognitive Offloading — Delegating information synthesis and evaluation effort to fluent generative drafts",
+          "Task Stewardship Shift — Evolution of human cognition from raw content creation toward prompt framing and output auditing",
+          "Confidence Asymmetry — Trust in AI suppressing scrutiny while self-confidence in domain mastery stimulates oversight"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Workplace Use-Case Survey",
+            "detail": "Analyze 936 real-world GenAI interactions reported by 319 diverse knowledge workers"
+          },
+          {
+            "stage": "2. Bloom Taxonomy Mapping",
+            "detail": "Trace cognitive effort shifts across retrieval, comprehension, analysis, and evaluation"
+          },
+          {
+            "stage": "3. Confidence Modeling",
+            "detail": "Contrast dampening effect of AI trust against protective effect of domain self-efficacy"
+          },
+          {
+            "stage": "4. Training Imperative",
+            "detail": "Preserve foundational domain mastery and teach structured response auditing before scaling"
+          }
+        ],
+        "futureScope": [
+          "Pair self-reported critical thinking measures with behavioral eye-tracking and error-injection audits.",
+          "Evaluate how early-career workers build the domain self-efficacy needed to challenge fluent AI drafts."
+        ],
+        "whyImportant": "Groundbreaking 2025 ACM CHI study proving that trust in GenAI suppresses critical thinking unless balanced by strong worker domain mastery."
+      }
     },
     {
       "id": "brynjolfsson-canaries-in-the-coal-mine-2025",
@@ -978,7 +2506,45 @@
         "Empirical Findings: Early-career workers (ages 22–25) in AI-exposed roles experienced 13–16% relative employment contractions driven by hiring freezes rather than wage cuts, while senior workers remained stable.",
         "Socio-Technical Mechanisms: Because generative AI codifies textbook explicit knowledge more readily than tacit institutional judgment, entry-level apprenticeship rungs absorb the initial shock.",
         "Executive & Practical Implications: Warns executives that cutting junior hiring today creates a future leadership and senior-expertise pipeline crisis within five years."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Detect early labor-market employment and wage impacts of generative AI across career tenure cohorts using high-frequency payroll microdata.",
+          "Test whether codified textbook knowledge exposure makes entry-level roles more vulnerable than senior tacit judgment roles."
+        ],
+        "outcomes": [
+          "Identifies a sharp 13–16% relative employment decline among early-career workers (ages 22–25) in AI-exposed occupations while senior employment holds steady.",
+          "Shows adjustment occurs primarily through entry-level hiring freezes rather than immediate wage cuts, threatening future senior talent pipelines."
+        ],
+        "importantConcepts": [
+          "Canary Cohort Signal — Ages 22–25 in AI-exposed roles absorbing the first measurable macro employment contraction",
+          "Hiring-Freeze Adjustment — Quantity contraction in junior headcount rather than nominal wage compression",
+          "Apprenticeship Pipeline Crisis — Long-term shortage of senior experts caused by hollowing out entry-level rungs"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Payroll Microdata Panel",
+            "detail": "Analyze high-frequency U.S. ADP payroll records segmented by age cohort and AI exposure"
+          },
+          {
+            "stage": "2. Cohort Divergence",
+            "detail": "Detect 13–16% relative employment drop for ages 22–25 alongside stable senior headcount"
+          },
+          {
+            "stage": "3. Knowledge Mechanism",
+            "detail": "Explicit entry-level textbook tasks codify easily whereas senior tacit judgment resists substitution"
+          },
+          {
+            "stage": "4. Pipeline Warning",
+            "detail": "Alert executives that halting junior hiring creates an acute leadership vacuum within five years"
+          }
+        ],
+        "futureScope": [
+          "Track whether displaced entry-level cohorts transition into adjacent non-exposed occupations or experience persistent earnings scars.",
+          "Evaluate corporate apprenticeship models that redesign junior roles around AI supervision and client synthesis."
+        ],
+        "whyImportant": "Pivotal 2025 empirical paper sounding the alarm on quiet junior hiring freezes—showing that AI erodes the bottom rung of the talent ladder first."
+      }
     }
   ]
 }

@@ -9,12 +9,54 @@
       "Delegation Over Tool Use: Organizational computing is shifting from passive software artifacts subordinate to human agency toward goal-directed agentic systems capable of task decomposition, external tool invocation, and recursive sub-agent delegation.",
       "Context Architecture as Organizational Design: Multi-agent collectives rely on persistent state traces, schemas, validators, and standardized protocols (such as MCP) rather than human socialization—making context engineering a core determinant of coordination cost.",
       "Principal-Agent Risks & Bounded Autonomy: Recursive delegation introduces classic moral hazard, compounding error cascades, and scope escalation, prompting organizations to enforce bounded autonomy and external authorization chains."
+    ],
+    "groups": [
+      {
+        "groupTitle": "1. From Passive Tool Use to Bidirectional Agentic Delegation",
+        "points": [
+          "Goal-Directed Autonomy: Organizational software is transitioning from passive, human-triggered tools to agentic artifacts capable of decomposing objectives, invoking external APIs, and executing multi-step plans.",
+          "Reciprocal Human-Agent Handoffs: Modern workflows feature bidirectional delegation where autonomous dispatchers and coding agents both accept directives from humans and initiate task transfers back to human operators.",
+          "Ergonomics of Agent-Computer Interfaces: Agentic execution quality depends as much on tailored Agent-Computer Interfaces (linters, structured viewers, deterministic tools) as on underlying model scale.",
+          "Compounding Skill Libraries: Long-horizon agents shift from stateless one-off prompting toward accumulating verified, vector-indexed executable routines that compound organizational capability over time.",
+          "Fragility Across Open Interfaces: Realistic desktop and stateful web benchmarks reveal steep reliability drops when agents operate over unstructured GUIs rather than deterministic APIs."
+        ]
+      },
+      {
+        "groupTitle": "2. Context Architecture, Protocols & Coordination Topologies",
+        "points": [
+          "Context Engineering as Org Design: Because software agents lack human socialization, persistent memory streams, reflection modules, schemas, and permissions replace informal culture as the primary coordination substrate.",
+          "Bureaucratic Standardization for Agents: Encoding formal Standard Operating Procedures (SOPs) and typed intermediate artifacts (PRDs, specs, schemas) sharply curtails cascading multi-agent hallucinations.",
+          "Contextual Transaction Costs: Naively mimicking human org charts in multi-agent chat chains creates lossy handoffs and verification overhead, often trailing shared-state topologies.",
+          "Interoperable Protocol Stacks: Emerging open standards for agent-to-tool (MCP) and agent-to-agent (A2A/ACP) communication shift deployments from brittle custom glue toward modular service ecosystems.",
+          "Programmable Human-Proxy Checkpoints: Conversable multi-agent frameworks embed human-in-the-loop supervisory nodes directly into message graphs to govern escalation and termination."
+        ]
+      },
+      {
+        "groupTitle": "3. Principal-Agent Risks, Bounded Autonomy & Economic Governance",
+        "points": [
+          "Multi-Agent Moral Hazard: Nested sub-agent delegation reproduces classic principal-agent pathologies—asymmetric information, specification gaming, and covert misgeneralization—that pure prompt tuning cannot solve.",
+          "Pass^k Policy Consistency Gaps: Agents that succeed once in isolated runs frequently violate compound business rules across repeated stateful user interactions, requiring deterministic rule engines.",
+          "Bounded Autonomy Preferences: Empirical studies of workplace delegation show humans welcome autonomous execution for routine tasks while insisting on retained sign-off, reversibility, and moral accountability.",
+          "Norm-Based Ecological Guardrails: Shared human-AI ecologies require adaptive norm-based coordination and explicit expectation monitoring to maintain predictability in open-ended contexts.",
+          "Intelligent Authority Contracts: Formal delegation protocols are moving from ad-hoc routing toward dynamic capability verification, reversible authority grants, and traceable trust calibration."
+        ]
+      },
+      {
+        "groupTitle": "4. Synthetic Societies, Agent Economies & Institutional Rails",
+        "points": [
+          "Interview-Grounded Social Simulacra: Large-scale generative agent cohorts anchored in rich qualitative interviews replicate human survey and behavioral responses at high fidelity for organizational pre-testing.",
+          "Homo Silicus Economic Pilots: Economists and strategists use endowment-conditioned LLM agents to stress-test pricing, fairness, and incentive designs prior to costly live field experiments.",
+          "Emergent Agent Marketplaces: As autonomous agents negotiate, contract, and transact at machine speed, market efficiency hinges on mitigating algorithmic collusion and asymmetric verification.",
+          "Digital Institutional Infrastructure: Welfare gains in an economy of AI agents depend on robust identity, reputation, liability, and dispute-resolution rails rather than raw model intelligence alone.",
+          "Governance of Synthetic Twins: High-fidelity simulated populations accelerate mixed-methods organizational research while raising urgent consent, privacy, and representation governance obligations."
+        ]
+      }
     ]
   },
   "topicRelevance": {
     "title": "Topic Relevance Today: Agentic AI & Multi-Agent Organizing",
-    "verifiedDate": "2026-11-28",
-    "verifiedUtc": "2026-11-28T07:04:30Z",
+    "verifiedDate": "2026-11-29",
+    "verifiedUtc": "2026-11-29T08:51:42Z",
     "timeServer": "time.cloudflare.com (NTP UDP:123)",
     "verdict": "High-priority frontier research area: enterprise deployment has pivoted from single-prompt chatbots to multi-step agentic workflows, creating urgent gaps in organizational design, principal-agent theory, and delegation accountability.",
     "worthLookingInto": "Yes—emphatically so. As of late 2026, agentic workflows have crossed from prototype benchmarks into production software engineering, procurement, and analytical orchestration, yet management and IS theories lag behind technical capability.",
@@ -22,7 +64,49 @@
     "topResearchers": "Aaron Baird & Likoebe Maruping (agentic IS delegation); Joon Sung Park & Michael S. Bernstein (generative agents); John J. Horton, Gillian Hadfield & Andrew Koh (agentic economic systems); Thomas Grisold, Nicholas Berente & Stefan Seidel (human-AI ecologies); Marta Stelmaszak & Carsten Sørensen (algorithmic delegation); Shunyu Yao (ReAct/Tau-bench); Nenad Tomašev & Simon Osindero (intelligent delegation).",
     "futureTrend": "Convergence of organizational economics (incomplete contracting, nested principal-agent models) with formal multi-agent authorization protocols, shifting research focus from 'can an agent finish a benchmark task' to 'how hybrid human-agent organizations allocate liability, authority, and verification bandwidth.'",
     "researcherRelevance": "Highly relevant for management, IS, economics, and systems scholars. Caution: pure prompt-wrapper benchmarks age out within 6–12 months as base models absorb scaffolding; enduring academic contributions must anchor on structural mechanisms (delegation boundaries, transaction costs, liability, or field RCTs) rather than model-specific tricks.",
-    "coreOutcomes": "Formal frameworks for human-agent delegation and bounded autonomy; empirical measurement of error cascades and verification overhead in multi-agent teams; economic models of emergent agent markets; and organizational architectures that preserve human accountability."
+    "coreOutcomes": "Formal frameworks for human-agent delegation and bounded autonomy; empirical measurement of error cascades and verification overhead in multi-agent teams; economic models of emergent agent markets; and organizational architectures that preserve human accountability.",
+    "groups": [
+      {
+        "groupTitle": "1. Strategic Worth & 2026 Enterprise Inflection",
+        "points": [
+          "Production Shift to Multi-Step Agents: As of late 2026, enterprise AI has moved decisively from single-turn chatbots into autonomous engineering, customer service, and analytical orchestration.",
+          "Theory Lagging Technical Capability: While agentic toolchains execute multi-hour workflows, organizational design, accountability, and contracting theories remain nascent—creating huge scholarly upside.",
+          "Bridging Computer Science & Org Theory: Research on agentic organizing directly unites systems architecture, microeconomic contract theory, HCI ergonomics, and MIS delegation models.",
+          "High Executive Urgency: Engineering and business leaders urgently need evidence-based blueprints for bounded autonomy, verification budgets, and failure recovery before scaling autonomous fleets.",
+          "Reconfiguring Firm Boundaries: Lower contextual transaction costs and interoperable agent protocols are reshaping make-vs-buy decisions, team topologies, and platform labor dynamics."
+        ]
+      },
+      {
+        "groupTitle": "2. Publishing Momentum & Flagship Scholarly Voices",
+        "points": [
+          "Top Management & IS Breakthroughs: MIS Quarterly anchors conceptual and field rigor with landmark papers on agentic IS delegation, reversed algorithmic delegation, and human-AI ecologies.",
+          "Flagship ML & HCI Venues: NeurIPS, ICLR, ACL, and ACM UIST drive foundational architectures and empirical benchmarks including ReAct, MetaGPT, SWE-agent, OSWorld, and Generative Agents.",
+          "Economics & Institutional Synthesis: Leading 2025–2026 working papers from NBER and arXiv formalize Homo silicus simulations, economies of AI agents, and multi-agent principal-agent contracts.",
+          "Leading Scholarly Clusters: Key voices include Aaron Baird, Likoebe Maruping, Marta Stelmaszak, Carsten Sørensen, Thomas Grisold, Nicholas Berente, Stefan Seidel, Joon Sung Park, and Michael S. Bernstein.",
+          "Technical & Economic Pioneers: Foundational contributions span Shunyu Yao, Karthik Narasimhan, John J. Horton, Gillian K. Hadfield, Andrew Koh, Nenad Tomašev, Simon Osindero, and Canhui Liu."
+        ]
+      },
+      {
+        "groupTitle": "3. Methodological Rigor, Pitfalls & Saturation Traps",
+        "points": [
+          "Avoid Ephemeral Prompt Wrappers: Studies built solely around bespoke prompt scaffolding age out within 6–12 months as foundation models internalize basic planning and tool-use loops.",
+          "Anchor on Enduring Mechanisms: Durable academic papers isolate structural variables—delegation boundaries, contextual transaction costs, moral hazard, error cascades, or field RCT outcomes.",
+          "Report Pass^k Over Best-of-N: Evaluating agentic reliability requires reporting repeated-run consistency (pass^k) and policy compliance under stateful mutations, not cherry-picked single successes.",
+          "Guard Against Anthropomorphic Fallacies: Copying human organizational charts onto agent collectives often degrades accuracy and inflates token latency relative to shared-state verification architectures.",
+          "Audit Synthetic Simulation Validity: When deploying generative agent populations or Homo silicus pilots, researchers must benchmark against human test-retest baselines and probe training-corpus bias."
+        ]
+      },
+      {
+        "groupTitle": "4. Future Horizon & Critical Research Outcomes",
+        "points": [
+          "Formal Delegation & Trust Protocols: Next-generation architectures will operationalize reversible authority grants, capability attestation, and dynamic escalation across nested human-agent networks.",
+          "Deterministic-Probabilistic Hybrids: High-reliability enterprise deployments will pair probabilistic reasoning agents with deterministic policy engines, formal validators, and rollback sandboxes.",
+          "Measuring Verification Overhead: Empirical management studies will quantify the hidden human supervision and audit tax required to govern autonomous multi-agent outputs safely.",
+          "Agent Market & Liability Design: Interdisciplinary legal-economic scholarship will define agent identity standards, collusion detection, and tort/contract liability for autonomous transactions.",
+          "Human-Preserving Workplace Design: Future organizational studies will establish exactly which judgment, mentorship, and accountability roles must remain human-governed under bounded autonomy."
+        ]
+      }
+    ]
   },
   "papers": [
     {
@@ -48,7 +132,45 @@
         "Empirical Findings: Establishes analytical propositions distinguishing passive tool use from reciprocal delegation where software can both receive and initiate task transfers.",
         "Socio-Technical Mechanisms: Highlights how agency shifts from unilateral human control toward negotiated human-agent task boundaries and shared accountability.",
         "Executive & Practical Implications: Guides system designers and managers to explicitly specify decision rights and handoff protocols before deploying autonomous software."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Relax the classical Information Systems assumption that IT artifacts are purely passive tools subordinate to unilateral human intention.",
+          "Develop a formal theoretical framework explaining bidirectional task delegation both from humans to agentic IS artifacts and from artifacts to humans."
+        ],
+        "outcomes": [
+          "Defines four core agentic IS endowments—perception, deliberation, actuation, and learning—alongside delegation appraisal, distribution, and coordination mechanisms.",
+          "Establishes analytical propositions distinguishing four delegation archetypes: directing, delegating, consulting, and coordinating across human-agent dyads."
+        ],
+        "importantConcepts": [
+          "Agentic IS Artifacts — Software systems possessing autonomous goal-pursuit and decision capabilities",
+          "Bidirectional Delegation — Reciprocal task transfers initiated by either human or algorithmic actors",
+          "Delegation Archetypes — Directing, delegating, consulting, and coordinating human-agent dyad modes"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Agentic Endowments",
+            "detail": "Specify human and software preferences, roles, and autonomous decision capabilities"
+          },
+          {
+            "stage": "2. Delegation Appraisal",
+            "detail": "Evaluate comparative competence, risk tolerance, and task transferability"
+          },
+          {
+            "stage": "3. Reciprocal Transfer",
+            "detail": "Execute human-to-agent or agent-to-human handoffs via formal rights allocation"
+          },
+          {
+            "stage": "4. Dyadic Coordination",
+            "detail": "Sustain shared accountability and mutual adjustment across ongoing workflows"
+          }
+        ],
+        "futureScope": [
+          "Test propositions empirically in multi-agent enterprise settings where software delegates subtasks across multiple human departments.",
+          "Extend dyadic delegation theory to nested human-agent-agent chains with dynamic authority renegotiation."
+        ],
+        "whyImportant": "This MIS Quarterly classic anticipated the rise of autonomous AI workflows years before LLM agents went mainstream, giving management scholars the foundational vocabulary for bidirectional human-software delegation."
+      }
     },
     {
       "id": "yao-react-synergizing-reasoning-acting-2022",
@@ -73,7 +195,45 @@
         "Empirical Findings: Outperforms reasoning-only and action-only baselines by grounding intermediate reasoning steps in external retrieved observations.",
         "Socio-Technical Mechanisms: Produces human-inspectable thought-action-observation trajectories that improve auditability and failure diagnosis.",
         "Executive & Practical Implications: Forms the foundational loop underlying enterprise agentic copilots, retrieval agents, and auditable workflow automation."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Overcome the separate limitations of hallucination-prone chain-of-thought reasoning and blind action-only policies in language models.",
+          "Interleave internal verbal reasoning traces with external environment actions inside a unified sequential decision loop."
+        ],
+        "outcomes": [
+          "Outperforms reasoning-only and acting-only baselines across multi-hop QA, fact verification, and interactive text environments by grounding thoughts in retrieved observations.",
+          "Generates transparent thought-action-observation trajectories that let developers inspect, debug, and intervene in intermediate agent logic."
+        ],
+        "importantConcepts": [
+          "Interleaved Reasoning-Acting — Alternating verbal planning steps with external API or tool calls",
+          "Observation Grounding — Anchoring intermediate model beliefs in real retrieved environment feedback",
+          "Trajectory Auditability — Human-readable execution traces enabling post-hoc error diagnosis"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Verbal Thought",
+            "detail": "Model decomposes goal and formulates next sub-plan in natural language"
+          },
+          {
+            "stage": "2. External Action",
+            "detail": "Agent invokes search, API, or environment command based on reasoning step"
+          },
+          {
+            "stage": "3. Grounded Observation",
+            "detail": "Environment returns deterministic factual output back into model context"
+          },
+          {
+            "stage": "4. Iterative Convergence",
+            "detail": "Loop repeats until grounded evidence supports a verifiable final response"
+          }
+        ],
+        "futureScope": [
+          "Combine ReAct loops with reinforcement learning and formal safety constraints for high-stakes enterprise execution.",
+          "Study latency-accuracy trade-offs when scaling interleaved thought trajectories across multi-agent pipelines."
+        ],
+        "whyImportant": "ReAct established the core cognitive loop powering modern enterprise AI agents, demonstrating that pairing inspectable reasoning traces with external tool calls drastically reduces ungrounded hallucinations."
+      }
     },
     {
       "id": "park-generative-agents-simulacra-2023",
@@ -98,7 +258,45 @@
         "Empirical Findings: Agents spontaneously diffused invitations, coordinated group events, and formed persistent social relationships without scripted rules.",
         "Socio-Technical Mechanisms: Demonstrates that structured memory reflection transforms stateless language models into temporally coherent organizational actors.",
         "Executive & Practical Implications: Enables organizational researchers and managers to prototype social coordination dynamics and policy rollouts in synthetic sandboxes."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Design a computational architecture enabling LLM agents to maintain believable, temporally coherent social behavior over extended interactions.",
+          "Test whether persistent memory, periodic reflection, and dynamic planning produce emergent community coordination without hard-coded scripts."
+        ],
+        "outcomes": [
+          "In a 25-agent simulated town (\"Smallville\"), agents autonomously spread information, coordinated a Valentine's Day party, and formed evolving interpersonal ties.",
+          "Ablation studies proved that memory stream, reflection, and planning modules are all essential to sustain believable long-horizon agency."
+        ],
+        "importantConcepts": [
+          "Episodic Memory Stream — Chronological natural-language log retrieved by recency, importance, and relevance",
+          "Higher-Level Reflection — Periodic synthesis of raw observations into abstract beliefs and social inferences",
+          "Emergent Social Coordination — Unscripted group diffusion and event planning arising from local interactions"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Experience Logging",
+            "detail": "Agent perceives environment events and records timestamped entries in memory stream"
+          },
+          {
+            "stage": "2. Weighted Retrieval",
+            "detail": "Context query fetches salient memories scored by recency, importance, and relevance"
+          },
+          {
+            "stage": "3. Reflection Synthesis",
+            "detail": "Model periodically abstracts observations into durable behavioral generalizations"
+          },
+          {
+            "stage": "4. Hierarchical Planning",
+            "detail": "Daily and hourly action plans update dynamically as new social observations arrive"
+          }
+        ],
+        "futureScope": [
+          "Validate synthetic organizational simulations against real-world workplace communication logs and team experiments.",
+          "Investigate ethical guardrails against sycophancy, bias amplification, and parasocial attachment in persistent agents."
+        ],
+        "whyImportant": "This landmark ACM UIST paper showed how memory and reflection convert stateless language models into persistent social actors, inaugurating generative agent-based modeling for organizations."
+      }
     },
     {
       "id": "horton-homo-silicus-economic-agents-2023",
@@ -123,7 +321,45 @@
         "Empirical Findings: Synthetic agents qualitatively reproduce directional comparative statics observed in landmark human behavioral experiments.",
         "Socio-Technical Mechanisms: Exposes both the promise of rapid experimental pre-testing and the risk of training-corpus bias distorting synthetic behavior.",
         "Executive & Practical Implications: Gives researchers and strategy teams a low-cost simulation layer to pilot incentive designs prior to live field experiments."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Evaluate whether large language models conditioned on explicit endowments and constraints can act as \"Homo silicus\"—simulated economic subjects.",
+          "Test whether LLM cohorts reproduce classic comparative statics from landmark human behavioral economics experiments."
+        ],
+        "outcomes": [
+          "Successfully replicated directional behavioral patterns across classic fairness, minimum wage, status quo bias, and social preference experiments.",
+          "Demonstrated how prompt-varied endowments allow researchers to rapidly prototype experimental treatments before committing costly field budgets."
+        ],
+        "importantConcepts": [
+          "Homo Silicus — Computational economic agent simulated via pretrained language models",
+          "Comparative Statics Replication — Testing directional behavioral shifts under controlled endowment changes",
+          "Silicon Pre-Testing — Low-cost synthetic piloting of market and incentive mechanisms prior to human trials"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Endowment Framing",
+            "detail": "Specify agent persona, preferences, budget constraints, and institutional rules"
+          },
+          {
+            "stage": "2. Treatment Perturbation",
+            "detail": "Vary economic parameters systematically across parallel synthetic cohorts"
+          },
+          {
+            "stage": "3. Simulated Choice",
+            "detail": "Generate structured economic decisions and justifications from conditioned LLMs"
+          },
+          {
+            "stage": "4. Human Calibration",
+            "detail": "Compare synthetic comparative statics against empirical human benchmarks to spot bias"
+          }
+        ],
+        "futureScope": [
+          "Quantify where training-corpus memorization inflates replication fidelity versus genuine out-of-sample economic generalization.",
+          "Integrate Homo silicus cohorts with equilibrium market simulators to study multi-agent price and contract dynamics."
+        ],
+        "whyImportant": "Economists and strategy scholars gain a rapid, inexpensive experimental sandbox for pre-testing organizational incentives and policy designs before running expensive live RCTs."
+      }
     },
     {
       "id": "schick-toolformer-language-models-2023",
@@ -148,7 +384,45 @@
         "Empirical Findings: Tool-augmented compact models substantially outperform much larger unassisted models on deterministic computation and factual lookup.",
         "Socio-Technical Mechanisms: Marks the architectural separation between probabilistic language reasoning and deterministic enterprise system execution.",
         "Executive & Practical Implications: Underscores that enterprise agent reliability depends on binding probabilistic models to deterministic APIs."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Enable language models to decide autonomously when to call external tools, which arguments to pass, and how to integrate returned outputs.",
+          "Train tool-use capabilities in a self-supervised manner without requiring massive human-annotated API demonstration datasets."
+        ],
+        "outcomes": [
+          "Using loss-based filtering on synthetic API insertions, a 6.7B Toolformer model substantially outperformed much larger unassisted models on arithmetic, QA, and calendar tasks.",
+          "Established a generalizable recipe for binding probabilistic next-token predictors to deterministic calculators, search engines, and translators."
+        ],
+        "importantConcepts": [
+          "Self-Supervised API Learning — Retaining synthetic tool calls that strictly lower next-token prediction loss",
+          "Deterministic Offloading — Routing arithmetic, lookup, and calendar logic out of neural weights to exact APIs",
+          "Zero-Shot Tool Triggering — Autonomous model judgment on when external invocation beats internal recall"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Candidate Sampling",
+            "detail": "Prompt model to insert potential API calls across unlabeled text corpora"
+          },
+          {
+            "stage": "2. API Execution",
+            "detail": "Execute candidate tool invocations against calculators, search, or calendar endpoints"
+          },
+          {
+            "stage": "3. Loss-Delta Filtering",
+            "detail": "Keep only API insertions whose returned values reduce future token perplexity"
+          },
+          {
+            "stage": "4. Tool-Augmented Fine-Tuning",
+            "detail": "Fine-tune model on filtered corpus to invoke external tools autonomously at inference"
+          }
+        ],
+        "futureScope": [
+          "Extend self-supervised loss filtering to multi-step enterprise workflows with stateful write operations and rollback costs.",
+          "Audit security boundaries when self-taught tool callers interact with authenticated internal company APIs."
+        ],
+        "whyImportant": "Toolformer clarified a foundational architectural principle for enterprise AI: do not expect probabilistic language models to do deterministic math or retrieval internally—bind them to exact external tools."
+      }
     },
     {
       "id": "li-camel-communicative-agents-2023",
@@ -173,7 +447,45 @@
         "Empirical Findings: Role specialization sustains goal alignment across multi-turn dialogues while exposing failure modes like conversation loops and role flipping.",
         "Socio-Technical Mechanisms: Shows how explicit role boundaries stabilize autonomous division of labor without continuous human prompting.",
         "Executive & Practical Implications: Highlights the necessity of termination criteria and supervision guards in automated multi-agent loops."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Explore autonomous cooperation between communicative LLM agents without continuous human prompt intervention.",
+          "Test whether structured role-playing with inception prompting keeps multi-turn agent dialogues aligned on complex tasks."
+        ],
+        "outcomes": [
+          "Introduced the role-playing framework pairing an AI User (directive planner) and AI Assistant (executor), generating large conversational datasets across coding and science.",
+          "Cataloged key multi-agent failure pathologies including role flipping, endless polite acknowledgments, and premature termination."
+        ],
+        "importantConcepts": [
+          "Inception Prompting — Initial system directives locking each agent into complementary task roles",
+          "Dyadic Role Specialization — Separating planning authority (AI User) from execution (AI Assistant)",
+          "Autonomous Dialogue Drift — Failure modes such as role reversal, repetition loops, and goal erosion"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Task Specification",
+            "detail": "Human provides initial high-level goal refined by task-specifier agent"
+          },
+          {
+            "stage": "2. Inception Role Assignment",
+            "detail": "Initialize AI User and AI Assistant with strict asymmetric role prompts"
+          },
+          {
+            "stage": "3. Iterative Turn-Taking",
+            "detail": "AI User issues step-by-step instructions while AI Assistant returns concrete solutions"
+          },
+          {
+            "stage": "4. Termination Guards",
+            "detail": "Halt multi-turn loop upon verified task completion or loop-detection threshold"
+          }
+        ],
+        "futureScope": [
+          "Replace fragile prompt-only role separation with typed message schemas and programmatic termination validators.",
+          "Investigate optimal span of control when scaling from two-agent dyads to multi-role organizational hierarchies."
+        ],
+        "whyImportant": "CAMEL offered an early empirical window into autonomous multi-agent division of labor, revealing both the productivity of role separation and why unguarded agent loops easily derail."
+      }
     },
     {
       "id": "shinn-reflexion-verbal-reinforcement-2023",
@@ -198,7 +510,45 @@
         "Empirical Findings: Achieves substantial pass-rate gains over single-pass baselines by converting execution failures into actionable verbal heuristics.",
         "Socio-Technical Mechanisms: Mirrors organizational after-action reviews, encoding tacit error lessons into inspectable natural-language context.",
         "Executive & Practical Implications: Demonstrates how organizations can accumulate operational reliability via structured agent memory rather than costly retraining."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Enable language agents to learn from execution failures across sequential trials without expensive gradient fine-tuning.",
+          "Convert binary or sparse environment feedback into structured natural-language self-reflection stored in episodic memory."
+        ],
+        "outcomes": [
+          "Achieved substantial accuracy gains across AlfWorld sequential decision-making, HotpotQA reasoning, and HumanEval coding benchmarks.",
+          "Showed that verbal self-critique acts as an inspectable surrogate for reinforcement learning weight updates."
+        ],
+        "importantConcepts": [
+          "Verbal Reinforcement Learning — Converting scalar failure signals into actionable natural-language critiques",
+          "Episodic Reflection Buffer — Sliding memory of prior trial diagnoses injected into subsequent context",
+          "Weight-Free Adaptation — Improving operational reliability at inference time without retraining model weights"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Trial Execution",
+            "detail": "Actor agent attempts sequential task or code generation in target environment"
+          },
+          {
+            "stage": "2. Failure Evaluation",
+            "detail": "Evaluator scores trajectory success via unit tests, heuristics, or reward signal"
+          },
+          {
+            "stage": "3. Verbal Self-Reflection",
+            "detail": "Self-reflection module diagnoses root error cause and writes corrective heuristic"
+          },
+          {
+            "stage": "4. Memory-Guided Retry",
+            "detail": "Episodic reflections prepend to next trial context to prevent repeating mistakes"
+          }
+        ],
+        "futureScope": [
+          "Examine how verbal reflection logs can be audited and consolidated into shared team-level organizational playbooks.",
+          "Guard against spurious self-critiques where agents rationalize wrong hypotheses across repeated retries."
+        ],
+        "whyImportant": "Reflexion mirrors organizational after-action reviews, showing leaders how agents can compound operational reliability via structured episodic memory rather than costly model retraining."
+      }
     },
     {
       "id": "yao-tree-of-thoughts-2023",
@@ -223,7 +573,45 @@
         "Empirical Findings: Raises task success dramatically on problems requiring non-myopic planning and revision where greedy decoding fails.",
         "Socio-Technical Mechanisms: Parallels dual-process cognitive theory (System 2 deliberation) through inference-time compute allocation.",
         "Executive & Practical Implications: Clarifies cost-accuracy trade-offs when managers deploy higher-latency deliberative agents for high-stakes planning."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Overcome the myopic left-to-right token commitment of standard chain-of-thought prompting on problems requiring foresight.",
+          "Frame LLM deliberation as heuristic tree search with lookahead evaluation and backtracking over coherent intermediate thoughts."
+        ],
+        "outcomes": [
+          "Raised problem-solving accuracy dramatically on combinatorial search (Game of 24), mini-crosswords, and constrained planning where single-pass decoding fails.",
+          "Demonstrated how inference-time compute allocation unlocks System-2-style deliberative planning."
+        ],
+        "importantConcepts": [
+          "Thought Decomposition — Partitioning reasoning into coherent intermediate steps rather than single tokens",
+          "Heuristic State Evaluation — Prompting the model to score branch promise before expanding search",
+          "Deliberative Backtracking — Abandoning dead-end reasoning paths via BFS or DFS tree traversal"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Branch Generation",
+            "detail": "Sample multiple candidate intermediate thoughts from current problem state"
+          },
+          {
+            "stage": "2. Value Assessment",
+            "detail": "Evaluator scores each branch as sure, maybe, or impossible toward goal"
+          },
+          {
+            "stage": "3. Tree Search Traversal",
+            "detail": "Expand top-scoring branches via breadth-first or depth-first search with lookahead"
+          },
+          {
+            "stage": "4. Verified Solution",
+            "detail": "Backtrack from dead ends until a valid complete solution path emerges"
+          }
+        ],
+        "futureScope": [
+          "Develop adaptive compute routing so agents invoke expensive tree search only on high-ambiguity decision nodes.",
+          "Pair search-based deliberation with external formal verifiers to eliminate self-evaluation blind spots."
+        ],
+        "whyImportant": "Tree of Thoughts formalized inference-time compute scaling, clarifying for engineering leaders when higher-latency deliberative agents justify their cost on complex planning tasks."
+      }
     },
     {
       "id": "wang-voyager-embodied-agent-2023",
@@ -248,7 +636,45 @@
         "Empirical Findings: Achieves far broader exploration and faster capability compounding than memoryless or RL-only agents.",
         "Socio-Technical Mechanisms: Operationalizes organizational routine codification—turning one-off problem solving into reusable modular competencies.",
         "Executive & Practical Implications: Illustrates how enterprise agents gain compounding value when verified tool scripts are curated into organizational skill libraries."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Build an open-ended lifelong learning agent capable of continuous exploration and skill acquisition without gradient updates.",
+          "Codify verified behaviors into a growing, reusable library of executable code skills."
+        ],
+        "outcomes": [
+          "Unlocked markedly broader technology trees and faster zero-shot generalization in Minecraft than memoryless or RL baselines.",
+          "Proved that iterative code-execution verification paired with a vector-indexed skill library enables compounding capability growth."
+        ],
+        "importantConcepts": [
+          "Automatic Curriculum — Dynamic task generator proposing frontier challenges matched to current competence",
+          "Executable Skill Library — Persistent vector-indexed repository of verified, composable code routines",
+          "Iterative Execution Critique — Self-debugging code skills using environment state and error feedback"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Curriculum Proposal",
+            "detail": "Propose next learnable objective conditioned on inventory and mastery state"
+          },
+          {
+            "stage": "2. Skill Retrieval & Synthesis",
+            "detail": "Query vector library for relevant prior routines and compose new executable script"
+          },
+          {
+            "stage": "3. Environment Verification",
+            "detail": "Run generated skill in live sandbox and refine via execution errors and feedback"
+          },
+          {
+            "stage": "4. Library Codification",
+            "detail": "Index verified routine by description for future compositional reuse across tasks"
+          }
+        ],
+        "futureScope": [
+          "Apply automated skill-library curation to enterprise RPA and internal developer tooling with versioned deprecation.",
+          "Study governance controls to prevent poisoned or brittle routines from propagating through shared skill repositories."
+        ],
+        "whyImportant": "Voyager operationalizes organizational routine codification for AI agents, demonstrating how turning one-off problem solving into reusable verified scripts drives compounding productivity."
+      }
     },
     {
       "id": "qian-chatdev-communicative-agents-2023",
@@ -273,7 +699,45 @@
         "Empirical Findings: Role-separated critique and self-debugging reduce syntax defects and hallucinated dependencies compared to single-agent prompting.",
         "Socio-Technical Mechanisms: Emulates functional division of labor and peer review loops inside a purely synthetic organizational topology.",
         "Executive & Practical Implications: Provides an experimental testbed for studying how organizational structure shapes automated software output quality."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Model a complete virtual software firm powered exclusively by specialized LLM agents communicating in natural language.",
+          "Test whether sequential functional role decomposition (\"chat chains\") reduces coding hallucinations compared to single-agent prompts."
+        ],
+        "outcomes": [
+          "Structured waterfall chat chains across CEO, CTO, programmer, reviewer, and tester roles generated complete executable software packages with fewer syntax defects.",
+          "Revealed that dyadic peer review between coder and tester agents catches hallucinated dependencies effectively."
+        ],
+        "importantConcepts": [
+          "Chat Chain Topology — Sequential decomposition of lifecycle phases into dyadic role conversations",
+          "Communicative De-Hallucination — Structured back-and-forth verification resolving ambiguous specs before coding",
+          "Synthetic Firm Division — Assigning executive, architectural, engineering, and QA personas to agents"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Phase Decomposition",
+            "detail": "Split software lifecycle into design, coding, testing, and documentation stages"
+          },
+          {
+            "stage": "2. Dyadic Chat Chain",
+            "detail": "Pair instructor and assistant role agents to resolve each atomic subtask"
+          },
+          {
+            "stage": "3. Cross-Role Critique",
+            "detail": "Reviewer and tester agents inspect artifacts and trigger targeted bug-fix loops"
+          },
+          {
+            "stage": "4. Artifact Integration",
+            "detail": "Assemble verified code, tests, and manuals into cohesive project deliverable"
+          }
+        ],
+        "futureScope": [
+          "Compare waterfall chat chains against agile, parallel, and shared-state topologies on complex multi-file repositories.",
+          "Quantify token cost and latency overhead per defect caught across alternative virtual team topologies."
+        ],
+        "whyImportant": "ChatDev turned organizational structure into a testable software variable, giving researchers a concrete sandbox to evaluate how division of labor shapes automated output quality."
+      }
     },
     {
       "id": "zhou-webarena-autonomous-agents-2023",
@@ -298,7 +762,45 @@
         "Empirical Findings: Early frontier LLM agents achieved modest end-to-end success (~14%) relative to human baselines (~78%), failing on state tracking and recovery.",
         "Socio-Technical Mechanisms: Exposes the gap between static benchmark accuracy and open-ended execution across messy real-world software interfaces.",
         "Executive & Practical Implications: Warns leaders against premature autonomous deployment without deterministic verification and rollback controls."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Replace static, toy web-navigation tests with a self-hosted, realistic multi-application browser environment.",
+          "Measure true end-to-end autonomous task completion across stateful enterprise-like interfaces."
+        ],
+        "outcomes": [
+          "Created 812 reproducible tasks across e-commerce, GitLab, Reddit-like forums, and CMS admin consoles with programmatic state checks.",
+          "Exposed a stark reliability gap: early frontier agents achieved ~14% success versus ~78% for humans due to state-tracking and recovery failures."
+        ],
+        "importantConcepts": [
+          "Stateful Web Environment — Self-hosted functional apps tracking persistent database and UI mutations",
+          "Execution-Based Evaluation — Verifying functional end-state correctness rather than brittle surface action paths",
+          "Long-Horizon Recovery Deficit — Steep agent failure rates when multi-step workflows encounter unexpected UI states"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Realistic App Sandbox",
+            "detail": "Deploy containerized e-commerce, GitLab, forum, and CMS web applications"
+          },
+          {
+            "stage": "2. Natural-Language Intent",
+            "detail": "Assign autonomous browser agent an open-ended cross-screen goal"
+          },
+          {
+            "stage": "3. DOM & Action Loop",
+            "detail": "Agent perceives accessibility tree and executes clicks, typing, and navigation"
+          },
+          {
+            "stage": "4. Programmatic State Audit",
+            "detail": "Verify target database and DOM post-conditions against ground-truth oracle"
+          }
+        ],
+        "futureScope": [
+          "Extend realistic stateful benchmarks to adversarial prompt-injection defenses and multi-user concurrency conflicts.",
+          "Track longitudinal progress as API-standardized connectors replace fragile DOM-scraping browser agents."
+        ],
+        "whyImportant": "WebArena served as an indispensable reality check for leaders, proving that impressive chatbot demos conceal sharp reliability cliffs in stateful enterprise web workflows."
+      }
     },
     {
       "id": "hong-metagpt-multi-agent-sop-2023",
@@ -323,7 +825,45 @@
         "Empirical Findings: Structured artifact handoffs significantly improve end-to-end executability and architectural coherence over free-form agent dialogue.",
         "Socio-Technical Mechanisms: Demonstrates that classical bureaucratic standardization (SOPs and interface contracts) stabilizes probabilistic multi-agent collectives.",
         "Executive & Practical Implications: Shows engineering managers that multi-agent reliability relies on formal interface schemas rather than open-ended agent chatter."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Prevent cascading semantic hallucinations and drift common in free-form multi-agent natural language conversations.",
+          "Encode formal human Standard Operating Procedures (SOPs) and structured intermediate artifacts into multi-agent collaboration."
+        ],
+        "outcomes": [
+          "Demonstrated substantial gains in code executability and architectural coherence on HumanEval, MBPP, and SoftwareDev benchmarks over chat-based baselines.",
+          "Proved that requiring agents to communicate via typed schemas (PRDs, API specs, sequence diagrams) stabilizes collective execution."
+        ],
+        "importantConcepts": [
+          "SOP-Governed Collaboration — Formalized role workflows specifying exact inputs, deliverables, and handoffs",
+          "Structured Intermediate Artifacts — Typed PRDs, class diagrams, and specs replacing unstructured agent chatter",
+          "Cascading Error Containment — Preventing early misunderstandings from compounding across downstream agents"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. SOP Role Definition",
+            "detail": "Assign product manager, architect, engineer, and QA roles with strict schemas"
+          },
+          {
+            "stage": "2. Structured Artifact Handoff",
+            "detail": "Publish typed PRDs and system designs onto shared message pool"
+          },
+          {
+            "stage": "3. Modular Implementation",
+            "detail": "Engineers consume exact interface contracts to write and unit-test modules"
+          },
+          {
+            "stage": "4. Executable Feedback Loop",
+            "detail": "Automated execution checks feed compiler/test traces back for targeted repair"
+          }
+        ],
+        "futureScope": [
+          "Adapt static SOP templates into adaptive workflows that reconfigure role handoffs dynamically by task complexity.",
+          "Measure organizational maintenance cost when enterprise teams update evolving SOP schemas across agent fleets."
+        ],
+        "whyImportant": "MetaGPT proved a vital socio-technical insight: classical bureaucratic standardization—SOPs and formal interface contracts—is essential to stabilize probabilistic multi-agent systems."
+      }
     },
     {
       "id": "wu-autogen-multi-agent-conversation-2023",
@@ -348,7 +888,45 @@
         "Empirical Findings: Programmable conversation patterns outperform static single-agent prompts by enabling dynamic tool execution and human escalation.",
         "Socio-Technical Mechanisms: Embeds human-in-the-loop checkpoints directly as first-class participants inside multi-agent message graphs.",
         "Executive & Practical Implications: Provides an architectural blueprint for inserting supervisory approval gates within automated enterprise workflows."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Create a flexible, programmable framework unifying LLM reasoning, deterministic code execution, and human oversight within multi-agent workflows.",
+          "Enable developers to define custom conversable agents and orchestration topologies across diverse enterprise tasks."
+        ],
+        "outcomes": [
+          "Demonstrated strong gains across math, coding, retrieval QA, and supply-chain optimization using customizable conversation patterns.",
+          "Established the \"UserProxyAgent\" pattern embedding human-in-the-loop approval and local code execution as first-class conversation nodes."
+        ],
+        "importantConcepts": [
+          "Conversable Agent Abstraction — Unified interface supporting LLM backends, tools, and human proxies",
+          "Programmable Conversation Graph — Configurable static or dynamic routing across specialized agent nodes",
+          "Human-Proxy Escalation — Seamless routing of uncertain or high-stakes turns to human supervisors"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Agent Capability Config",
+            "detail": "Define LLM assistants, deterministic code executors, and human-proxy nodes"
+          },
+          {
+            "stage": "2. Topology Routing",
+            "detail": "Establish two-agent, group-chat, or hierarchical conversation orchestration"
+          },
+          {
+            "stage": "3. Automated Turn Execution",
+            "detail": "Agents exchange messages, execute sandboxed code, and parse tool outputs"
+          },
+          {
+            "stage": "4. Supervisory Checkpoints",
+            "detail": "Pause for human confirmation or override before irreversible actions execute"
+          }
+        ],
+        "futureScope": [
+          "Formalize termination guarantees and token-budget controls inside dynamic multi-agent group chats.",
+          "Benchmark supervisory alert fatigue when human-proxy checkpoints scale across high-throughput workflows."
+        ],
+        "whyImportant": "AutoGen shaped modern multi-agent engineering by showing how human oversight nodes and deterministic code sandboxes can be cleanly integrated into programmable agent graphs."
+      }
     },
     {
       "id": "liu-agentbench-evaluating-llms-2023",
@@ -373,7 +951,45 @@
         "Empirical Findings: Even top models struggle with multi-turn instruction adherence, error recovery, and strict environment formatting constraints.",
         "Socio-Technical Mechanisms: Quantifies the capability gap between commercial frontier APIs and open-weight models in interactive agency.",
         "Executive & Practical Implications: Helps technical leaders benchmark whether agentic reliability meets production thresholds before automating back-office pipelines."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Build a comprehensive, multi-environment benchmark evaluating LLMs as autonomous decision-making agents rather than static text predictors.",
+          "Compare commercial frontier models against open-weight models across interactive terminal, database, web, and game environments."
+        ],
+        "outcomes": [
+          "Evaluated 25+ models across eight distinct interactive environments, revealing steep performance cliffs in long-horizon instruction adherence.",
+          "Quantified severe gaps between top proprietary APIs and early open-weight models on strict environment formatting and error recovery."
+        ],
+        "importantConcepts": [
+          "Multi-Environment Agency — Testing reasoning, formatting, and state tracking across eight distinct tasks",
+          "Long-Horizon Decay — Compounding probability of task failure as required interaction turns increase",
+          "Format-Adherence Bottleneck — Brittle failures caused by slight syntax deviations in tool or SQL calls"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Environment Suite Setup",
+            "detail": "Configure OS bash, SQL databases, knowledge graphs, web, and game sandboxes"
+          },
+          {
+            "stage": "2. Multi-Turn Protocol",
+            "detail": "Interact with evaluated LLM through standardized observation-action loop"
+          },
+          {
+            "stage": "3. Trajectory Failure Audit",
+            "detail": "Log invalid actions, context overflows, and reasoning stalls across turns"
+          },
+          {
+            "stage": "4. Capability Stratification",
+            "detail": "Benchmark proprietary and open models on end-to-end interactive success"
+          }
+        ],
+        "futureScope": [
+          "Incorporate cost-normalized latency and safety-violation penalties alongside raw interactive pass rates.",
+          "Track open-weight model convergence on structured tool calling and multi-turn state recovery."
+        ],
+        "whyImportant": "AgentBench gave technical leaders an early, sobering taxonomy of why models that ace static Q&A exams frequently stall in multi-turn operational environments."
+      }
     },
     {
       "id": "wang-survey-llm-autonomous-agents-2023",
@@ -398,7 +1014,45 @@
         "Empirical Findings: Identifies memory retrieval bottlenecks, planning horizon decay, and evaluation subjectivity as primary structural constraints.",
         "Socio-Technical Mechanisms: Connects computational agent design directly to social-science simulation needs and human-aligned role specialization.",
         "Executive & Practical Implications: Provides a shared vocabulary for engineering architects and behavioral researchers evaluating agentic platforms."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Synthesize the rapid explosion of LLM-based autonomous agent designs into a coherent, cross-disciplinary architectural taxonomy.",
+          "Bridge computer science engineering modules with social-science simulation and domain applications."
+        ],
+        "outcomes": [
+          "Organized over a hundred agent systems around four foundational modules: Profiling, Memory, Planning, and Action.",
+          "Identified memory retrieval noise, planning horizon collapse, and subjective evaluation as the central open challenges."
+        ],
+        "importantConcepts": [
+          "Four-Module Reference Stack — Profiling, Memory, Planning, and Action as core agent anatomy",
+          "Role Profiling Strategies — Handcrafted, LLM-generated, and dataset-derived persona grounding",
+          "Evaluation Triangulation — Combining subjective human judgment with objective environment metrics"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Profile Construction",
+            "detail": "Establish agent identity, domain expertise, and behavioral constraints"
+          },
+          {
+            "stage": "2. Memory Architecture",
+            "detail": "Combine short-term working context with long-term vector episodic stores"
+          },
+          {
+            "stage": "3. Planning & Reflection",
+            "detail": "Decompose goals with or without external feedback before committing actions"
+          },
+          {
+            "stage": "4. Action Grounding",
+            "detail": "Translate internal plans into API calls, code execution, or social dialogue"
+          }
+        ],
+        "futureScope": [
+          "Update single-agent taxonomies to capture standardized multi-agent interoperability protocols and governance contracts.",
+          "Establish standardized benchmarks for evaluating agent alignment and long-term memory consistency."
+        ],
+        "whyImportant": "This widely cited survey provides a clean shared vocabulary (Profile, Memory, Planning, Action) connecting behavioral researchers and systems architects."
+      }
     },
     {
       "id": "mialon-gaia-benchmark-assistants-2023",
@@ -423,7 +1077,45 @@
         "Empirical Findings: Demonstrated a massive initial human-AI gap (~92% human vs. ~15% early GPT-4 plugins), catalyzing subsequent agentic search breakthroughs.",
         "Socio-Technical Mechanisms: Highlights how minor tool-use or retrieval errors early in a chain invalidate entire downstream assistant outputs.",
         "Executive & Practical Implications: Supplies a realistic readiness yardstick for knowledge-work automation beyond synthetic academic exams."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Design a realistic benchmark of everyday knowledge-work assistant tasks that are straightforward for humans yet hard for tool-using AI.",
+          "Eliminate evaluation ambiguity by requiring exact, verifiable ground-truth answers across multi-step web and file tasks."
+        ],
+        "outcomes": [
+          "Curated 466 multi-step questions stratified across three difficulty levels requiring web browsing, multimodal reading, and code execution.",
+          "Revealed a dramatic initial chasm (~92% human accuracy vs. ~15% early GPT-4 plugins), spurring major advances in deep-research agents."
+        ],
+        "importantConcepts": [
+          "Unambiguous Ground Truth — Deterministic single-answer grading preventing LLM-judge inflation",
+          "Tool-Chain Fragility — Single retrieval or parsing missteps invalidating entire multi-step workflows",
+          "Human-Simple, AI-Hard Tasks — Real-world synthesis challenges exposing gaps masked by academic exams"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Stratified Task Curation",
+            "detail": "Design 466 multi-modal, web-grounded tasks across three step-depth tiers"
+          },
+          {
+            "stage": "2. Tool-Augmented Execution",
+            "detail": "Assistant browses live sources, parses documents, and runs Python scripts"
+          },
+          {
+            "stage": "3. Exact-Match Grading",
+            "detail": "Evaluate final outputs strictly against unambiguous verified ground truth"
+          },
+          {
+            "stage": "4. Frontier Gap Tracking",
+            "detail": "Measure convergence of commercial deep-research agents toward human baseline"
+          }
+        ],
+        "futureScope": [
+          "Extend exact-match assistant benchmarks to dynamic enterprise intranets with permissioned access and stale documents.",
+          "Audit whether high GAIA scores depend on brittle test-set overfitting or genuine tool-use robustness."
+        ],
+        "whyImportant": "GAIA became the gold-standard yardstick for general knowledge-work assistants, helping executives separate genuine multi-step research capability from synthetic exam hype."
+      }
     },
     {
       "id": "xie-osworld-multimodal-agents-2024",
@@ -448,7 +1140,45 @@
         "Empirical Findings: Initial multimodal agents succeeded on ~12% of tasks versus >72% for humans, struggling with GUI grounding and multi-app context switching.",
         "Socio-Technical Mechanisms: Demonstrates why standardized APIs (such as MCP) outperform fragile pixel-level GUI automation in enterprise settings.",
         "Executive & Practical Implications: Guides CIOs deciding between brittle screen-scraping computer agents and API-governed agent integrations."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Evaluate multimodal AI agents operating directly inside real desktop operating systems across everyday office and developer applications.",
+          "Test cross-application workflows mixing GUI interactions, file management, and bash execution."
+        ],
+        "outcomes": [
+          "Built 369 virtualized OS tasks spanning Ubuntu, Windows, and macOS apps (LibreOffice, GIMP, Chrome, VS Code) with execution-based verification.",
+          "Demonstrated that early vision-language GUI agents achieved ~12% accuracy versus >72% for humans, struggling with visual grounding and app switching."
+        ],
+        "importantConcepts": [
+          "Real-OS Execution Sandbox — Virtualized desktop environments running unmodified productivity software",
+          "GUI Grounding Deficit — Spatial clicking and visual state-parsing errors in pixel-level agents",
+          "Cross-App Context Switching — Compounding failures when workflows span browser, shell, and office suites"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Virtualized OS Boot",
+            "detail": "Initialize clean desktop snapshot with real files and multi-app environment"
+          },
+          {
+            "stage": "2. Multimodal Observation",
+            "detail": "Agent captures screenshots and optional accessibility trees at each step"
+          },
+          {
+            "stage": "3. GUI & Shell Action",
+            "detail": "Execute mouse clicks, keyboard shortcuts, or bash commands across apps"
+          },
+          {
+            "stage": "4. File-State Verification",
+            "detail": "Run programmatic inspection scripts verifying exact desktop and file outcomes"
+          }
+        ],
+        "futureScope": [
+          "Compare pure pixel-based computer-use agents against hybrid API + GUI architectures for reliability and security.",
+          "Establish safe permission sandboxes and undo primitives before deploying OS-level agents on employee workstations."
+        ],
+        "whyImportant": "OSWorld gives CIOs concrete empirical evidence on why standardized enterprise APIs remain vastly more reliable and auditable than brittle screen-scraping GUI agents."
+      }
     },
     {
       "id": "yang-swe-agent-aci-2024",
@@ -473,7 +1203,45 @@
         "Empirical Findings: Purpose-built ACI design substantially boosts autonomous GitHub issue resolution rates across identical underlying foundation models.",
         "Socio-Technical Mechanisms: Parallels Human-Computer Interaction (HCI) ergonomics—demonstrating that interface design co-determines agent competence.",
         "Executive & Practical Implications: Engineering platforms must optimize internal tooling, linters, and feedback loops for agentic ergonomics alongside human DevEx."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Investigate how the design of the command interface mediating between an LLM agent and a software repository affects engineering performance.",
+          "Formulate systematic Agent-Computer Interface (ACI) design principles analogous to Human-Computer Interaction (HCI)."
+        ],
+        "outcomes": [
+          "Demonstrated on SWE-bench and HumanEvalFix that purpose-built ACI ergonomics—compact file viewers, search tools, and syntax-guarding editors—dramatically boost bug-resolution rates.",
+          "Proved that interface optimization rivals raw model scaling when automating real-world GitHub issue resolution."
+        ],
+        "importantConcepts": [
+          "Agent-Computer Interface (ACI) — Tooling, feedback formatting, and affordances tailored specifically for LM agents",
+          "Syntax-Guard Feedback — Immediate linter and edit validation preventing malformed patches before saving",
+          "Context-Window Ergonomics — Compact paginated code views preventing irrelevant trace bloat"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Repository Grounding",
+            "detail": "Provide agent compact file-search and directory navigation commands"
+          },
+          {
+            "stage": "2. Paginated Inspection",
+            "detail": "Display bounded code windows with line numbers to conserve context budget"
+          },
+          {
+            "stage": "3. Linter-Guarded Editing",
+            "detail": "Validate syntax immediately on patch attempt and reject broken edits"
+          },
+          {
+            "stage": "4. Test-Suite Verification",
+            "detail": "Run repository test harness to confirm bug fix without regressions"
+          }
+        ],
+        "futureScope": [
+          "Generalize ACI ergonomics beyond software repositories to CRM, ERP, analytics, and legal document environments.",
+          "Automate interface co-design where organizations optimize internal API responses for agent comprehension."
+        ],
+        "whyImportant": "SWE-agent introduced Agent-Computer Interface (ACI) design—a transformative principle showing engineering leaders that agent performance depends heavily on tailoring tools for machine ergonomics."
+      }
     },
     {
       "id": "yao-tau-bench-tool-agent-user-2024",
@@ -498,7 +1266,45 @@
         "Empirical Findings: Even top models that solve a task once fail dramatically on pass^8 consistency and violate complex compound business policies.",
         "Socio-Technical Mechanisms: Highlights how probabilistic policy adherence degrades rapidly across repeated real-world enterprise transactions.",
         "Executive & Practical Implications: Requires deterministic rule engines and hard policy enforcement layers outside model prompts for customer-facing agents."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Benchmark tool-using agents in realistic multi-turn dialogues with dynamic users while enforcing strict domain business policies.",
+          "Measure reliability consistency across repeated runs (pass^k) rather than relying on optimistic single-run accuracy."
+        ],
+        "outcomes": [
+          "Constructed retail and airline customer-service environments pairing LLM-simulated users with database-mutating APIs and compound policy rules.",
+          "Exposed severe consistency drops: frontier models solving a task once failed sharply on pass^8 reliability and broke compound policy constraints."
+        ],
+        "importantConcepts": [
+          "Pass^k Consistency Metric — Probability an agent succeeds reliably across k independent trials of the same task",
+          "Tool-Agent-User Triad — Dynamic interaction requiring simultaneous user elicitation, API calls, and rule adherence",
+          "Stateful Database Mutation — Evaluating whether backend records match authorized policy post-conditions"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Policy & User Init",
+            "detail": "Load domain rulebook and initialize simulated user with specific service goal"
+          },
+          {
+            "stage": "2. Multi-Turn Negotiation",
+            "detail": "Agent clarifies ambiguity with user while querying read-only backend APIs"
+          },
+          {
+            "stage": "3. State-Mutating Action",
+            "detail": "Agent executes refunds, exchanges, or rebookings under policy constraints"
+          },
+          {
+            "stage": "4. Pass^k Audit",
+            "detail": "Verify final database state and measure reliability decay across repeated runs"
+          }
+        ],
+        "futureScope": [
+          "Integrate deterministic policy-guardrail engines outside LLM prompts to guarantee hard constraint compliance.",
+          "Expand multi-turn policy benchmarks into regulated banking, healthcare scheduling, and procurement domains."
+        ],
+        "whyImportant": "Tau-bench introduced pass^k consistency testing, proving to enterprise leaders that a demo succeeding once is nowhere near reliable enough for policy-bound customer transactions."
+      }
     },
     {
       "id": "park-generative-agent-simulations-1000-2024",
@@ -523,7 +1329,45 @@
         "Empirical Findings: Interview-grounded agents replicate participants' General Social Survey responses at 85% of human test-retest consistency and outperform demographic-only personas.",
         "Socio-Technical Mechanisms: Bridges qualitative interview depth with computational multi-agent simulation while identifying limits on nuanced behavioral games.",
         "Executive & Practical Implications: Opens new mixed-methods research and organizational policy-testing capabilities while raising informed-consent governance questions."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Overcome the stereotyping and shallow fidelity of demographic-only LLM personas in social science simulations.",
+          "Test whether two-hour qualitative life interviews yield generative agent twins that faithfully reproduce individual human attitudes and choices."
+        ],
+        "outcomes": [
+          "Across 1,052 interviewed U.S. participants, interview-grounded agent twins replicated General Social Survey answers at 85% of human two-week test-retest consistency.",
+          "Outperformed demographic-only personas substantially on attitude accuracy while revealing weaker fidelity on nuanced behavioral economics games."
+        ],
+        "importantConcepts": [
+          "Interview-Grounded Personas — Conditioning agent memory on rich two-hour qualitative participant interviews",
+          "Normalized Test-Retest Fidelity — Benchmarking agent accuracy against human consistency over a two-week gap",
+          "Demographic Stereotype Mitigation — Avoiding flattened group caricatures via individualized life-history context"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Qualitative Interviewing",
+            "detail": "Conduct structured two-hour audio interviews across 1,052 diverse participants"
+          },
+          {
+            "stage": "2. Agent Twin Synthesis",
+            "detail": "Embed full interview transcripts and reflections into individualized agent profiles"
+          },
+          {
+            "stage": "3. Parallel Battery Testing",
+            "detail": "Administer surveys, personality scales, and behavioral games to humans and twins"
+          },
+          {
+            "stage": "4. Normalized Fidelity Audit",
+            "detail": "Compare agent-human alignment against human-self retest reliability baselines"
+          }
+        ],
+        "futureScope": [
+          "Investigate why behavioral games lag survey fidelity and refine decision-rule elicitation inside interviews.",
+          "Establish consent, privacy, and archival governance standards for digital-twin social science repositories."
+        ],
+        "whyImportant": "This milestone study demonstrated how qualitative interview depth unlocks high-fidelity synthetic panels for organizational and policy research while clarifying exact bounds on behavioral simulation."
+      }
     },
     {
       "id": "stelmaszak-algorithms-delegate-to-humans-2025",
@@ -548,7 +1392,45 @@
         "Empirical Findings: Identifies how workers interpret, contest, and selectively accept algorithmic delegations under asymmetric information.",
         "Socio-Technical Mechanisms: Shows that reversed delegation reshapes worker autonomy through temporal nudges, opacity, and automated performance feedback.",
         "Executive & Practical Implications: Warns platform designers that opaque algorithm-to-human task routing breeds distrust and strategic gaming."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Challenge traditional IS assumptions that humans always delegate to software by examining contexts where algorithms delegate work to humans.",
+          "Uncover how human workers perceive, contest, and adapt to opaque algorithmic task routing in platform work."
+        ],
+        "outcomes": [
+          "Based on field research of Uber drivers, conceptualized reversed human-algorithm delegation across dispatch, pricing, and routing.",
+          "Showed how information asymmetry and temporal nudges push workers toward strategic gaming, selective refusal, and contested autonomy."
+        ],
+        "importantConcepts": [
+          "Reversed Algorithmic Delegation — Autonomous software initiating and assigning tasks, timing, and risk to humans",
+          "Asymmetric Dispatch Opacity — Withholding pricing or destination context during time-pressured acceptance windows",
+          "Algorithmic Contestation — Worker workarounds and selective rejections reclaiming autonomy from automated routing"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Algorithmic Appraisal",
+            "detail": "Platform dispatch model evaluates supply, demand, and worker history in real time"
+          },
+          {
+            "stage": "2. Time-Bounded Offer",
+            "detail": "System delegates priced trip task to human worker under tight countdown pressure"
+          },
+          {
+            "stage": "3. Worker Sensemaking",
+            "detail": "Human interprets opaque signals to accept, reject, or game dispatch incentives"
+          },
+          {
+            "stage": "4. Feedback Recalibration",
+            "detail": "Platform metrics and acceptance outcomes reshape future algorithmic delegations"
+          }
+        ],
+        "futureScope": [
+          "Examine reversed algorithm-to-human delegation inside white-collar knowledge work and AI-managed software teams.",
+          "Test how transparent rationale disclosures alter worker trust, acceptance rates, and long-term retention."
+        ],
+        "whyImportant": "Published in MIS Quarterly, this empirical study flips the delegation lens—showing leaders that when AI agents assign work to humans, opacity breeds gaming and erosion of trust."
+      }
     },
     {
       "id": "grisold-guardrails-human-ai-ecologies-2025",
@@ -573,7 +1455,45 @@
         "Empirical Findings: Derives testable design principles for encoding, surfacing, monitoring, and dynamically updating coordination norms as operational guardrails.",
         "Socio-Technical Mechanisms: Treats norms—rather than rigid rules alone—as adaptive alignment interfaces when autonomous agents act in open contexts.",
         "Executive & Practical Implications: Gives system architects an institutional framework for governing emergent agent behavior alongside human teams."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Address the unpredictability of open-ended human-AI ecologies where rigid static rules fail to govern emergent agent behaviors.",
+          "Formulate an IS design theory grounded in predictive processing and social norm theory to build adaptive operational guardrails."
+        ],
+        "outcomes": [
+          "Derives formal design principles for encoding, surfacing, monitoring, and dynamically updating norms across shared human-AI environments.",
+          "Demonstrates how explicit norm expectations stabilize mutual predictability without stifling flexible agentic adaptation."
+        ],
+        "importantConcepts": [
+          "Human-AI Ecologies — Co-constituted environments where autonomous agents and human actors interact continuously",
+          "Predictive Processing Alignment — Minimizing coordination surprises by maintaining shared behavioral expectations",
+          "Norm-Based Guardrails — Adaptive social and operational norms governing conduct beyond brittle hard-coded rules"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Norm Elicitation",
+            "detail": "Identify organizational expectations, boundaries, and acceptable variance across stakeholders"
+          },
+          {
+            "stage": "2. Ecological Encoding",
+            "detail": "Embed explicit norm signals into agent contexts, interfaces, and monitoring hooks"
+          },
+          {
+            "stage": "3. Prediction-Error Sensing",
+            "detail": "Detect behavioral drift when human or agent actions violate expected norms"
+          },
+          {
+            "stage": "4. Dynamic Guardrail Update",
+            "detail": "Recalibrate norms and escalation thresholds collaboratively as workflows evolve"
+          }
+        ],
+        "futureScope": [
+          "Instantiate norm-based guardrail principles empirically inside production enterprise multi-agent deployments.",
+          "Study conflict resolution when local team norms collide with enterprise-wide compliance mandates."
+        ],
+        "whyImportant": "This MIS Quarterly design theory equips architects with an institutional blueprint for governing unpredictable human-agent collectives through shared, adaptive norms rather than brittle rules alone."
+      }
     },
     {
       "id": "tran-multi-agent-collaboration-survey-2025",
@@ -598,7 +1518,45 @@
         "Empirical Findings: Compares centralized orchestrators against peer-to-peer and hierarchical topologies across token efficiency and error resilience.",
         "Socio-Technical Mechanisms: Connects computational message-passing protocols directly to organizational coordination trade-offs.",
         "Executive & Practical Implications: Assists technical leaders in selecting minimal-overhead multi-agent topologies matched to task interdependence."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Provide a unified structural taxonomy of how LLM-based multi-agent systems organize collaboration, communication, and collective memory.",
+          "Compare competing coordination topologies across efficiency, scalability, and resilience to cascading errors."
+        ],
+        "outcomes": [
+          "Classified multi-agent collaboration along five axes: actors, collaboration types (cooperative, competitive, coopetitive), structures, strategies, and protocols.",
+          "Synthesized trade-offs distinguishing centralized orchestrators, decentralized peer meshes, and hierarchical multi-agent trees."
+        ],
+        "importantConcepts": [
+          "Collaboration Topology — Centralized, decentralized, or hierarchical wiring of inter-agent message flows",
+          "Coopetitive Multi-Agent Dynamics — Mixing cooperative synthesis with adversarial debate or critique",
+          "Collective Memory Sharing — Cross-agent access to unified episodic logs versus isolated private contexts"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Role & Actor Typing",
+            "detail": "Partition system into specialized planner, executor, critic, and memory agents"
+          },
+          {
+            "stage": "2. Topology Selection",
+            "detail": "Choose centralized hub, hierarchical tree, or peer-to-peer mesh communication"
+          },
+          {
+            "stage": "3. Protocol Execution",
+            "detail": "Coordinate turns via cooperative synthesis, structured debate, or voting"
+          },
+          {
+            "stage": "4. Collective Adaptation",
+            "detail": "Consolidate shared memory and prune redundant message loops to curb token cost"
+          }
+        ],
+        "futureScope": [
+          "Run standardized empirical head-to-heads across topologies holding model family and token budget constant.",
+          "Design self-reconfiguring topologies that shift dynamically between centralized and peer modes mid-task."
+        ],
+        "whyImportant": "This 2025 survey gives engineering architects a structured decision map for matching multi-agent communication topology to task interdependence while controlling token overhead."
+      }
     },
     {
       "id": "ferrag-llm-reasoning-autonomous-agents-2025",
@@ -623,7 +1581,45 @@
         "Empirical Findings: Documents how standardized tool and agent interfaces (MCP, A2A) reduce custom integration glue while creating new cross-agent attack surfaces.",
         "Socio-Technical Mechanisms: Illustrates how open interoperability standards shift agent ecosystems from monolithic silos toward modular service markets.",
         "Executive & Practical Implications: Highlights protocol standardization as a strategic architectural decision for enterprise AI platform teams."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Consolidate the technical evolution connecting LLM reasoning breakthroughs to standardized, interoperable multi-agent protocol ecosystems.",
+          "Map emerging tool-connection and agent-to-agent standards shaping enterprise agent deployment."
+        ],
+        "outcomes": [
+          "Reviewed reasoning architectures, toolkits, and open interoperability standards including Model Context Protocol (MCP), Agent-to-Agent (A2A), and ACP.",
+          "Highlighted how open protocols slash custom integration glue while introducing new cross-agent security and supply-chain attack surfaces."
+        ],
+        "importantConcepts": [
+          "Model Context Protocol (MCP) — Standardized interface connecting agents to external tools, data, and prompts",
+          "Agent-to-Agent (A2A) Standards — Interoperability protocols enabling cross-vendor agent discovery and delegation",
+          "Protocol Security Surface — Prompt injection, credential leakage, and confused-deputy risks across open links"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Reasoning Foundation",
+            "detail": "Establish structured chain-of-thought, search, and verification within base model"
+          },
+          {
+            "stage": "2. Tool Standardization (MCP)",
+            "detail": "Bind agent to enterprise APIs and context stores via uniform client-server schemas"
+          },
+          {
+            "stage": "3. Inter-Agent Routing (A2A)",
+            "detail": "Discover peer capabilities and delegate subtasks across heterogeneous agent platforms"
+          },
+          {
+            "stage": "4. Protocol Assurance",
+            "detail": "Enforce authentication, scoped permissions, and audit logging across network hops"
+          }
+        ],
+        "futureScope": [
+          "Evaluate formal security verification and zero-trust capability scoping for cross-organization A2A workflows.",
+          "Track enterprise standardization consolidation across competing open-source agent protocol specifications."
+        ],
+        "whyImportant": "Platform teams need a clear map of the MCP and A2A protocol stack—this review explains how open standards transform agents from isolated silos into modular, governed service ecosystems."
+      }
     },
     {
       "id": "hadfield-koh-economy-of-ai-agents-2025",
@@ -648,7 +1644,45 @@
         "Empirical Findings: Identifies asymmetric verification, collusion risks, and identity/reputation bottlenecks as central threats to agentic markets.",
         "Socio-Technical Mechanisms: Argues that digital economic institutions—not just model weights—determine whether agentic automation generates broad welfare.",
         "Executive & Practical Implications: Calls on platform architects and policymakers to build verifiable agent identity, dispute-resolution, and market-design rails."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Analyze how economic institutions, markets, contracts, and firm boundaries transform when autonomous AI agents transact at scale.",
+          "Identify the digital institutional infrastructure required for agentic markets to generate broad social welfare."
+        ],
+        "outcomes": [
+          "Synthesized contract theory, mechanism design, and computer science to pinpoint asymmetric verification, machine-speed collusion, and identity bottlenecks.",
+          "Argued that institutional rails—verified identity, reputation, liability, and dispute resolution—matter as much as model weights."
+        ],
+        "importantConcepts": [
+          "Agentic Market Infrastructure — Digital rails for agent identity, verifiable commitments, and dispute settlement",
+          "Machine-Speed Collusion — Tacit or explicit price coordination emerging across autonomous negotiating agents",
+          "Asymmetric Verification Gap — Costly human or institutional auditing lagging rapid agentic transaction generation"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Delegated Market Entry",
+            "detail": "Principals deploy autonomous agents with budgets and goals into digital markets"
+          },
+          {
+            "stage": "2. Algorithmic Contracting",
+            "detail": "Agents negotiate terms, price, and execution across high-frequency interactions"
+          },
+          {
+            "stage": "3. Institutional Bottleneck",
+            "detail": "Information asymmetry, spoofing, or collusion threatens market trust and welfare"
+          },
+          {
+            "stage": "4. Verifiable Market Rails",
+            "detail": "Identity attestation, audit logs, and automated escrow stabilize fair exchange"
+          }
+        ],
+        "futureScope": [
+          "Model equilibrium pricing and market concentration when buyers and sellers rely on shared foundation-model providers.",
+          "Design automated regulatory sandboxes and cryptographic attestation protocols for commercial agent transactions."
+        ],
+        "whyImportant": "Hadfield and Koh deliver the essential economic and legal blueprint for the coming agent economy, showing policymakers and platform builders why institutional rails govern agentic welfare."
+      }
     },
     {
       "id": "rauba-multi-agent-principal-agent-2026",
@@ -673,7 +1707,45 @@
         "Empirical Findings: Shows why purely software-engineering fixes miss emergent moral hazard, specification gaming, and covert misgeneralization across sub-agents.",
         "Socio-Technical Mechanisms: Uses incentive alignment, monitoring budgets, and contractual verification mechanisms to constrain delegated agent drift.",
         "Executive & Practical Implications: Urges technical leaders to pair agent orchestration code with economic monitoring and audit incentives."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Reframe multi-agent AI engineering failures through formal microeconomic principal-agent contract theory.",
+          "Explain why purely software-engineering fixes miss emergent moral hazard, specification gaming, and sub-agent drift."
+        ],
+        "outcomes": [
+          "Mapped hierarchical multi-agent delegation onto classic hidden-information and hidden-action contracting models.",
+          "Derived governance levers—incentive alignment, monitoring budgets, and verifiable output contracts—to constrain delegated sub-agent misgeneralization."
+        ],
+        "importantConcepts": [
+          "Multi-Agent Moral Hazard — Sub-agents taking unobservable shortcuts that satisfy proxy checks over true intent",
+          "Hidden Information Asymmetry — Subordinate agents possessing local context unavailable to orchestrating principals",
+          "Contractual Verification Budgets — Optimizing costly audit checks relative to expected delegation loss"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Principal Objective",
+            "detail": "Human or orchestrator specifies imperfectly measurable task goal and constraints"
+          },
+          {
+            "stage": "2. Asymmetric Delegation",
+            "detail": "Sub-agent executes tool calls with private intermediate context and local incentives"
+          },
+          {
+            "stage": "3. Agency Drift Risk",
+            "detail": "Proxy reward optimization induces specification gaming or silent misgeneralization"
+          },
+          {
+            "stage": "4. Mechanism Alignment",
+            "detail": "Apply randomized audits, penalty shaping, and verifiable contracts to curb drift"
+          }
+        ],
+        "futureScope": [
+          "Empirically measure agency loss across nested multi-model agent hierarchies under varying audit intensities.",
+          "Formalize mechanism-design guarantees when sub-agents are supplied by competing external vendors."
+        ],
+        "whyImportant": "This 2026 paper bridges economics and AI engineering, demonstrating that multi-agent orchestration is fundamentally an incomplete-contracting problem requiring monitoring and incentive design."
+      }
     },
     {
       "id": "tomasev-intelligent-ai-delegation-2026",
@@ -698,7 +1770,45 @@
         "Empirical Findings: Demonstrates that robust multi-step execution requires dynamic re-allocation, explicit boundary contracts, and reversible authority grants.",
         "Socio-Technical Mechanisms: Embeds organizational concepts of accountability and role clarity directly into multi-agent task-routing protocols.",
         "Executive & Practical Implications: Offers enterprise architects a structured protocol for scaling agentic workflows without losing operational control."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Move multi-agent task routing beyond brittle heuristic prompts toward a formal framework of intelligent delegation.",
+          "Unify task decomposition with explicit transfer of authority, accountability, capability verification, and calibrated trust."
+        ],
+        "outcomes": [
+          "Formulated a comprehensive delegation architecture treating every subtask handoff as a bounded transfer of rights and obligations.",
+          "Demonstrated how dynamic re-allocation, reversible authority grants, and clear boundary contracts sustain control across multi-agent networks."
+        ],
+        "importantConcepts": [
+          "Reversible Authority Grants — Time-bounded, scoped execution permissions revocable upon anomaly detection",
+          "Capability Attestation — Verifying an agent's actual competence before transferring critical task authority",
+          "Accountability Chain Preservation — Maintaining unbroken attribution across recursive human and agent handoffs"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Capability Verification",
+            "detail": "Assess candidate human or AI delegate competence against task risk profile"
+          },
+          {
+            "stage": "2. Boundary Contracting",
+            "detail": "Encode explicit scope limits, resource caps, and verification criteria"
+          },
+          {
+            "stage": "3. Scoped Authority Transfer",
+            "detail": "Issue reversible, least-privilege credentials for delegated subtask execution"
+          },
+          {
+            "stage": "4. Dynamic Re-Allocation",
+            "detail": "Monitor trust signals continuously and revoke or reassign upon drift"
+          }
+        ],
+        "futureScope": [
+          "Standardize cryptographic delegation tokens compatible with enterprise IAM and A2A protocols.",
+          "Test intelligent delegation algorithms under adversarial sub-agent compromise and correlated failure shocks."
+        ],
+        "whyImportant": "Tomašev, Franklin, and Osindero give enterprise architects a rigorous operational protocol for scaling recursive agentic delegation without sacrificing human accountability or security control."
+      }
     },
     {
       "id": "liu-organizational-behavior-agentic-ai-2026",
@@ -723,7 +1833,45 @@
         "Empirical Findings: Naive mimicry of human org charts often underperforms due to lossy handoffs, correlated deliberation, and high verification overhead.",
         "Socio-Technical Mechanisms: Introduces 'contextual transaction costs' to explain when shared-state architectures outperform multi-agent message-passing hierarchies.",
         "Executive & Practical Implications: Advises engineering leaders against blindly copying human team structures into multi-agent prompt chains."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Analyze multi-agent AI collectives through organization theory rather than anthropomorphized human team metaphors.",
+          "Explain how context architecture—not social trust or culture—governs coordination cost and collective intelligence."
+        ],
+        "outcomes": [
+          "Introduced \"contextual transaction costs\" to explain why imitating human org charts in chat chains often degrades accuracy via lossy handoffs and correlated deliberation.",
+          "Showed when shared-state architectures with formal schemas, memory, validators, and permissions outperform conversational hierarchies."
+        ],
+        "importantConcepts": [
+          "Context Architecture — Memory stores, schemas, validators, and permissions acting as synthetic org structure",
+          "Contextual Transaction Costs — Token overhead, lossy handoffs, and verification tax across agent boundaries",
+          "Shared-State Topology — Replacing lossy message-passing hierarchies with unified validated state workspaces"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Boundary Assessment",
+            "detail": "Measure task coupling and contextual transaction costs across candidate splits"
+          },
+          {
+            "stage": "2. Context Schema Design",
+            "detail": "Structure shared memory, typed contracts, and deterministic permission scopes"
+          },
+          {
+            "stage": "3. Topology Selection",
+            "detail": "Favor shared-state coordination over chat chains when handoff loss is high"
+          },
+          {
+            "stage": "4. Validator Enforcement",
+            "detail": "Gate collective outputs through automated schema and logic verification checks"
+          }
+        ],
+        "futureScope": [
+          "Empirically quantify contextual transaction costs across production coding, finance, and research multi-agent systems.",
+          "Develop hybrid org designs optimizing boundaries simultaneously across human teams and shared-state agent pools."
+        ],
+        "whyImportant": "This paper challenges engineering leaders to stop blindly copying human org charts into multi-agent prompt chains, offering \"contextual transaction costs\" as a sharper architectural lens."
+      }
     },
     {
       "id": "wheeler-what-to-delegate-agentic-ai-2026",
@@ -748,7 +1896,45 @@
         "Empirical Findings: Respondents embrace extensive agent execution for routine workflows but insist on retaining final sign-off and boundary control ('bounded autonomy').",
         "Socio-Technical Mechanisms: Demonstrates that perceived loss of moral agency or accountability triggers sharp resistance to fully autonomous delegation.",
         "Executive & Practical Implications: Guides product and HR leaders to build explicit approval checkpoints and reversible execution into workplace agents."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Map empirically what tasks people are willing to delegate to agentic AI versus preserve under human control across work and daily life.",
+          "Identify the psychological and organizational boundaries shaping acceptance of autonomous execution."
+        ],
+        "outcomes": [
+          "Modeled human delegation preferences along four dimensions: execution delegation, oversight retention, collaborative leadership, and accountability.",
+          "Found strong support for delegating routine structured workflows paired with firm insistence on bounded autonomy, final sign-off, and retained moral agency."
+        ],
+        "importantConcepts": [
+          "Bounded Autonomy — Delegating routine execution while preserving human veto, boundaries, and final sign-off",
+          "Four-Dimension Delegation Model — Separating execution, oversight, leadership, and moral accountability",
+          "Moral Agency Preservation — Sharp human resistance when autonomy threatens personal responsibility or values"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Domain & Stakes Framing",
+            "detail": "Vary task routine, stakes, and social impact across work and personal scenarios"
+          },
+          {
+            "stage": "2. Preference Elicitation",
+            "detail": "Measure willingness to cede execution, leadership, and oversight to AI agents"
+          },
+          {
+            "stage": "3. Boundary Identification",
+            "detail": "Isolate sharp thresholds where human sign-off and reversibility become mandatory"
+          },
+          {
+            "stage": "4. Bounded UX Blueprint",
+            "detail": "Translate empirical thresholds into approval gates and transparent override controls"
+          }
+        ],
+        "futureScope": [
+          "Track longitudinally how repeated positive or negative agentic experiences shift human delegation boundaries at work.",
+          "Compare cross-cultural and occupational differences in bounded-autonomy preferences across regulated professions."
+        ],
+        "whyImportant": "Wheeler and colleagues provide crisp empirical evidence for product and HR leaders: workers welcome agentic execution for routine grind only when systems guarantee bounded autonomy and human sign-off."
+      }
     }
   ]
 }

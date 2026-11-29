@@ -22,12 +22,14 @@ This repository provides rigorous, peer-reviewed and authoritative research trac
    *Formal adoption, acceptance, and implementation science frameworks including TAM, TAM2, TAM3, UTAUT, UTAUT2, Rogers' Diffusion of Innovations (DOI), TOE, Socio-Technical Systems (STS) theory, CFIR 2.0, RE-AIM, and dynamic delegation models.*
 3. **Bridging Engineering Systems Design, Management & Innovation (`data/topics/systems-innovation.json`)**  
    *Socio-technical alignment, Conway's Law, product and software modularity (Baldwin & Clark, Ulrich, Ethiraj & Levinthal), dynamic capabilities, platform governance, compute infrastructure, and open-weight versus proprietary strategy.*
-4. **Agentic AI & Multi-Agent Organizing (`data/topics/agentic-organizing.json`)**  
+4. **Human-AI: Strategic Organizing, Management & Technology (`data/topics/human-ai.json`)**  
+   *Decision architectures, situated AI resource bundles, human-AI ensembles, productivity J-curves, complementarity boundaries, creative homogenization, and executive governance.*
+5. **Agentic AI & Multi-Agent Organizing (`data/topics/agentic-organizing.json`)**  
    *Bidirectional human-agent delegation, context architecture, principal-agent mechanics, multi-agent coordination topologies, bounded autonomy, and synthetic organizational simulation.*
-5. **AI Governance, Regulation & Socio-Technical Assurance (`data/topics/ai-governance.json`)**  
+6. **AI Governance, Regulation & Socio-Technical Assurance (`data/topics/ai-governance.json`)**  
    *EU AI Act compliance, harmonized standards, white-box and external algorithmic auditing, safetywashing diagnostics, compositional agent authorization, and liability imputation.*
-6. **Academic & GenAI Research Tools (`data/topics/research-tools.json`)**  
-   *Active empirical, structural modeling, qualitative coding, systems engineering (DSM/ABM/MSR), evaluation harness, and source-grounded GenAI tools regularly used by professors, postdocs, and researchers across all five research domains.*
+7. **Academic & GenAI Research Tools (`data/topics/research-tools.json`)**  
+   *Active empirical, structural modeling, qualitative coding, systems engineering (DSM/ABM/MSR), evaluation harness, and source-grounded GenAI tools regularly used by professors, postdocs, and researchers across all research domains.*
 
 ### Global Tab 2: Definitions, Quick Read & Learning (`data/learning/`)
 1. **Socio-Technical Frameworks (`data/learning/socio-technical-frameworks.json`)** — Quick-read definitions, memory hooks, key constructs, current applications, and canonical DOI links.

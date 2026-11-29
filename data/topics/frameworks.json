@@ -9,12 +9,54 @@
       "From Psychometrics to Systems Ecology: The field has evolved from individualistic behavioral models (TAM/UTAUT) toward multi-level socio-technical systems (STS, TOE, CFIR) that explicitly model organizational culture, institutional pressures, and material agency.",
       "The Shift from Acceptance to Effective Use: Modern evaluation paradigms reject passive adoption (login frequency) in favor of deep representation theory and cognitive task-technology fit, measuring genuine organizational capability transformation.",
       "Dynamic Isomorphism & Implementation Science: Contemporary technology rollouts are increasingly evaluated through implementation frameworks (CFIR 2.0, RE-AIM) that treat implementation fidelity, contextual adaptation, and sustainability as continuous feedback loops."
+    ],
+    "groups": [
+      {
+        "groupTitle": "1. From Individual Psychometrics to Multi-Level Socio-Technical Systems",
+        "points": [
+          "Psychometric Foundations & Ceiling: Early frameworks (TAM, TAM2, UTAUT) anchored adoption research in individual cognitive beliefs, explaining substantial intention variance yet treating organizational context as passive background.",
+          "Task-Technology Fit & Effective Use: Subsequent IS theories shifted focus from raw usage frequency toward Task-Technology Fit (Goodhue & Thompson) and representational fidelity (Burton-Jones & Grange) as prerequisites for value creation.",
+          "Structuration & Practice Lenses: Sociological frameworks (Orlikowski; Barley) demonstrated that identical artifacts yield divergent power structures depending on situated user enactment and institutional scripts.",
+          "Sociomaterial Imbrication: Contemporary practice theorists (Leonardi) model human routines and technical materialities as interlocking agencies that co-evolve into stabilized organizational infrastructures.",
+          "Joint Optimization Imperative: Classic Tavistock Socio-Technical Systems theory (Trist & Bamforth) remains central—isolating technical deployment from social work design guarantees systemic sub-optimization."
+        ]
+      },
+      {
+        "groupTitle": "2. Institutional Diffusion, Implementation Science & Scaling Dynamics",
+        "points": [
+          "Macro-Diffusion & Re-Invention: Rogers' Diffusion of Innovations mapped S-curve contagion, opinion leadership, and local re-invention across social systems, moving beyond static software procurement.",
+          "Enterprise TOE Architecture: Tornatzky and Fleischer's Technology-Organization-Environment (TOE) framework separated firm-level adoption drivers into internal infrastructure, organizational slack, and external industry pressures.",
+          "Institutional Isomorphism & Decoupling: Neo-institutional theory (DiMaggio & Powell) revealed how firms adopt trending technologies via coercive, mimetic, or normative pressures while decoupling actual daily workflows.",
+          "Implementation Science Maturation: Frameworks such as CFIR, CFIR 2.0, Greenhalgh's receptive-context synthesis, and RE-AIM formalized fidelity, adaptation, reach, and maintenance across complex rollouts.",
+          "Managerial Capital & Infrastructure Complementarity: Cross-country World Bank diffusion evidence and MIT CISR digital dexterity studies confirm that managerial capability and digitized cores govern scaling velocity."
+        ]
+      },
+      {
+        "groupTitle": "3. Probabilistic AI, Dynamic Delegation & Trust Calibration",
+        "points": [
+          "Collapse of Static Acceptance Scales: Deterministic software evaluation assumptions break down for stochastic generative models whose outputs fluctuate across prompts, domains, and latent edge cases.",
+          "Hidden Markov Delegation Dynamics: Emerging IS research (Liu et al.) tracks how early output appraisals trigger polarizing feedback loops—pushing managers into reinforcing high-delegation or premature withdrawal states.",
+          "Verification Under Non-Determinism: CMU SEI and autonomous systems evaluations replace one-time acceptance testing with runtime telemetry monitors, operational trust scores, and safety-case arguments.",
+          "Behavioral Adoption Over Installation Vanity: Enterprise transformation audits (MGI) highlight that realization lags deployment because value depends on habitual behavioral mastery rather than license counts.",
+          "Algorithmic Transparency & Contestability: Oxford Internet Institute and foundation-model transparency benchmarks prioritize counterfactual explanations and worker contestability over opaque predictive accuracy."
+        ]
+      },
+      {
+        "groupTitle": "4. Formal Risk Standards, Assurance Baselines & Sociotechnical Governance",
+        "points": [
+          "Codifying Socio-Technical Risk Profiles: NIST AI RMF 1.0 and the NIST AI 600-1 Generative AI Profile translate abstract STS principles into continuous Govern-Map-Measure-Manage lifecycles.",
+          "Certifiable AI Management Systems: ISO/IEC 42001 operationalizes Plan-Do-Check-Act (PDCA) governance controls, harmonizing AI accountability with legacy quality (ISO 9001) and security (ISO 27001) audits.",
+          "Ecosystem & Supply-Chain Opacity Audits: Multi-dimensional transparency indices (Stanford CRFM FMTI) expose upstream data, compute, and downstream impact blind spots across commercial model vendors.",
+          "Public-Sector & Multi-Tiered Governance: WEF and public-sector trust frameworks bridge C-suite oversight, risk-tiered procurement gates, employee notification norms, and continuous drift triggers.",
+          "Converging Theory and Compliance: Modern evaluation fuses academic sociomaterial rigor with auditable compliance standards, turning socio-technical frameworks into enforceable enterprise risk architecture."
+        ]
+      }
     ]
   },
   "topicRelevance": {
     "title": "Topic Relevance Today: Socio-Technical & Diffusion Frameworks",
-    "verifiedDate": "2026-11-28",
-    "verifiedUtc": "2026-11-28T07:04:30Z",
+    "verifiedDate": "2026-11-29",
+    "verifiedUtc": "2026-11-29T08:51:42Z",
     "timeServer": "time.cloudflare.com (NTP UDP:123)",
     "verdict": "Foundational theoretical engine undergoing structural renewal: classic TAM/UTAUT acceptance scales are insufficient for probabilistic GenAI, driving a 2024–2026 shift toward dynamic delegation models, affordance imbrication, and socio-technical risk standards.",
     "worthLookingInto": "Yes—essential if grounded in modern adaptations. While naive replication of 1989 TAM surveys adds little value, longitudinal delegation models, CFIR 2.0 implementation studies, and representation-theory evaluations remain central to top IS journals.",
@@ -22,7 +64,49 @@
     "topResearchers": "Viswanath Venkatesh & Fred Davis (TAM/UTAUT foundations); Wanda Orlikowski, Paul Leonardi & Stephen Barley (practice lens & sociomaterial imbrication); Andrew Burton-Jones (effective use & representation theory); Laura Damschroder (CFIR 2.0); Junming Liu, Wei Thoo Yue & Alvin Leung (dynamic delegation HMM).",
     "futureTrend": "Replacing binary 'adopt vs. non-adopt' dependent variables with continuous calibration metrics—measuring trust oscillation, effective use under stochastic outputs, and organizational compliance with formal socio-technical risk frameworks.",
     "researcherRelevance": "Relevant only when researchers avoid 'questionnaire boilerplate.' Submitting another cross-sectional student survey adding 'Trust' to UTAUT for ChatGPT now faces desk-rejection in top journals; instead, study longitudinal usage trajectories, organizational institutionalization, or task-technology calibration.",
-    "coreOutcomes": "Validated multi-level evaluation instruments (individual, organizational, institutional); longitudinal feedback-loop models of trust and delegation; and auditable risk-management baselines bridging academic STS theory with enterprise standards."
+    "coreOutcomes": "Validated multi-level evaluation instruments (individual, organizational, institutional); longitudinal feedback-loop models of trust and delegation; and auditable risk-management baselines bridging academic STS theory with enterprise standards.",
+    "groups": [
+      {
+        "groupTitle": "1. Strategic Worth & Theoretical Renewal Today",
+        "points": [
+          "Indispensable Theoretical Engine: Socio-technical and diffusion frameworks remain foundational across IS and management, provided scholars adapt classical models to stochastic, agentic, and multi-level environments.",
+          "Bridging Deployment and Realized Value: With enterprise AI pilots frequently stalling before P&L impact, frameworks like Effective Use, CFIR 2.0, and TTF diagnose why high login counts fail to improve outcomes.",
+          "Governance-Ready Analytical Vocabulary: Regulators and boards increasingly draw directly on NIST AI RMF, ISO/IEC 42001, and socio-technical systems language to structure auditable oversight.",
+          "Multi-Level Diagnostic Power: Combining individual acceptance (TAM/UTAUT), organizational readiness (TOE/CISR), and field pressures (isomorphism) prevents single-level attribution errors.",
+          "High Executive & Policy Utility: Evaluation scorecards grounded in RE-AIM, behavioral KPIs, and counterfactual audits give CIOs and transformation leaders concrete intervention levers."
+        ]
+      },
+      {
+        "groupTitle": "2. Publishing Momentum & Leading Scholarly Communities",
+        "points": [
+          "Flagship Journal Trajectory: MIS Quarterly, Information Systems Research, and Organization Science increasingly favor dynamic delegation models, sociomaterial ethnographies, and representation-theory studies over static TAM replications.",
+          "Behavioral & Unified Acceptance Pioneers: Fred Davis and Viswanath Venkatesh (with Hillol Bala, James Thong, Xin Xu) anchored TAM, TAM2, TAM3, UTAUT, and UTAUT2 psychometric baselines.",
+          "Practice, Structuration & Sociomaterial Leaders: Wanda Orlikowski, Stephen Barley, and Paul Leonardi defined how situated practices, role scripts, and human-material imbrication reshape organizations.",
+          "Implementation & Effective Use Authorities: Laura Damschroder (CFIR/CFIR 2.0), Russell Glasgow (RE-AIM), Trisha Greenhalgh, and Andrew Burton-Jones (Effective Use) lead evaluation science.",
+          "Contemporary AI Delegation & Standards Voices: Junming Liu, Wei Thoo Yue, Alvin Leung (HMM delegation), Sandra Wachter (OII audits), Percy Liang & Rishi Bommasani (FMTI), and NIST AI RMF/600-1 working groups."
+        ]
+      },
+      {
+        "groupTitle": "3. Methodological Rigor, Saturated Traps & Common Pitfalls",
+        "points": [
+          "Avoiding Questionnaire Boilerplate: Submitting cross-sectional student surveys that merely append \"Trust\" or \"Perceived Risk\" to UTAUT for generative AI tools faces immediate desk-rejection in top IS outlets.",
+          "Beyond Usage-Volume Proxies: Treating raw login frequency or prompt count as system success confounds superficial compliance with Burton-Jones's effective use and Goodhue-Thompson task fit.",
+          "Distinguishing Implementation vs. Innovation Outcomes: CFIR 2.0 warns researchers not to conflate rollout fidelity and penetration with downstream technical efficacy or net organizational benefits.",
+          "Controlling Institutional Decoupling: DiMaggio and Powell's institutional lens reminds empirical scholars that formal adoption announcements often mask operational decoupling from daily work.",
+          "Testing Non-Deterministic Drift: Evaluating probabilistic AI with static, single-snapshot benchmarks misses temporal trust oscillation, model drift, and human-automation complacency."
+        ]
+      },
+      {
+        "groupTitle": "4. Future Trajectory & Critical Research Outcomes",
+        "points": [
+          "Continuous Calibration Over Binary Adoption: Future evaluation models replace \"adopt vs. non-adopt\" outcomes with continuous trajectories of trust calibration, delegation oscillation, and skill retention.",
+          "Longitudinal Field & Trace Telemetry: Top studies will pair Hidden Markov and panel econometrics with real-world interaction logs to track how affordances and routines ossify or adapt.",
+          "Operationalizing Generative AI Risk Profiles: Empirical research will benchmark enterprise adherence to NIST AI 600-1 and ISO/IEC 42001 controls against real incident and rework rates.",
+          "Equitable & Contestable System Design: Implementation frameworks will elevate recipient power dynamics, worker contestability rights, and counterfactual transparency as core success metrics.",
+          "Actionable Managerial Intervention Playbooks: Core outcomes will deliver phase-specific pre- and post-implementation levers that turn isolated AI capabilities into sustained organizational dexterity."
+        ]
+      }
+    ]
   },
   "papers": [
     {
@@ -47,7 +131,45 @@
         "Mediating Role of Ease: Proves that PEOU operates primarily as an antecedent to PU—tools that are easy to use are perceived as more useful, but ease cannot compensate for lack of utility.",
         "Enduring Impact: Provided the foundational psychometric instrumentation utilized in tens of thousands of empirical information systems studies globally."
       ],
-      "isPeerReviewed": true
+      "isPeerReviewed": true,
+      "modalGroups": {
+        "objective": [
+          "Adapt Fishbein and Ajzen's Theory of Reasoned Action (TRA) to explain and predict individual acceptance of workplace computer systems.",
+          "Develop and psychometrically validate standardized multi-item scales for Perceived Usefulness (PU) and Perceived Ease of Use (PEOU)."
+        ],
+        "outcomes": [
+          "Demonstrated across lab and field studies that Perceived Usefulness exerts roughly 1.5 times stronger influence on system usage than Perceived Ease of Use.",
+          "Established that PEOU operates primarily as an antecedent to PU—intuitive interfaces boost perceived utility, yet ease alone cannot rescue low-utility tools."
+        ],
+        "importantConcepts": [
+          "Perceived Usefulness (PU) — Belief that using a system enhances job performance",
+          "Perceived Ease of Use (PEOU) — Degree to which system use feels free of effort",
+          "Theory of Reasoned Action (TRA) — Behavioral intention antecedent framework adapted to IT"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. External System Features",
+            "detail": "Design characteristics and interface attributes shape initial user perceptions"
+          },
+          {
+            "stage": "2. Dual Belief Formation",
+            "detail": "Users form Perceived Ease of Use, which sequentially informs Perceived Usefulness"
+          },
+          {
+            "stage": "3. Attitude & Intention",
+            "detail": "Joint cognitive beliefs drive positive attitude and behavioral intention to adopt"
+          },
+          {
+            "stage": "4. Actual System Usage",
+            "detail": "Behavioral intention translates into observed individual computer utilization"
+          }
+        ],
+        "futureScope": [
+          "Extend core TAM beliefs with social influence, organizational support, and temporal experience moderators across longitudinal rollouts.",
+          "Re-evaluate how Perceived Usefulness and Ease of Use behave when systems generate stochastic, probabilistic outputs rather than deterministic results."
+        ],
+        "whyImportant": "The single most influential psychometric foundation in information systems, proving to both scholars and product leaders that functional utility outweighs interface polish when driving workplace adoption."
+      }
     },
     {
       "id": "venkatesh-davis-tam2-theoretical-extension-2000",
@@ -71,7 +193,45 @@
         "Temporal Moderation: Longitudinal field studies reveal that direct compliance effects of subjective norm attenuate over time as hands-on experiential knowledge accumulates.",
         "Methodological Rigor: Validated across four diverse industry organizations at three distinct temporal post-adoption intervals."
       ],
-      "isPeerReviewed": true
+      "isPeerReviewed": true,
+      "modalGroups": {
+        "objective": [
+          "Extend TAM into TAM2 by uncovering the social influence and cognitive instrumental determinants driving Perceived Usefulness.",
+          "Test how mandatory versus voluntary usage contexts alter social compliance effects over longitudinal post-adoption intervals."
+        ],
+        "outcomes": [
+          "Showed that Job Relevance, Output Quality, Result Demonstrability, and Social Influence account for up to 60% of variance in Perceived Usefulness.",
+          "Revealed across four longitudinal field studies that mandatory Subjective Norm compliance fades as hands-on system experience accumulates."
+        ],
+        "importantConcepts": [
+          "Social Influence Processes — Subjective norm, voluntariness, and social image shaping adoption",
+          "Cognitive Instrumental Fit — Job relevance, output quality, and result demonstrability",
+          "Temporal Attenuation — Erosion of mandate-driven compliance as direct experience grows"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Social & Cognitive Inputs",
+            "detail": "Workplace norms, job relevance, and output quality enter user appraisal"
+          },
+          {
+            "stage": "2. Compliance vs. Internalization",
+            "detail": "Mandatory contexts trigger compliance while voluntary settings evoke internalization"
+          },
+          {
+            "stage": "3. Perceived Usefulness Shift",
+            "detail": "Social and instrumental cues jointly update Perceived Usefulness across time"
+          },
+          {
+            "stage": "4. Sustained Usage Trajectory",
+            "detail": "Experiential feedback replaces external social pressure as usage matures"
+          }
+        ],
+        "futureScope": [
+          "Examine how peer-network social norms and result demonstrability operate when algorithmic recommendations are opaque or contested.",
+          "Pair TAM2 longitudinal tracking with objective productivity telemetry to separate genuine utility gains from social image signaling."
+        ],
+        "whyImportant": "Essential reading for understanding why executive mandates jump-start initial adoption in enterprises, while tangible job relevance and visible output quality are required to sustain usage."
+      }
     },
     {
       "id": "venkatesh-unified-theory-utaut-2003",
@@ -95,7 +255,45 @@
         "Direct Usage Determinants: Confirms that Behavioral Intention and Facilitating Conditions directly predict actual technological utilization.",
         "Academic Standard: Established the preeminent global baseline instrument for quantitative technology evaluation in enterprise environments."
       ],
-      "isPeerReviewed": true
+      "isPeerReviewed": true,
+      "modalGroups": {
+        "objective": [
+          "Reconcile eight competing acceptance frameworks (including TRA, TAM, TPB, IDT, and SCT) into one unified theoretical model.",
+          "Evaluate the predictive power of core determinants alongside demographic and contextual moderators in organizational field settings."
+        ],
+        "outcomes": [
+          "Synthesized 32 fragmented constructs into four core predictors—Performance Expectancy, Effort Expectancy, Social Influence, and Facilitating Conditions.",
+          "Explained 70% of variance in behavioral intention, substantially outperforming the 30–40% explanatory power of individual predecessor models."
+        ],
+        "importantConcepts": [
+          "Performance & Effort Expectancy — Unified utility and usability determinants of intention",
+          "Facilitating Conditions — Organizational and technical infrastructure enabling actual use",
+          "Contextual Moderators — Gender, age, experience, and voluntariness shaping path weights"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Eight-Model Synthesis",
+            "detail": "32 theoretical constructs are empirically compared across longitudinal field sites"
+          },
+          {
+            "stage": "2. Four Core Determinants",
+            "detail": "Performance, Effort, Social Influence, and Facilitating Conditions are isolated"
+          },
+          {
+            "stage": "3. Moderator Conditioning",
+            "detail": "Age, gender, experience, and voluntariness weight each determinant's effect"
+          },
+          {
+            "stage": "4. Intention & Actual Use",
+            "detail": "Intention and Facilitating Conditions jointly predict observed system utilization"
+          }
+        ],
+        "futureScope": [
+          "Recalibrate UTAUT constructs for autonomous and generative tools where effort expectancy shifts toward prompt engineering and output verification.",
+          "Move beyond cross-sectional survey replications toward multi-level models incorporating team norms and technical governance constraints."
+        ],
+        "whyImportant": "Established the global benchmark instrument for enterprise technology evaluation, giving managers and researchers a compact four-lever diagnostic for predicting workplace adoption."
+      }
     },
     {
       "id": "venkatesh-thong-xu-utaut2-consumer-2012",
@@ -120,7 +318,45 @@
         "Habit Primacy: Demonstrates that as consumer experience matures, habitual automaticity becomes a more powerful direct predictor of continued usage than conscious intention.",
         "Theoretical Boundary: Provides critical architectural guidance for designing digital platforms targeting voluntary end-user adoption and retention."
       ],
-      "isPeerReviewed": true
+      "isPeerReviewed": true,
+      "modalGroups": {
+        "objective": [
+          "Adapt the enterprise-focused UTAUT model to voluntary consumer technology markets where users bear direct financial and cognitive costs.",
+          "Integrate non-utilitarian drivers—Hedonic Motivation, Price Value, and Habit—into behavioral intention and technology use."
+        ],
+        "outcomes": [
+          "Increased explained variance in consumer technology usage from 40% under baseline UTAUT to 52% under UTAUT2.",
+          "Demonstrated that as user experience deepens, automatic Habit overtakes conscious Behavioral Intention as a primary driver of continued use."
+        ],
+        "importantConcepts": [
+          "Hedonic Motivation — Perceived enjoyment and intrinsic pleasure from technology use",
+          "Price Value — Cognitive trade-off between perceived benefits and monetary cost",
+          "Habitual Automaticity — Learned behavioral sequences bypassing deliberate intention"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Consumer Market Context",
+            "detail": "Voluntary adoption introduces personal cost, enjoyment, and alternative choice"
+          },
+          {
+            "stage": "2. Extended Predictors",
+            "detail": "Hedonic Motivation, Price Value, and Habit augment core UTAUT constructs"
+          },
+          {
+            "stage": "3. Experience Moderation",
+            "detail": "Age, gender, and experience alter reliance on price, hedonic, and habit paths"
+          },
+          {
+            "stage": "4. Habitual Retention",
+            "detail": "Repeated usage solidifies automatic habits that sustain long-term engagement"
+          }
+        ],
+        "futureScope": [
+          "Investigate how subscription fatigue, freemium AI tiers, and algorithmic personalization reshape Price Value and Habit loops.",
+          "Study consumer-grade shadow AI adoption inside enterprises where employees bring hedonic and habitual tools into regulated workflows."
+        ],
+        "whyImportant": "Crucial for platform architects and shadow-AI researchers because it explains how consumer enjoyment, pricing, and unconscious habits drive adoption outside corporate mandates."
+      }
     },
     {
       "id": "rogers-diffusion-of-innovations-1995",
@@ -144,7 +380,45 @@
         "Opinion Leadership & Social Networks: Emphasizes that information flows not through formal media alone, but through subjective evaluations transmitted via homophilous interpersonal networks.",
         "Re-invention Phenomenon: Formally models how adopters modify and adapt technology during implementation rather than adopting a static immutable product."
       ],
-      "isPeerReviewed": true
+      "isPeerReviewed": true,
+      "modalGroups": {
+        "objective": [
+          "Explain how, why, and at what rate new ideas and technologies spread across social systems through communication channels over time.",
+          "Establish formal taxonomies for innovation attributes, adopter segments, and network-mediated persuasion."
+        ],
+        "outcomes": [
+          "Showed that five perceived attributes—Relative Advantage, Compatibility, Complexity, Trialability, and Observability—explain 49–87% of adoption rate variance.",
+          "Formalized the S-curve diffusion trajectory, five adopter categories (Innovators to Laggards), and the phenomenon of local re-invention during rollout."
+        ],
+        "importantConcepts": [
+          "Five Innovation Attributes — Relative advantage, compatibility, complexity, trialability, observability",
+          "Adopter Bell Curve — Five statistical segments from Innovators (2.5%) to Laggards (16%)",
+          "Re-Invention Dynamic — User modification of an innovation during implementation and spread"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Knowledge & Persuasion",
+            "detail": "Potential adopters learn via mass channels and evaluate five perceived attributes"
+          },
+          {
+            "stage": "2. Network Social Proof",
+            "detail": "Homophilous peer networks and opinion leaders validate uncertainty near critical mass"
+          },
+          {
+            "stage": "3. S-Curve Acceleration",
+            "detail": "Crossing the 10–20% inflection point triggers exponential social contagion"
+          },
+          {
+            "stage": "4. Confirmation & Re-Invention",
+            "detail": "Adopters adapt and institutionalize the innovation until market saturation"
+          }
+        ],
+        "futureScope": [
+          "Model hybrid human-algorithmic diffusion networks where generative recommendations accelerate or distort traditional opinion leadership.",
+          "Quantify how rapid API-driven re-invention alters compatibility and observability across decentralized enterprise ecosystems."
+        ],
+        "whyImportant": "The enduring macro-sociological blueprint for technology spread, teaching leaders that adoption accelerates only when innovations cross critical mass through trusted peer networks and local re-invention."
+      }
     },
     {
       "id": "tornatzky-fleischer-toe-framework-1990",
@@ -168,7 +442,45 @@
         "Environmental Context Dimensions: Analyzes competitive intensity, regulatory mandates, supplier ecosystems, and institutional market structure.",
         "Enterprise Synthesis: Serves as the premier conceptual framework for enterprise and B2B technology adoption studies, contrasting with individual-level psychometric models."
       ],
-      "isPeerReviewed": true
+      "isPeerReviewed": true,
+      "modalGroups": {
+        "objective": [
+          "Provide an organization-level structural framework explaining how enterprises evaluate and adopt technological innovations.",
+          "Categorize firm adoption determinants across Technological, Organizational, and Environmental contexts."
+        ],
+        "outcomes": [
+          "Established the three-pillar TOE taxonomy separating internal and external technology readiness from firm structure and external market forces.",
+          "Demonstrated that enterprise B2B adoption hinges on cross-context alignment—slack resources, leadership support, and regulatory pressures—rather than individual attitudes alone."
+        ],
+        "importantConcepts": [
+          "Technological Context — Availability, compatibility, and complexity of internal and market tech",
+          "Organizational Context — Firm size, slack resources, formalization, and communication linkages",
+          "Environmental Context — Competitive intensity, ecosystem partners, and regulatory mandates"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Technological Audit",
+            "detail": "Assess existing infrastructure compatibility and candidate innovation pool"
+          },
+          {
+            "stage": "2. Organizational Readiness",
+            "detail": "Evaluate firm size, managerial structure, slack resources, and internal talent"
+          },
+          {
+            "stage": "3. Environmental Pressure",
+            "detail": "Account for industry rivalry, supplier ecosystems, and regulatory constraints"
+          },
+          {
+            "stage": "4. Firm Adoption Decision",
+            "detail": "Three-context alignment determines enterprise-level innovation uptake"
+          }
+        ],
+        "futureScope": [
+          "Adapt TOE environmental constructs to capture fast-evolving sovereign AI regulations, compute supply concentration, and foundation-model vendor lock-in.",
+          "Combine TOE firm-level determinants with individual effective-use metrics in multi-level hierarchical enterprise studies."
+        ],
+        "whyImportant": "The premier macro framework for enterprise B2B technology strategy, reminding executives and scholars that technical superiority fails without organizational slack and favorable ecosystem alignment."
+      }
     },
     {
       "id": "trist-bamforth-socio-technical-systems-1951",
@@ -192,7 +504,45 @@
         "Critique of Taylorism: Directly refutes scientific management dogmas that treat workers as passive, interchangeable attachments to industrial machinery.",
         "Modern Digital Relevance: Forms the philosophical origin for modern agile teams, platform sociotechnical architecture, and human-in-the-loop AI governance."
       ],
-      "isPeerReviewed": true
+      "isPeerReviewed": true,
+      "modalGroups": {
+        "objective": [
+          "Investigate the social and psychological breakdown triggered by introducing mechanized longwall coal-getting technology into British mines.",
+          "Formulate Socio-Technical Systems (STS) theory as an alternative to purely mechanical scientific management."
+        ],
+        "outcomes": [
+          "Documented how dismantling autonomous, cohesive small workgroups to fit rigid mechanized shifts caused absenteeism, stress, and severe productivity losses.",
+          "Established the Joint Optimization Principle: optimizing technical subsystems in isolation degrades overall organizational performance unless co-designed with social subsystems."
+        ],
+        "importantConcepts": [
+          "Joint Optimization — Co-designing technical tools and human social work systems together",
+          "Autonomous Workgroups — Self-regulating teams preserving craft pride and peer accountability",
+          "Anti-Taylorist Critique — Rejecting workers as interchangeable attachments to industrial machinery"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Mechanized Disruption",
+            "detail": "Rigid technical workflow replaces traditional autonomous multi-skilled teams"
+          },
+          {
+            "stage": "2. Social Breakdown",
+            "detail": "Loss of peer support, task variety, and psychological safety erodes morale"
+          },
+          {
+            "stage": "3. Systemic Sub-Optimization",
+            "detail": "Engineering gains fail to materialize due to defensive behaviors and friction"
+          },
+          {
+            "stage": "4. Joint Re-Design",
+            "detail": "Technical schedules and self-regulating social groups are co-optimized for resilience"
+          }
+        ],
+        "futureScope": [
+          "Apply Tavistock joint-optimization principles to human-AI teaming and agentic workflows where algorithmic handoffs risk deskilling autonomous teams.",
+          "Quantify psychological safety and craft-autonomy trade-offs in automated software engineering and knowledge-work platforms."
+        ],
+        "whyImportant": "The foundational origin of all socio-technical scholarship—mandatory reading for any leader tempted to deploy AI automation without redesigning team autonomy, accountability, and social cohesion."
+      }
     },
     {
       "id": "orlikowski-duality-of-technology-1992",
@@ -216,7 +566,45 @@
         "Unintended Consequences: Explains how rigid software architectures inadvertently institutionalize pathological bureaucratic processes through repeated habitual usage.",
         "Theoretical Grounding: Overcame the decades-long divide between technological determinism (technology drives organizations) and social constructivism (social forces drive technology)."
       ],
-      "isPeerReviewed": true
+      "isPeerReviewed": true,
+      "modalGroups": {
+        "objective": [
+          "Resolve the theoretical divide between technological determinism and pure social constructivism using Giddens' structuration theory.",
+          "Conceptualize technology as both a product of human agency and a structural medium that shapes subsequent organizational action."
+        ],
+        "outcomes": [
+          "Formulated the Duality of Technology: hardware and software are built by humans in institutional contexts yet once deployed constrain and enable future behavior.",
+          "Demonstrated through interpretive flexibility how identical tools reinforce bureaucratic rigidity or enable adaptation depending on institutional norms and power."
+        ],
+        "importantConcepts": [
+          "Duality of Technology — Technology as both human-constructed product and structural medium",
+          "Interpretive Flexibility — Capacity of users to reinterpret, adapt, or subvert system intent",
+          "Institutional Conditioning — Power dynamics and norms shaping technology design and deployment"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Institutional Design",
+            "detail": "Designers embed social norms, power assumptions, and rules into technical artifacts"
+          },
+          {
+            "stage": "2. Organizational Deployment",
+            "detail": "Technology enters workplaces conditioned by existing institutional structures"
+          },
+          {
+            "stage": "3. Situated Appropriation",
+            "detail": "Users exercise interpretive flexibility, either complying with or working around tools"
+          },
+          {
+            "stage": "4. Structural Reproduction",
+            "detail": "Habitual usage reinforces or gradually transforms organizational routines"
+          }
+        ],
+        "futureScope": [
+          "Extend the duality model to self-learning adaptive AI systems where algorithmic updates continuously alter structural constraints without explicit redesign.",
+          "Examine how prompt templates and enterprise guardrails institutionalize corporate power asymmetries into everyday knowledge work."
+        ],
+        "whyImportant": "Shattered simplistic technological determinism, showing leaders that software tools quietly encode and reproduce the organizational politics and assumptions built into them."
+      }
     },
     {
       "id": "orlikowski-technology-in-practice-2000",
@@ -240,7 +628,45 @@
         "Anti-Essentialist Stance: Rejects the assumption that an IT application possesses an inherent 'spirit' or deterministic capability that guarantees uniform outcomes across adopting firms.",
         "Methodological Directive: Mandates ethnographic, observational inquiry into actual everyday workplace practices rather than analyzing vendor technical specification documents."
       ],
-      "isPeerReviewed": true
+      "isPeerReviewed": true,
+      "modalGroups": {
+        "objective": [
+          "Move beyond static embedded-structure views by introducing a practice lens for studying how people enact technology in daily work.",
+          "Distinguish between the physical/digital technological artifact and the emergent technologies-in-practice created through recurrent use."
+        ],
+        "outcomes": [
+          "Identified three distinct enactment genres—inertia (reproducing legacy habits), application (refining existing routines), and change (transforming work).",
+          "Showed how frontline improvisations and workarounds continuously reshape a system's practical organizational consequences regardless of vendor design."
+        ],
+        "importantConcepts": [
+          "Technologies-in-Practice — Behavioral structures enacted through recurrent situated use",
+          "Artifact vs. Practice — Separating static software code from emergent organizational habits",
+          "Enactment Genres — Inertia, application, and change patterns of user appropriation"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Artifact Availability",
+            "detail": "Users encounter technical features alongside existing norms and interpretive schemes"
+          },
+          {
+            "stage": "2. Recurrent Enactment",
+            "detail": "Everyday tasks invoke selective features via improvisation or workarounds"
+          },
+          {
+            "stage": "3. Genre Stabilization",
+            "detail": "Enactments crystallize into inertia, incremental application, or transformative change"
+          },
+          {
+            "stage": "4. Emergent Structure",
+            "detail": "Enacted technologies-in-practice continually reshape organizational capabilities"
+          }
+        ],
+        "futureScope": [
+          "Conduct ethnographic studies of generative AI technologies-in-practice to uncover shadow prompt libraries and informal verification workarounds.",
+          "Trace how vendor-pushed model updates disrupt stabilized technologies-in-practice across distributed hybrid teams."
+        ],
+        "whyImportant": "Explains why two firms buying the exact same enterprise platform get completely different results: software value lives not in vendor feature lists, but in the daily practices workers enact."
+      }
     },
     {
       "id": "delone-mclean-is-success-model-1992",
@@ -264,7 +690,45 @@
         "Clarifying the Dependent Variable: Resolved a historical crisis in IS scholarship where researchers measured technology success using arbitrary, non-comparable metrics.",
         "Enterprise Governance Standard: Established the fundamental evaluation criteria adopted by corporate IT scorecards and benchmarking audits."
       ],
-      "isPeerReviewed": true
+      "isPeerReviewed": true,
+      "modalGroups": {
+        "objective": [
+          "Resolve fragmentation in Information Systems evaluation by synthesizing 180 empirical studies into a unified taxonomy of IS success.",
+          "Establish a causal process model linking technical system attributes to individual and enterprise performance."
+        ],
+        "outcomes": [
+          "Defined six interdependent dimensions: System Quality, Information Quality, Use, User Satisfaction, Individual Impact, and Organizational Impact.",
+          "Clarified the elusive dependent variable in IS research, demonstrating sequential causal flow from quality perceptions to business value."
+        ],
+        "importantConcepts": [
+          "Six Success Dimensions — System/Information Quality, Use, Satisfaction, Individual/Org Impact",
+          "Causal Interdependence — Sequential flow linking technical quality to enterprise impact",
+          "Dependent Variable Quest — Standardizing fragmented IT evaluation metrics across studies"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Quality Foundations",
+            "detail": "System Quality (reliability) and Information Quality (accuracy) form baseline inputs"
+          },
+          {
+            "stage": "2. Adoption & Affect",
+            "detail": "Quality dimensions jointly drive System Use and User Satisfaction"
+          },
+          {
+            "stage": "3. Individual Impact",
+            "detail": "Effective use and satisfaction reshape personal task performance and decisions"
+          },
+          {
+            "stage": "4. Organizational Impact",
+            "detail": "Aggregated individual improvements translate into enterprise-level value"
+          }
+        ],
+        "futureScope": [
+          "Adapt Information Quality metrics for generative AI systems where fluency can mask factual hallucination and provenance loss.",
+          "Audit whether high User Satisfaction with conversational AI correlates positively or negatively with long-term Organizational Impact."
+        ],
+        "whyImportant": "Created the foundational balanced scorecard for IT evaluation, helping researchers and CIOs connect technical reliability and data quality directly to measurable organizational impact."
+      }
     },
     {
       "id": "delone-mclean-is-success-ten-year-update-2003",
@@ -288,7 +752,45 @@
         "Feedback Loop Dynamics: Formally models the feedback loop where Net Benefits actively reinforce or degrade subsequent User Satisfaction and System Intention-to-Use.",
         "Evaluation Roadmap: Provides researchers with concrete guidelines for selecting appropriate contextual indicators for each dimension depending on system typology."
       ],
-      "isPeerReviewed": true
+      "isPeerReviewed": true,
+      "modalGroups": {
+        "objective": [
+          "Update the 1992 IS Success Model to reflect a decade of empirical critiques and the rise of internet-based e-commerce platforms.",
+          "Incorporate service-oriented support dimensions and unify downstream impact measurement under Net Benefits."
+        ],
+        "outcomes": [
+          "Added Service Quality alongside System and Information Quality to capture responsiveness, assurance, and support in distributed architectures.",
+          "Collapsed Individual and Organizational Impact into Net Benefits with explicit feedback loops reinforcing or eroding future Use and Satisfaction."
+        ],
+        "importantConcepts": [
+          "Service Quality — Support responsiveness, reliability, and empathy of IT/platform providers",
+          "Net Benefits — Holistic positive-minus-negative impacts across users, firms, and society",
+          "Reinforcing Feedback Loop — Net benefits dynamically shaping subsequent satisfaction and intention"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Tri-Partite Quality",
+            "detail": "Information, System, and Service Quality establish multi-channel platform readiness"
+          },
+          {
+            "stage": "2. Intention & Use",
+            "detail": "Quality perceptions drive Intention to Use, actual Use, and User Satisfaction"
+          },
+          {
+            "stage": "3. Net Benefits Realization",
+            "detail": "Usage yields net positive or negative outcomes across stakeholders"
+          },
+          {
+            "stage": "4. Feedback Reinforcement",
+            "detail": "Observed Net Benefits loop back to strengthen or degrade future Use"
+          }
+        ],
+        "futureScope": [
+          "Apply Net Benefits accounting to enterprise AI platforms by explicitly netting verification overhead, rework, and risk against speed gains.",
+          "Evaluate third-party API and model-provider Service Quality (latency, deprecation, guardrail drift) as determinants of organizational trust."
+        ],
+        "whyImportant": "A vital upgrade for modern SaaS and AI ecosystems because it introduces Service Quality and demands honest Net Benefits accounting—subtracting hidden friction from headline gains."
+      }
     },
     {
       "id": "damschroder-cfir-implementation-research-2009",
@@ -313,7 +815,45 @@
         "Domain 4 & 5 — Characteristics of Individuals & Process: Knowledge, self-efficacy, stage of change alongside active planning, engaging champions, executing, and evaluating.",
         "Implementation Diagnostic: Serves as the premier qualitative and mixed-methods diagnostic tool for evaluating why identical technical systems succeed in one unit but fail in another."
       ],
-      "isPeerReviewed": true
+      "isPeerReviewed": true,
+      "modalGroups": {
+        "objective": [
+          "Consolidate 19 overlapping implementation theories into one standardized, multi-level meta-framework for complex rollouts.",
+          "Provide operational constructs to diagnose why identical innovations succeed in one organizational unit yet fail in another."
+        ],
+        "outcomes": [
+          "Synthesized 39 implementation constructs organized across five domains: Intervention Characteristics, Outer Setting, Inner Setting, Individuals, and Process.",
+          "Created a widely used mixed-methods diagnostic lexicon separating core intervention components from adaptable periphery."
+        ],
+        "importantConcepts": [
+          "Five CFIR Domains — Intervention, Outer Setting, Inner Setting, Individuals, and Process",
+          "Core vs. Adaptable Periphery — Separating immutable system essence from locally tailorable elements",
+          "Implementation Climate — Organizational receptivity, leadership engagement, and readiness for change"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Intervention Profiling",
+            "detail": "Distinguish fixed core features from locally adaptable rollout components"
+          },
+          {
+            "stage": "2. Outer & Inner Contexts",
+            "detail": "Map external policy/market pressures against internal culture and readiness"
+          },
+          {
+            "stage": "3. Individual Engagement",
+            "detail": "Assess stakeholder knowledge, self-efficacy, and stage of behavioral change"
+          },
+          {
+            "stage": "4. Execution & Evaluation",
+            "detail": "Plan, engage champions, execute workflows, and reflect on rollout outcomes"
+          }
+        ],
+        "futureScope": [
+          "Deploy CFIR domain diagnostics across multi-site enterprise AI rollouts to pinpoint inner-setting bottlenecks behind pilot-to-production stalls.",
+          "Quantify which adaptable-periphery customizations preserve safety compliance while accelerating frontline adoption."
+        ],
+        "whyImportant": "The gold-standard implementation diagnostic across healthcare and enterprise systems, giving leaders a systematic 5-domain checklist to prevent promising pilots from failing in messy real-world units."
+      }
     },
     {
       "id": "damschroder-cfir-2-updated-framework-2022",
@@ -338,7 +878,45 @@
         "Inner Setting Overhaul: Expands organizational culture constructs into shared values, recipient-centeredness, learning climate, and leadership commitment.",
         "Practical Utility: Offers standardized codebooks and quantitative scoring criteria for technology transformation programs."
       ],
-      "isPeerReviewed": true
+      "isPeerReviewed": true,
+      "modalGroups": {
+        "objective": [
+          "Overhaul the 2009 CFIR framework based on over a decade of empirical feedback, user critiques, and equity considerations.",
+          "Sharpen construct boundaries between implementation processes, power differentials, and actual innovation outcomes."
+        ],
+        "outcomes": [
+          "Clearly separated Innovation Deliverers from Innovation Recipients, exposing structural power asymmetries and recipient-centeredness gaps.",
+          "Distinguished implementation outcomes (fidelity, penetration, sustainability) from innovation outcomes and expanded inner-setting culture constructs."
+        ],
+        "importantConcepts": [
+          "Deliverers vs. Recipients — Separating actors deploying systems from end-users experiencing them",
+          "Fidelity vs. Adaptation — Tracking planned local tailoring against chaotic implementation drift",
+          "Implementation vs. Innovation Outcomes — Disentangling rollout execution from technical efficacy"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Innovation & Context Audit",
+            "detail": "Define innovation attributes alongside outer policies and inner learning climate"
+          },
+          {
+            "stage": "2. Role & Power Mapping",
+            "detail": "Distinguish high-authority deliverers from frontline recipients and needs"
+          },
+          {
+            "stage": "3. Adaptive Execution",
+            "detail": "Manage deliberate contextual tailoring while logging fidelity boundaries"
+          },
+          {
+            "stage": "4. Dual Outcome Evaluation",
+            "detail": "Score implementation penetration separately from innovation effectiveness"
+          }
+        ],
+        "futureScope": [
+          "Use CFIR 2.0 deliverer-vs-recipient constructs to evaluate algorithmic management tools where worker and manager incentives diverge.",
+          "Integrate standardized CFIR 2.0 codebooks with digital telemetry to distinguish intentional AI workflow adaptation from unmonitored drift."
+        ],
+        "whyImportant": "Modernizes implementation science for equitable, accountable transformation—forcing sponsors to listen to innovation recipients and separate rollout execution quality from underlying tool value."
+      }
     },
     {
       "id": "glasgow-re-aim-framework-1999",
@@ -363,7 +941,45 @@
         "Setting-Level Versus Individual-Level: Distinguishes between organizational-level gatekeeping (Adoption by leaders) and end-user uptake (Reach to frontline workers).",
         "Cross-Domain Adoption: Widely adopted beyond public health across software deployment, corporate wellness, and enterprise transformation audits."
       ],
-      "isPeerReviewed": true
+      "isPeerReviewed": true,
+      "modalGroups": {
+        "objective": [
+          "Challenge laboratory-centric efficacy evaluations that ignore real-world population reach, organizational adoption, and long-term maintenance.",
+          "Formulate a five-dimension evaluation framework measuring holistic public and organizational impact."
+        ],
+        "outcomes": [
+          "Defined Reach, Efficacy/Effectiveness, Adoption, Implementation, and Maintenance (RE-AIM) as joint multiplicative determinants of real-world impact.",
+          "Demonstrated that high technical efficacy yields negligible aggregate value if setting-level Adoption or frontline Reach collapses."
+        ],
+        "importantConcepts": [
+          "Five RE-AIM Dimensions — Reach, Efficacy, Adoption, Implementation fidelity, and Maintenance",
+          "Multiplicative Impact — Compounding attrition across rollout stages eroding net impact",
+          "Setting vs. Individual Level — Separating institutional gatekeeper uptake from frontline participation"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Reach & Adoption",
+            "detail": "Measure target user participation alongside willing organizational setting uptake"
+          },
+          {
+            "stage": "2. Effectiveness Test",
+            "detail": "Evaluate real-world task outcomes including unintended negative consequences"
+          },
+          {
+            "stage": "3. Implementation Fidelity",
+            "detail": "Audit delivery consistency, cost, and adaptation across operating sites"
+          },
+          {
+            "stage": "4. Long-Term Maintenance",
+            "detail": "Track institutional routinization and sustained impact months post-launch"
+          }
+        ],
+        "futureScope": [
+          "Apply RE-AIM's multiplicative model to enterprise GenAI suites where high license Adoption masks low sustained Reach and Maintenance.",
+          "Develop automated longitudinal dashboards tracking Maintenance decay after initial launch enthusiasm subsides."
+        ],
+        "whyImportant": "Prevents the lab-bench illusion by proving mathematically that a 95%-accurate tool with 20% frontline reach and poor maintenance delivers minimal organizational impact."
+      }
     },
     {
       "id": "dimaggio-powell-iron-cage-isomorphism-1983",
@@ -387,7 +1003,45 @@
         "Normative Isomorphism: Professional networks, elite business school accreditations, and executive socialization that standardize acceptable managerial practices.",
         "Decoupling Mechanics: Explains why firms frequently purchase enterprise software to signal institutional legitimacy to external markets while decoupling daily operations from using it."
       ],
-      "isPeerReviewed": true
+      "isPeerReviewed": true,
+      "modalGroups": {
+        "objective": [
+          "Explain why organizations within the same institutional field converge toward striking structural and technological homogeneity over time.",
+          "Shift explanations of organizational form away from pure competitive efficiency toward institutional legitimacy."
+        ],
+        "outcomes": [
+          "Identified three isomorphic mechanisms—Coercive (regulatory/power), Mimetic (uncertainty-driven imitation), and Normative (professionalization).",
+          "Explained organizational decoupling: firms adopt prestigious systems to signal external legitimacy while shielding daily routines from disruption."
+        ],
+        "importantConcepts": [
+          "Three Isomorphisms — Coercive mandates, mimetic imitation, and normative professional norms",
+          "Institutional Legitimacy — Adopting practices for external credibility rather than efficiency",
+          "Operational Decoupling — Purchasing visible systems while keeping daily work untouched"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Field Structuration",
+            "detail": "Organizations become tightly interconnected inside a shared institutional field"
+          },
+          {
+            "stage": "2. Isomorphic Pressures",
+            "detail": "Coercive rules, mimetic uncertainty, and normative networks exert conformity"
+          },
+          {
+            "stage": "3. Ceremonial Adoption",
+            "detail": "Firms deploy standardized tech stacks to signal legitimacy to markets and peers"
+          },
+          {
+            "stage": "4. Coupling or Decoupling",
+            "detail": "Daily routines either integrate the tool or silently decouple from it"
+          }
+        ],
+        "futureScope": [
+          "Test how mimetic isomorphism drives enterprise generative AI procurement races despite unclear unit-level ROI.",
+          "Examine decoupling in AI ethics and compliance where firms publish governance charters without altering engineering deployment gates."
+        ],
+        "whyImportant": "Indispensable antidote to tech hype—exposing how uncertainty leads executives to imitate rivals' AI announcements for market legitimacy while core operations remain decoupled."
+      }
     },
     {
       "id": "barley-technology-occasion-for-structuring-1986",
@@ -411,7 +1065,45 @@
         "Scripts and Role Interventions: Details how subtle interpersonal scripts during system breakdown events dictate long-term shifts in organizational authority.",
         "Methodological Breakthrough: Established sequential interaction analysis as a gold standard methodology for tracking how technology adoption reshapes organizational sociology."
       ],
-      "isPeerReviewed": true
+      "isPeerReviewed": true,
+      "modalGroups": {
+        "objective": [
+          "Examine how introducing an identical new technology into comparable organizations alters established social order and authority relations.",
+          "Use sequential interaction analysis to treat technology as an exogenous trigger for local structural negotiation."
+        ],
+        "outcomes": [
+          "Comparative ethnography of CT scanners in two hospitals showed identical hardware produced decentralized autonomy in one and reinforced hierarchy in the other.",
+          "Proved that technology acts as an occasion for structuring whose organizational impact depends on micro-level scripts during uncertainty and breakdowns."
+        ],
+        "importantConcepts": [
+          "Occasion for Structuring — Technology as a trigger destabilizing existing role scripts",
+          "Sequential Interaction Scripts — Micro-behaviors during ambiguity reshaping authority patterns",
+          "Divergent Trajectories — Identical artifacts generating opposite organizational hierarchies"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Technological Shock",
+            "detail": "New diagnostic system disrupts legacy knowledge boundaries and routines"
+          },
+          {
+            "stage": "2. Script Negotiation",
+            "detail": "Frontline technicians and senior experts interact around novel ambiguities"
+          },
+          {
+            "stage": "3. Authority Shifts",
+            "detail": "Breakdowns either empower junior operators or entrench senior hierarchy"
+          },
+          {
+            "stage": "4. Institutionalized Order",
+            "detail": "Repeated micro-interactions solidify into divergent organizational structures"
+          }
+        ],
+        "futureScope": [
+          "Replicate Barley's comparative design across hospitals or law firms deploying identical AI copilots to trace divergent junior-senior power shifts.",
+          "Analyze how human-AI escalation scripts during model errors reshape middle-management authority."
+        ],
+        "whyImportant": "A classic field ethnography proving that technology never dictates org charts on its own—identical AI systems can either empower frontline specialists or centralize control depending on local leadership scripts."
+      }
     },
     {
       "id": "goodhue-thompson-task-technology-fit-1995",
@@ -435,7 +1127,45 @@
         "Technology-to-Performance Chain: Models Individual Characteristics, Task Requirements, and Technology Characteristics as joint antecedents to TTF, which determines Performance.",
         "Mandatory Setting Validity: Explains why mandated technology usage in corporate environments frequently leads to productivity drops if the task-technology mapping is flawed."
       ],
-      "isPeerReviewed": true
+      "isPeerReviewed": true,
+      "modalGroups": {
+        "objective": [
+          "Bridge utilization-focused adoption models (TAM) and fit-focused research into a unified Technology-to-Performance Chain.",
+          "Demonstrate why high system usage fails to generate individual performance gains without alignment between tool capabilities and task demands."
+        ],
+        "outcomes": [
+          "Formulated and validated eight Task-Technology Fit (TTF) dimensions including Quality, Locatability, Compatibility, Reliability, and Authorization.",
+          "Confirmed empirically that TTF directly drives perceived performance impacts and explains productivity drops when mandatory tools poorly fit complex tasks."
+        ],
+        "importantConcepts": [
+          "Task-Technology Fit (TTF) — Alignment between system capabilities and user task portfolio",
+          "Technology-to-Performance Chain — Joint link from task/tech traits through fit and use to outcomes",
+          "Mandatory Misfit Trap — High forced utilization degrading productivity when fit is low"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Antecedent Inputs",
+            "detail": "Task complexity, technology capabilities, and user skills interact"
+          },
+          {
+            "stage": "2. Fit Assessment",
+            "detail": "User evaluates eight operational dimensions of Task-Technology Fit"
+          },
+          {
+            "stage": "3. Utilization Decision",
+            "detail": "Perceived fit alongside norms shapes voluntary or mandatory system use"
+          },
+          {
+            "stage": "4. Performance Outcome",
+            "detail": "Positive impact materializes only when Utilization pairs with high Fit"
+          }
+        ],
+        "futureScope": [
+          "Map TTF dimensions onto generative AI workflows where task ambiguity and error tolerance vary sharply across creative versus precision tasks.",
+          "Use TTF diagnostics to design dynamic task routing that steers high-misfit work away from probabilistic models."
+        ],
+        "whyImportant": "Solves the high-usage, zero-productivity paradox by proving to managers that forcing employees onto a poorly matched tool only magnifies cognitive friction."
+      }
     },
     {
       "id": "leonardi-human-material-imbrication-2011",
@@ -459,7 +1189,45 @@
         "The Drift Toward Stability: Demonstrates how repeated imbrications gradually ossify flexible routines and flexible code into rigid, institutionalized organizational practices.",
         "Theoretical Grounding: Bridged the gap between abstract sociomaterial philosophy and actionable, empirical organizational analysis."
       ],
-      "isPeerReviewed": true
+      "isPeerReviewed": true,
+      "modalGroups": {
+        "objective": [
+          "Develop an empirical theory explaining how flexible human routines and flexible digital technologies interlock to produce organizational change.",
+          "Bridge philosophical sociomateriality with concrete longitudinal tracking of agency choices."
+        ],
+        "outcomes": [
+          "Introduced the imbrication metaphor—human and material agencies overlap sequentially like roof tiles over time.",
+          "Showed in an automotive crash-simulation team how perceived affordances lead workers to alter routines, whereas perceived constraints drive software re-engineering."
+        ],
+        "importantConcepts": [
+          "Sociomaterial Imbrication — Sequential interlocking of human choices and material constraints",
+          "Perceived Affordances — Action possibilities emerging between user goals and tool materiality",
+          "Routine vs. Tech Mutability — Choosing whether to adapt human workflow or rewrite software"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Goal-Material Encounter",
+            "detail": "Team confronts novel performance targets with existing software and routines"
+          },
+          {
+            "stage": "2. Affordance vs. Constraint",
+            "detail": "Actors perceive whether technical materiality enables or blocks goals"
+          },
+          {
+            "stage": "3. Agency Switching",
+            "detail": "Constraints trigger code changes; affordances trigger organizational routine shifts"
+          },
+          {
+            "stage": "4. Infrastructure Ossification",
+            "detail": "Repeated imbrications harden into durable sociomaterial infrastructure"
+          }
+        ],
+        "futureScope": [
+          "Study imbrication cycles in prompt-tunable AI platforms where users rapidly reconfigure both system instructions and human review routines.",
+          "Track when repeated imbrications prematurely lock teams into brittle legacy agentic workflows."
+        ],
+        "whyImportant": "Turns abstract sociomateriality into a practical engineering-management lens, clarifying when teams should adapt work habits around software versus re-architecting the software itself."
+      }
     },
     {
       "id": "venkatesh-bala-tam3-interventions-2008",
@@ -483,7 +1251,45 @@
         "Targeted Diagnostic: Demonstrates that training interventions specifically enhance objective usability and reduce anxiety, whereas organizational championing elevates perceived usefulness.",
         "Managerial Runbook: Provides IT directors and project managers with evidence-based intervention playbooks tailored to specific phase roadblocks."
       ],
-      "isPeerReviewed": true
+      "isPeerReviewed": true,
+      "modalGroups": {
+        "objective": [
+          "Unify TAM2's usefulness determinants with the anchoring-and-adjustment determinants of Perceived Ease of Use into TAM3.",
+          "Establish an actionable taxonomy of managerial pre- and post-implementation interventions mapped to specific adoption bottlenecks."
+        ],
+        "outcomes": [
+          "Confirmed clean discriminant validity across longitudinal field studies—ease-of-use anchors do not cross over to drive usefulness.",
+          "Demonstrated that targeted training reduces computer anxiety and boosts objective usability, while executive championing and participation elevate perceived usefulness."
+        ],
+        "importantConcepts": [
+          "Anchoring & Adjustment — General beliefs and hands-on experience shaping ease of use",
+          "Zero Crossover Validity — Distinct causal pathways separating usefulness from ease antecedents",
+          "Pre/Post Interventions — Staged management levers from user participation to peer support"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Pre-Implementation Levers",
+            "detail": "Design choices, user participation, and realistic previews set expectations"
+          },
+          {
+            "stage": "2. Dual Determinant Paths",
+            "detail": "Social/cognitive cues drive Usefulness; anchors/experience drive Ease"
+          },
+          {
+            "stage": "3. Post-Implementation Support",
+            "detail": "Hands-on training, helpdesks, and peer champions overcome friction"
+          },
+          {
+            "stage": "4. Sustained Adoption",
+            "detail": "Targeted interventions resolve phase-specific behavioral roadblocks"
+          }
+        ],
+        "futureScope": [
+          "Test which TAM3 training and peer-support interventions mitigate AI anxiety and over-reliance among non-technical knowledge workers.",
+          "Evaluate continuous post-implementation interventions needed as foundation models evolve quarterly post-launch."
+        ],
+        "whyImportant": "Gives IT leaders and change managers an evidence-based intervention playbook—proving that generic training fixes usability friction, while workflow alignment and championing are needed to prove utility."
+      }
     },
     {
       "id": "greenhalgh-diffusion-in-service-organizations-2004",
@@ -507,7 +1313,45 @@
         "Hard Innovation Versus Soft Adaptation: Contrasts rigid technological artifacts with messy, socially negotiated implementation processes that require ongoing adaptation.",
         "Sustainability Failures: Documents how innovations that achieve initial adoption collapse during the assimilation and institutional routinization phases due to unaligned incentives."
       ],
-      "isPeerReviewed": true
+      "isPeerReviewed": true,
+      "modalGroups": {
+        "objective": [
+          "Synthesize over 1,000 multidisciplinary studies into a unified conceptual model for innovation diffusion, dissemination, and sustainability in complex service organizations.",
+          "Bridge individual adoption psychology with organizational readiness, linkage systems, and outer socio-political context."
+        ],
+        "outcomes": [
+          "Formulated the Receptive Context for Change—linking leadership stability, absorptive capacity, risk tolerance, and decentralized autonomy to assimilation.",
+          "Documented why promising innovations collapse between initial adoption and institutional routinization when incentives, linkage agents, and feedback loops fail."
+        ],
+        "importantConcepts": [
+          "Receptive Context — Leadership vision, absorptive capacity, and slack enabling assimilation",
+          "Linkage & Boundary Spanners — Change agents and champions connecting technical teams and users",
+          "Assimilation vs. Routinization — Complex transition from initial pilot uptake to durable practice"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Innovation & Antecedents",
+            "detail": "Assess innovation attributes alongside organizational absorptive capacity"
+          },
+          {
+            "stage": "2. Receptive Readiness",
+            "detail": "Align leadership vision, internal networks, and slack resources"
+          },
+          {
+            "stage": "3. Linkage & Adaptation",
+            "detail": "Boundary spanners translate soft adaptations across professional silos"
+          },
+          {
+            "stage": "4. Assimilation & Sustainability",
+            "detail": "Align incentives and feedback loops to lock in routine use"
+          }
+        ],
+        "futureScope": [
+          "Apply Greenhalgh's assimilation and sustainability diagnostics to multi-hospital and enterprise AI deployments struggling beyond pilot stage.",
+          "Investigate how external regulatory shifts disrupt receptive contexts and internal boundary-spanning coalitions."
+        ],
+        "whyImportant": "One of the most comprehensive empirical syntheses ever written on organizational change, showing leaders why assimilation and long-term sustainability—not initial kickoff—are where transformations fail."
+      }
     },
     {
       "id": "burton-jones-effective-use-representation-theory-2013",
@@ -531,7 +1375,45 @@
         "Representation Theory Foundation: Grounded in Wand and Weber's ontological models of information systems representation.",
         "Evaluation Framework: Provides diagnostic instruments for identifying cognitive misrepresentations that cause users to execute incorrect actions despite heavy software utilization."
       ],
-      "isPeerReviewed": true
+      "isPeerReviewed": true,
+      "modalGroups": {
+        "objective": [
+          "Replace shallow usage-volume metrics (logins, duration) with a rigorous theoretical definition of Effective Use grounded in Representation Theory.",
+          "Identify the cognitive and representational mechanisms enabling users to achieve genuine task goals with information systems."
+        ],
+        "outcomes": [
+          "Defined Effective Use across three hierarchical dimensions: Transparent Interaction, Representational Fidelity, and Informed Action.",
+          "Provided diagnostic criteria showing how users with high login frequency still fail tasks when systems misrepresent domain reality or hinder cognitive action."
+        ],
+        "importantConcepts": [
+          "Effective Use — System utilization that enhances a user's ability to attain task goals",
+          "Representational Fidelity — Extent to which system outputs faithfully reflect the real-world domain",
+          "Transparent Interaction & Informed Action — Frictionless access paired with sound user decisions"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Transparent Interaction",
+            "detail": "User accesses system structures unimpeded by interface or cognitive friction"
+          },
+          {
+            "stage": "2. Representational Fidelity",
+            "detail": "System displays accurate, faithful representations of the task domain"
+          },
+          {
+            "stage": "3. Informed Action",
+            "detail": "User interprets faithful representations to execute improved real-world choices"
+          },
+          {
+            "stage": "4. Learning Feedback",
+            "detail": "Adaptation sharpens both user domain understanding and system representation"
+          }
+        ],
+        "futureScope": [
+          "Operationalize Representational Fidelity for generative AI where fluent hallucinations undermine faithful task representation despite seamless chat interfaces.",
+          "Measure Informed Action empirically by tracking whether users verify AI claims before executing consequential decisions."
+        ],
+        "whyImportant": "Fundamentally reframed IS success—teaching scholars and executives that high dashboard logins mean nothing if users cannot faithfully interpret representations into informed action."
+      }
     },
     {
       "id": "nist-ai-risk-management-framework-2023",
@@ -556,7 +1438,45 @@
         "Characteristics of Trustworthiness: Establishes seven core pillars: Valid & Reliable, Safe, Secure & Resilient, Accountable & Transparent, Explainable & Interpretable, Privacy-Enhanced, and Fair.",
         "Risk Measurement Limitations: Highlights that qualitative socio-technical harms cannot be adequately captured by purely statistical model validation benchmarks.",
         "Enterprise Adoption Baseline: Rapidly established as the preeminent voluntary compliance baseline adopted across Fortune 500 enterprises and defense contractors."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Establish a voluntary, consensus-driven U.S. national framework for identifying, measuring, and managing AI risks across the system lifecycle.",
+          "Embed socio-technical systems thinking into practical enterprise engineering and governance workflows."
+        ],
+        "outcomes": [
+          "Structured AI risk governance into four continuous functions: Govern, Map, Measure, and Manage.",
+          "Defined seven trustworthiness pillars—Valid & Reliable, Safe, Secure & Resilient, Accountable & Transparent, Explainable, Privacy-Enhanced, and Fair—while highlighting limits of purely statistical benchmarks."
+        ],
+        "importantConcepts": [
+          "Govern-Map-Measure-Manage — Four continuous lifecycle functions for enterprise AI risk",
+          "Seven Trustworthiness Pillars — Validity, safety, resilience, accountability, explainability, privacy, fairness",
+          "Socio-Technical Risk Lens — Recognizing emergent interactions between models, operators, and context"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Govern",
+            "detail": "Establish organizational policies, roles, accountability culture, and risk tolerances"
+          },
+          {
+            "stage": "2. Map",
+            "detail": "Contextualize system purpose, stakeholders, data lineage, and foreseeable harms"
+          },
+          {
+            "stage": "3. Measure",
+            "detail": "Assess technical reliability alongside qualitative socio-technical impact metrics"
+          },
+          {
+            "stage": "4. Manage",
+            "detail": "Prioritize mitigations, deploy incident response, and monitor production drift"
+          }
+        ],
+        "futureScope": [
+          "Develop empirical benchmarks linking NIST AI RMF maturity levels to measurable reductions in operational AI incidents and audit costs.",
+          "Harmonize cross-border mappings between NIST RMF functions, ISO/IEC 42001 controls, and statutory EU AI Act obligations."
+        ],
+        "whyImportant": "The de facto North American baseline for trustworthy AI governance, translating socio-technical systems theory into an actionable four-function lifecycle used by boards, risk officers, and engineers."
+      }
     },
     {
       "id": "iso-iec-42001-ai-management-system-2023",
@@ -581,7 +1501,45 @@
         "Certifiable Governance Standard: Enables organizations to undergo formal third-party audits to demonstrate international regulatory and ethical compliance to partners.",
         "Alignment with Broader Standards: Seamlessly integrates with existing enterprise management frameworks including ISO 9001 (Quality) and ISO/IEC 27001 (Information Security).",
         "Executive Accountability Requirement: Mandates active, documented C-suite and board oversight of AI risk tolerance and ethical impact assessments."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Specify auditable requirements for establishing, implementing, maintaining, and continually improving an Artificial Intelligence Management System (AIMS).",
+          "Bridge ethical AI principles with certifiable international enterprise management system standards."
+        ],
+        "outcomes": [
+          "Applied the harmonized ISO Plan-Do-Check-Act (PDCA) structure to AI policy, risk assessment, data governance, and third-party vendor controls.",
+          "Enabled independent third-party certification that integrates seamlessly with existing ISO 9001 (Quality) and ISO/IEC 27001 (Security) compliance."
+        ],
+        "importantConcepts": [
+          "AIMS & PDCA Cycle — Certifiable Plan-Do-Check-Act management system for AI governance",
+          "Normative Controls Annex — Standardized controls for data lineage, impact assessment, and vendors",
+          "Management System Harmonization — Interoperability with ISO 27001 security and ISO 9001 quality"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Plan",
+            "detail": "Define AI policy, leadership accountability, risk criteria, and system objectives"
+          },
+          {
+            "stage": "2. Do",
+            "detail": "Implement normative lifecycle controls, data governance, and impact assessments"
+          },
+          {
+            "stage": "3. Check",
+            "detail": "Conduct internal audits, performance telemetry reviews, and management oversight"
+          },
+          {
+            "stage": "4. Act",
+            "detail": "Remediate nonconformities and continually update governance controls over time"
+          }
+        ],
+        "futureScope": [
+          "Track enterprise adoption velocity of ISO/IEC 42001 certifications across regulated finance, healthcare, and public-procurement supply chains.",
+          "Evaluate whether formal AIMS certification reduces real-world model incidents or creates procedural compliance overhead for smaller firms."
+        ],
+        "whyImportant": "Turns AI governance from aspirational ethics pledges into a globally certifiable corporate management system, giving C-suites and procurement teams an auditable standard comparable to ISO 27001."
+      }
     },
     {
       "id": "stanford-foundation-model-transparency-index-2023",
@@ -606,7 +1564,45 @@
         "Data and Compute Opacity: Highlights that leading commercial developers actively conceal training data composition, copyright clearance, and hardware infrastructure metrics.",
         "Downstream Governance Gaps: Identifies critical blind spots in how commercial vendors track model deployments, downstream harms, and user feedback loops.",
         "Regulatory Benchmark: Serves as a primary empirical benchmark informing legislative transparency mandates in the European Union AI Act and international governance treaties."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Create a rigorous, multi-dimensional scoring framework to measure organizational and technical transparency across commercial foundation model developers.",
+          "Provide empirical visibility into upstream data, model architecture, and downstream deployment accountability."
+        ],
+        "outcomes": [
+          "Evaluated 10 leading developers across 100 granular indicators, exposing severe opacity with an average composite transparency score of just 37%.",
+          "Pinpointed acute blind spots in training data provenance, labor compensation, compute disclosure, and downstream harm monitoring."
+        ],
+        "importantConcepts": [
+          "Three Evaluation Tiers — Upstream data/compute, Model capabilities, and Downstream impact",
+          "100-Indicator Transparency Rubric — Granular empirical scoring benchmark for foundation models",
+          "Ecosystem Opacity Deficit — Systemic concealment of training sources and downstream harms"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Upstream Audit",
+            "detail": "Score disclosures on training data composition, copyright, labor, and compute"
+          },
+          {
+            "stage": "2. Model Evaluation",
+            "detail": "Measure architecture, capability benchmarks, and safety-mitigation reporting"
+          },
+          {
+            "stage": "3. Downstream Tracking",
+            "detail": "Assess usage policies, model distribution terms, and post-deployment monitoring"
+          },
+          {
+            "stage": "4. Comparative Indexing",
+            "detail": "Publish standardized transparency scores informing buyers and regulators"
+          }
+        ],
+        "futureScope": [
+          "Track longitudinal FMTI score movements as EU AI Act and procurement transparency mandates take legal effect.",
+          "Extend transparency indexing from base foundation-model labs to enterprise fine-tuning vendors and agentic orchestrators."
+        ],
+        "whyImportant": "Gave enterprise buyers, scholars, and policymakers an objective yardstick to penetrate foundation-model secrecy and demand verifiable supply-chain disclosures."
+      }
     },
     {
       "id": "mit-cisr-enterprise-architecture-digital-dexterity-2022",
@@ -631,7 +1627,45 @@
         "The Foundation Competency Trap: Proves that firms attempting rapid digital experimentation without an underlying digitized core experience chaotic failure and technical paralysis.",
         "Componentization and Reusability: Models how modular microservices and standardized internal APIs enable business units to build autonomous digital solutions rapidly.",
         "Governance Metric Scorecard: Delivers diagnostic assessment rubrics helping enterprise leadership evaluate IT portfolio readiness for advanced algorithmic technologies."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Define and operationalize digital dexterity as an enterprise's capacity to seize digital opportunities rapidly through modular architecture.",
+          "Diagnose how legacy technical debt and siloed infrastructure block rapid organizational scaling."
+        ],
+        "outcomes": [
+          "Formulated a four-stage architectural maturity path from Siloed Applications and Standardized Technology to an Optimized Core and Componentized Digital Platform.",
+          "Proved that firms attempting agile AI experimentation atop non-digitized cores suffer paralysis, whereas standardized APIs and reusable modules unlock agility."
+        ],
+        "importantConcepts": [
+          "Digital Dexterity — Organizational speed and adaptability powered by modular digital foundations",
+          "Four Maturity Stages — Siloed apps, standardized tech, optimized core, componentized platform",
+          "Foundation Competency Trap — Agile pilots stalling without a clean, integrated operational core"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Siloed Applications",
+            "detail": "Fragmented local tools create redundant data and high integration friction"
+          },
+          {
+            "stage": "2. Standardized Core",
+            "detail": "Enterprise consolidates reliable infrastructure and shared master data"
+          },
+          {
+            "stage": "3. Componentized Modules",
+            "detail": "Capabilities are exposed via reusable microservices and internal APIs"
+          },
+          {
+            "stage": "4. Digital Dexterity",
+            "detail": "Cross-functional teams rapidly recombine modules into adaptive products"
+          }
+        ],
+        "futureScope": [
+          "Examine how componentized API architectures accelerate safe enterprise integration of multi-agent AI orchestrators.",
+          "Measure the ROI lag of foundational core modernization versus shortcut point-solution AI deployments."
+        ],
+        "whyImportant": "Cures the innovation-theater syndrome by showing CIOs and boards that flashy AI front-ends fail unless built atop a clean, modular, API-accessible enterprise core."
+      }
     },
     {
       "id": "cmu-sei-evaluating-autonomous-systems-2023",
@@ -656,7 +1690,45 @@
         "Operational Trust Metrics: Formulates quantitative telemetry scores tracking human operator intervention frequency, trust calibration, and system handover efficacy.",
         "Safety Case Framework: Prescribes goal-structured evidence arguments for defending system safety to external military, civil aviation, and healthcare regulatory bodies.",
         "Socio-Technical Co-Design: Emphasizes that autonomous software cannot be validated in isolation from the operational human command chain that supervises its execution."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Develop rigorous verification, validation, and operational trust frameworks tailored to non-deterministic autonomous socio-technical systems.",
+          "Address why traditional static software testing protocols fail for continuously learning systems."
+        ],
+        "outcomes": [
+          "Proposed a multi-layered verification architecture combining formal runtime monitors, synthetic simulation environments, and live telemetry auditing.",
+          "Formulated operational trust metrics—tracking operator intervention frequency and handover efficacy—alongside goal-structured safety cases for regulators."
+        ],
+        "importantConcepts": [
+          "Non-Determinism Verification — Runtime monitoring and synthetic worlds replacing static test suites",
+          "Operational Trust Telemetry — Measuring human handover efficacy and intervention frequency",
+          "Goal-Structured Safety Cases — Auditable evidence arguments defending autonomous system safety"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Synthetic Stress Testing",
+            "detail": "Validate autonomous behaviors across simulated edge-case environments"
+          },
+          {
+            "stage": "2. Runtime Guardrail Monitors",
+            "detail": "Enforce formal mathematical boundary checks during live execution"
+          },
+          {
+            "stage": "3. Human Handover Telemetry",
+            "detail": "Track operator trust calibration, overrides, and command transitions"
+          },
+          {
+            "stage": "4. Safety Case Assurance",
+            "detail": "Compile continuous evidence logs for aviation, defense, and health regulators"
+          }
+        ],
+        "futureScope": [
+          "Adapt runtime monitor and safety-case architectures to enterprise LLM tool-use agents operating over live corporate APIs.",
+          "Establish standardized human-autonomy handover benchmarks that prevent operator cognitive overload during failure cascades."
+        ],
+        "whyImportant": "Essential engineering-governance blueprint showing that probabilistic autonomous software cannot be certified once and forgotten—it requires runtime telemetry and human-command safety cases."
+      }
     },
     {
       "id": "mgi-human-factor-tech-transformation-2023",
@@ -681,7 +1753,45 @@
         "Behavioral Adoption KPIs: Replaces vanity installation metrics with active behavioral utilization KPIs (e.g., weekly habitual mastery, process decision displacement).",
         "Talent Density Imperative: Demonstrates that top-quartile digital outcompeters maintain high internal software talent density rather than outsourcing core digital IP.",
         "Executive Scaling Blueprint: Provides a modular implementation roadmap for transitioning successful single-department proofs-of-concept into enterprise-wide operating standards."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Identify why large-scale corporate technology transformations routinely achieve technical completion yet fail to capture projected financial returns.",
+          "Establish an empirical behavioral-adoption operating model across 200+ enterprise transformations."
+        ],
+        "outcomes": [
+          "Documented that transformations hit 90% technical deployment yet capture under 35% of expected value when human behavioral adoption is neglected.",
+          "Defined the Rewired six-capability model and replaced vanity installation metrics with behavioral KPIs tracking habitual mastery and internal talent density."
+        ],
+        "importantConcepts": [
+          "70% Behavioral Value Share — Financial capture governed by human workflow adoption over tech stack",
+          "Rewired Operating Model — Six capabilities spanning alignment, talent, agility, modularity, data, adoption",
+          "Behavioral Adoption KPIs — Tracking habitual mastery and decision displacement over installs"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Capability Alignment",
+            "detail": "Align C-suite roadmap, internal engineering talent, and modular data access"
+          },
+          {
+            "stage": "2. Domain Rewiring",
+            "detail": "Co-locate cross-functional product teams to redesign end-to-end workflows"
+          },
+          {
+            "stage": "3. Behavioral Rollout",
+            "detail": "Replace install counts with coaching, incentives, and habitual usage KPIs"
+          },
+          {
+            "stage": "4. Enterprise Scaling",
+            "detail": "Institutionalize reusable patterns from initial domains across the firm"
+          }
+        ],
+        "futureScope": [
+          "Evaluate empirically which behavioral KPIs best predict durable P&L capture two years after generative AI deployment.",
+          "Measure trade-offs between internal engineering talent density and third-party system integrator reliance in regulated industries."
+        ],
+        "whyImportant": "Provides C-suite leaders with compelling empirical evidence that tech transformations are operating-model and talent-density challenges—not software procurement exercises."
+      }
     },
     {
       "id": "wef-enterprise-ai-governance-framework-2024",
@@ -706,7 +1816,45 @@
         "Vendor and Supply Chain Due Diligence: Provides procurement checklists for auditing third-party model providers regarding data lineage, intellectual property indemnity, and bias.",
         "Employee Rights and Transparency: Details requirements for notifying employees when algorithmic systems are utilized in performance evaluation, hiring, or promotion.",
         "Continuous Monitoring Protocol: Mandates scheduled quarterly audits to detect performance degradation, model drift, and uncalibrated human trust dynamics."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Provide a cross-functional enterprise governance blueprint linking board strategy, engineering risk controls, HR transparency, and vendor procurement.",
+          "Operationalize socio-technical safety metrics across diverse corporate deployment tiers."
+        ],
+        "outcomes": [
+          "Recommended cross-functional AI Governance Councils uniting legal, security, engineering, HR, and business leaders under a four-tier risk classification gate.",
+          "Detailed vendor due-diligence checklists, worker algorithmic-notification rights, and quarterly drift and human-trust monitoring protocols."
+        ],
+        "importantConcepts": [
+          "Four-Tier Risk Gate — Risk-stratified approval pathways from minimal-risk to high-stakes AI",
+          "Cross-Functional Council — Joint governance uniting legal, engineering, HR, security, and business",
+          "Supply-Chain Due Diligence — Auditing third-party models for data lineage, IP indemnity, and bias"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Governance Charter",
+            "detail": "Convene cross-functional council with clear accountability and risk tiers"
+          },
+          {
+            "stage": "2. Intake & Vendor Audit",
+            "detail": "Screen proposed use cases and third-party models via due-diligence gates"
+          },
+          {
+            "stage": "3. Workforce Transparency",
+            "detail": "Notify employees and embed human-review protocols in high-stakes tasks"
+          },
+          {
+            "stage": "4. Quarterly Drift Audits",
+            "detail": "Monitor model performance degradation, bias, and trust calibration"
+          }
+        ],
+        "futureScope": [
+          "Evaluate how cross-functional governance councils balance rapid business-unit AI experimentation against quarterly audit bottlenecks.",
+          "Develop quantitative metrics measuring worker perception of fairness under mandatory algorithmic notification regimes."
+        ],
+        "whyImportant": "Bridges executive policy and operational checklists—giving enterprise leaders a practical template for procurement due diligence, HR transparency, and cross-functional risk gating."
+      }
     },
     {
       "id": "oii-auditing-algorithmic-systems-2023",
@@ -731,7 +1879,45 @@
         "The Explainability-Accuracy Trade-off: Argues that in high-stakes human workplace contexts, interpretability and auditability must strictly supersede marginal accuracy gains.",
         "Worker Right to Contestability: Formulates technical protocols that enable employees to contest algorithmic decisions with institutionalized human review.",
         "Regulatory Compliance Architecture: Maps technical audit logs directly to compliance requirements under GDPR Article 22 and emergent international labor standards."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Establish rigorous socio-technical auditing methodologies and explainability standards for algorithmic systems deployed in workplaces.",
+          "Operationalize fairness, interpretability, and worker contestability under legal regimes such as GDPR Article 22."
+        ],
+        "outcomes": [
+          "Formulated counterfactual explanations as an actionable transparency standard—showing precisely what input change yields a favorable decision.",
+          "Designed empirical audit protocols to detect proxy discrimination in hiring tools and mandated technical logs supporting workers' right to human review."
+        ],
+        "importantConcepts": [
+          "Counterfactual Explanations — Actionable minimal input changes required to alter an algorithmic outcome",
+          "Proxy Variable Auditing — Uncovering latent correlations reproducing gender or racial bias",
+          "Right to Contestability — Technical audit trails enabling meaningful human appeal of decisions"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Proxy & Bias Inspection",
+            "detail": "Audit training features and outputs for latent demographic proxy discrimination"
+          },
+          {
+            "stage": "2. Counterfactual Generation",
+            "detail": "Produce actionable decision explanations intelligible to affected workers"
+          },
+          {
+            "stage": "3. Contestability Interface",
+            "detail": "Connect audit logs directly to institutionalized human appeal workflows"
+          },
+          {
+            "stage": "4. Regulatory Mapping",
+            "detail": "Align workplace telemetry with GDPR Article 22 and labor-law compliance"
+          }
+        ],
+        "futureScope": [
+          "Extend counterfactual fairness audits from tabular hiring classifiers to unstructured LLM resume-screening and performance-review summarizers.",
+          "Assess whether employee contestability mechanisms meaningfully reverse erroneous algorithmic evaluations in practice."
+        ],
+        "whyImportant": "Sets the gold standard for workplace algorithmic accountability, demonstrating that in high-stakes HR and management decisions, explainability and human contestability must outweigh marginal predictive gains."
+      }
     },
     {
       "id": "world-bank-technological-diffusion-framework-2023",
@@ -756,7 +1942,45 @@
         "Within-Firm Versus Across-Firm Gaps: Demonstrates that productivity gaps within identical industrial sectors in developing economies are driven by vast disparities in technology adoption.",
         "Digital Infrastructure Complementarities: Shows that investments in broadband infrastructure yield zero firm productivity improvements unless paired with institutional management training.",
         "Development Policy Blueprint: Advises international development agencies to pivot from subsidizing hardware procurement toward funding managerial and organizational capability building."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Measure firm-level technological sophistication globally and identify the binding constraints governing technology diffusion in developing economies.",
+          "Evaluate why hardware and broadband investments often fail to close cross-country and within-sector productivity gaps."
+        ],
+        "outcomes": [
+          "Introduced the Firm-level Technology Adoption (FAT) index spanning basic, intermediate, and advanced digital functions across 15 countries.",
+          "Proved that deficits in managerial capability and organizational skills—not hardware capital costs—act as the primary bottleneck to technology diffusion."
+        ],
+        "importantConcepts": [
+          "FAT Diffusion Index — Granular multi-tier measurement of firm-level technology adoption",
+          "Managerial Capital Bottleneck — Organizational skill gaps impeding adoption more than hardware cost",
+          "Infrastructure Complementarity — Broadband yielding zero gains without paired management capability"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Multi-Tier Measurement",
+            "detail": "Benchmark firm technology use across general and sector-specific tasks"
+          },
+          {
+            "stage": "2. Capability Diagnostics",
+            "detail": "Quantify managerial quality, worker skills, and information frictions"
+          },
+          {
+            "stage": "3. Complementarity Test",
+            "detail": "Isolate how digital infrastructure interacts with management training"
+          },
+          {
+            "stage": "4. Policy Reallocation",
+            "detail": "Shift development funding from hardware subsidies to managerial capacity"
+          }
+        ],
+        "futureScope": [
+          "Incorporate generative AI and cloud-API adoption tiers into global FAT panel surveys across emerging markets.",
+          "Test whether AI copilot tools lower or widen within-sector productivity dispersion between well-managed and poorly managed firms."
+        ],
+        "whyImportant": "Overturns hardware-first development policies with hard cross-country evidence—proving that managerial talent and organizational capability determine whether technology lifts productivity."
+      }
     },
     {
       "id": "deloitte-algorithmic-trust-framework-2024",
@@ -781,7 +2005,45 @@
         "Citizen-Facing Transparency Portals: Prescribes creating public algorithm registers detailing system scope, training sources, and contact details for human appeal.",
         "Bias and Drift Mitigation Playbook: Details automated monitoring triggers that halt model execution if error rate disparities across demographic groups exceed predefined bounds.",
         "Government Transformation Runbook: Provides government agency directors with concrete milestone checklists for transitioning from experimental pilots to certified production systems."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Address public skepticism toward automated decision-making in mission-critical government and enterprise services.",
+          "Provide a multi-layered operational trust architecture bridging pilot prototypes and certified production systems."
+        ],
+        "outcomes": [
+          "Formulated a four-layer trust model—Strategic Intent, Data Integrity, Algorithmic Rigor, and Human Oversight—alongside citizen-facing algorithm registers.",
+          "Specified automated monitoring triggers that halt execution when demographic error disparities exceed tolerance thresholds."
+        ],
+        "importantConcepts": [
+          "Four-Layer Trust Model — Strategic Intent, Data Integrity, Algorithmic Rigor, and Human Oversight",
+          "Public Algorithm Registers — Citizen portals disclosing system scope, data sources, and appeal paths",
+          "Automated Halt Triggers — Drift thresholds suspending model outputs upon demographic disparity"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Strategic & Data Foundation",
+            "detail": "Document public-interest intent and validate data provenance/integrity"
+          },
+          {
+            "stage": "2. Algorithmic Rigor",
+            "detail": "Test model calibration, fairness bounds, and performance across subgroups"
+          },
+          {
+            "stage": "3. Human Oversight & Registers",
+            "detail": "Publish citizen transparency portals with human-appeal escalation"
+          },
+          {
+            "stage": "4. Production Guardrails",
+            "detail": "Run automated drift monitors capable of halting non-compliant models"
+          }
+        ],
+        "futureScope": [
+          "Evaluate public trust impact of citizen-facing algorithm registers across municipal benefit, tax, and licensing agencies.",
+          "Test operational resilience of automated halt triggers when public agencies rely heavily on generative citizen-service assistants."
+        ],
+        "whyImportant": "Offers public-sector CIOs and regulated-industry leaders a pragmatic blueprint for earning stakeholder trust through transparent registries, human appeal paths, and automated safety circuit-breakers."
+      }
     },
     {
       "id": "nist-genai-profile-600-1-2024",
@@ -806,7 +2068,45 @@
         "Empirical Findings: Codifies 12 distinct risk vectors including confabulation, human-AI automation complacency, data privacy leakage, information integrity, cybersecurity, and third-party value-chain dependencies.",
         "Socio-Technical Mechanisms: Links technical model red-teaming and evaluation directly to organizational accountability structures, incident-response norms, and human-in-the-loop oversight.",
         "Executive & Practical Implications: Establishes an auditable baseline for enterprise risk officers to evaluate vendor foundation models and govern internal generative deployments."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Adapt the NIST AI RMF 1.0 Govern-Map-Measure-Manage lifecycle specifically to probabilistic and emergent risks of foundation and generative models.",
+          "Operationalize over 200 concrete socio-technical governance and mitigation actions across enterprise deployments."
+        ],
+        "outcomes": [
+          "Codified 12 generative AI risk categories—including confabulation, automation complacency, privacy leakage, information integrity, cybersecurity, and value-chain dependencies.",
+          "Linked technical model red-teaming directly to organizational accountability norms, incident response, and human-in-the-loop oversight."
+        ],
+        "importantConcepts": [
+          "Twelve GenAI Risk Vectors — Confabulation, complacency, leakage, integrity, cyber, value-chain risks",
+          "200+ Actionable Controls — Operational governance, mapping, measurement, and mitigation tasks",
+          "Red-Teaming to Accountability — Connecting technical adversarial tests to human oversight norms"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Govern GenAI Scope",
+            "detail": "Define enterprise risk appetite, vendor accountability, and oversight roles"
+          },
+          {
+            "stage": "2. Map 12 Risk Vectors",
+            "detail": "Identify exposure to confabulation, value-chain opacity, and privacy leaks"
+          },
+          {
+            "stage": "3. Measure & Red-Team",
+            "detail": "Conduct adversarial evaluations and sociotechnical complacency testing"
+          },
+          {
+            "stage": "4. Manage & Respond",
+            "detail": "Enforce guardrails, human-in-the-loop verification, and incident response"
+          }
+        ],
+        "futureScope": [
+          "Establish empirical maturity benchmarks measuring how effectively the 200+ NIST AI 600-1 actions prevent enterprise confabulation and data-leak incidents.",
+          "Extend the 12-risk taxonomy to autonomous multi-agent tool-execution and persistent memory architectures."
+        ],
+        "whyImportant": "The premier operational playbook for governing generative AI—translating abstract foundation-model hazards like hallucination and human complacency into concrete, auditable enterprise controls."
+      }
     },
     {
       "id": "liu-human-ai-delegation-hmm-2025",
@@ -831,7 +2131,45 @@
         "Empirical Findings: Reveals pronounced polarization in delegation trajectories—managers recognizing AI strengths enter reinforcing high-delegation states and outperform peers, whereas skeptical managers withdraw delegation.",
         "Socio-Technical Mechanisms: Demonstrates a bidirectional feedback loop in which continuous appraisal of AI output shapes delegation willingness, which in turn constrains future capability discovery.",
         "Executive & Practical Implications: Rollout programs must intervene early during initial appraisal cycles to prevent premature disuse and cultivate calibrated human-AI task handoffs."
-      ]
+      ],
+      "modalGroups": {
+        "objective": [
+          "Model how managerial willingness to delegate tasks to AI evolves dynamically across repeated, longitudinal workplace interactions.",
+          "Integrate agentic IS delegation theory with instance-based learning to explain diverging trust trajectories."
+        ],
+        "outcomes": [
+          "Applied a Hidden Markov Model (HMM) to sequential delegation decisions of 875 retail store managers, uncovering stark trajectory polarization.",
+          "Showed a bidirectional feedback loop: managers recognizing AI strengths enter reinforcing high-delegation states and outperform peers, whereas skeptical managers withdraw delegation and miss capability discovery."
+        ],
+        "importantConcepts": [
+          "Dynamic Delegation HMM — Latent state transitions governing human willingness to delegate to AI",
+          "Polarizing Feedback Loops — Early appraisals locking managers into high-delegation or withdrawal",
+          "Capability Discovery Deficit — Premature disuse blocking users from learning AI strengths"
+        ],
+        "architectureFlow": [
+          {
+            "stage": "1. Initial Appraisal",
+            "detail": "Manager evaluates early AI outputs against personal judgment benchmarks"
+          },
+          {
+            "stage": "2. Latent State Transition",
+            "detail": "Hidden Markov states shift toward high-delegation trust or skepticism"
+          },
+          {
+            "stage": "3. Feedback Polarization",
+            "detail": "High delegators discover strengths and gain performance; skeptics withdraw"
+          },
+          {
+            "stage": "4. Targeted Intervention",
+            "detail": "Early onboarding calibration prevents irreversible disuse trajectories"
+          }
+        ],
+        "futureScope": [
+          "Test which onboarding transparency cues or counterfactual explanations shift skeptical managers out of low-delegation absorbing states.",
+          "Extend dynamic HMM delegation modeling from retail inventory/operations to multi-agent strategic knowledge work."
+        ],
+        "whyImportant": "A landmark MIS Quarterly study proving that AI adoption is not a static one-time choice—early negative impressions trap managers in self-reinforcing disuse loops unless rollouts intervene during initial appraisal cycles."
+      }
     }
   ]
 }

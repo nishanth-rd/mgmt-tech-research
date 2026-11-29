@@ -4,6 +4,7 @@
   "concepts": [
     {
       "id": "concept-sociomaterial-imbrication",
+      "groupTitle": "5. Cross-Topic Sociomaterial & Governance Models",
       "name": "Sociomaterial Imbrication (Affordances & Constraints)",
       "origin": "Paul M. Leonardi (2011)",
       "era": "Foundational Classic",
@@ -16,23 +17,57 @@
         "Imbrication (Human + Material Interlocking)",
         "Perceived Affordances",
         "Material Constraints",
-        "Routine vs. Technology Flexing"
+        "Routine vs. Technology Flexing",
+        "Cumulative Path Dependency"
       ],
       "whatItDoes": "Bridges social agency and technical design by showing that neither humans nor tools act alone: when a system blocks a workflow, workers either alter the routine or reconfigure the tool.",
       "usedToday": "Used in both socio-technical systems research and Human-AI studies to trace how prompts, guardrails, and human habits co-evolve over time.",
       "memoryHook": "Picture overlapping roof tiles: Human routines and AI capabilities interlock—shifting one tile shifts the whole roof.",
       "whenToUseAndLimits": "Ideal for longitudinal studies of tool customization and workflow adaptation. Requires tracking both human and technical changes over time.",
+      "definitionAndMechanism": [
+        "Rejection of Technological Determinism: Argues tools neither dictate behavior autonomously nor serve as blank slates; material software constraints actively push back against human goals.",
+        "Affordances as Relational Action Possibilities: An AI prompt or simulation interface offers different affordances depending on a user's immediate work objective rather than intrinsic code properties.",
+        "Sequential Interlocking ('Imbrication'): Just as Roman roof tiles overlap chronologically, human routines stack atop past software configurations and reshape subsequent infrastructure updates.",
+        "Perception-Driven Pivot: Experiencing a workflow constraint triggers either 'flexing routines' (humans change work habits) or 'flexing technology' (teams tweak configs, prompts, or UI)."
+      ],
+      "architectureFlow": [
+        { "stage": "1. Work Objective Encounter", "detail": "Worker attempts task inside existing sociomaterial infrastructure" },
+        { "stage": "2. Perceived Affordance vs. Constraint", "detail": "Material system features either enable novel action or block intended execution" },
+        { "stage": "3. Agency Flex Decision", "detail": "Under constraint: modify human organizational routine OR reconfigure software/prompt artifacts" },
+        { "stage": "4. Imbricated Sedimentation", "detail": "New interlock layer becomes baseline infrastructure constraining the next cycle" }
+      ],
+      "whereUsedToday": [
+        "Tracking Generative AI Prompt Evolution: Scholars trace how analysts build shared custom GPT instructions and workflow workarounds when enterprise LLMs restrict file context.",
+        "Clinical & Engineering Agile Customizations: Health-IT and DevOps leaders audit why engineers bypass rigid CI/CD gates or configure IDE agents around organizational bottlenecks.",
+        "Reconciling Hardware Limits & Human Norms: Bridges computer-science feature engineering with qualitative organizational ethnography without erasing technical agency."
+      ],
+      "empiricalHighlights": [
+        "Leonardi (2011, MISQ): Longitudinal field study of automotive crashworthiness engineers showed identical simulation software triggered alternating routine redesigns and software re-architecting.",
+        "AI Workplace Transfers: Recent organizational studies confirm 'shadow AI' workarounds mirror classic constraint-induced technology flexing before IT formalizes enterprise policies."
+      ],
+      "pitfallsAndLimits": [
+        "Avoid Treating Affordances as Static Properties: Always pair an affordance label with the specific actor goal rather than listing UI features as 'affordances'.",
+        "Longitudinal Demand: Cross-sectional snapshots cannot capture imbrication sequences—design pre/post observations or version-history trace logs.",
+        "Do Not Confuse Material Agency with Consciousness: Algorithms enact programmed rules reliably; social intentionality remains distinct even as agency interlocks."
+      ],
       "relatedPapers": [
         {
           "title": "When Flexible Routines Meet Flexible Technologies: Affordance, Constraint, and Imbrication of Agencies",
           "authors": "Paul M. Leonardi (MIS Quarterly)",
           "year": 2011,
           "url": "https://doi.org/10.2307/23043493"
+        },
+        {
+          "title": "Using Technology and Constituting Structures: A Practice Lens for Studying Technology in Organizations",
+          "authors": "Wanda J. Orlikowski (Organization Science)",
+          "year": 2000,
+          "url": "https://doi.org/10.1287/orsc.11.4.404.14600"
         }
       ]
     },
     {
       "id": "concept-agentic-delegation",
+      "groupTitle": "5. Cross-Topic Sociomaterial & Governance Models",
       "name": "Agentic IS & Dynamic Delegation",
       "origin": "Baird & Maruping (2021); Stelmaszak et al. (2025); Liu et al. (2025)",
       "era": "Modern AI / GenAI Era",
@@ -45,12 +80,39 @@
         "Delegation Archetypes (Appraising, Reflexive, Informing, Enacting)",
         "Bidirectional Human-Algorithm Delegation",
         "Principal-Agent Alignment",
-        "Hidden Markov Delegation Dynamics"
+        "Hidden Markov Delegation Dynamics",
+        "Decision Rights Contracts"
       ],
       "whatItDoes": "Replaces one-way 'user clicks software' models with dynamic delegation contracts—explaining when authority should shift between human experts and autonomous agents.",
       "usedToday": "Core framework for designing enterprise AI agents, human-in-the-loop escalation triggers, and hybrid service operations.",
       "memoryHook": "Think 'Two-Way Handshake': It is no longer just humans using tools—humans and AI agents continuously pass the baton back and forth.",
       "whenToUseAndLimits": "Best for studying interactive, multi-step AI systems rather than static tools. Requires clear observability of handoff points.",
+      "definitionAndMechanism": [
+        "Shift Beyond Passive Artifacts: Classic adoption theories (TAM/UTAUT) assumed software waits passively for human commands; Agentic IS artifacts perceive state and initiate independent action.",
+        "Four Bidirectional Archetypes: Baird & Maruping (2021) specify Appraising, Reflexive, Informing, and Enacting agentic roles spanning decision support through autonomous execution.",
+        "Reverse Algorithmic Delegation: Platforms and triage engines routinely assign edge cases, routing alerts, and quality checks BACK to human workers (Stelmaszak et al., 2025).",
+        "Temporal State Transitions: Delegation is never static—trust shocks, model accuracy drifts, and workload stress drive dynamic switches captured via Hidden Markov Models (Liu et al., 2025)."
+      ],
+      "architectureFlow": [
+        { "stage": "1. Endowment & Mandate Setup", "detail": "Explicitly define human principal preferences, agent autonomy limits, and risk tolerances" },
+        { "stage": "2. Bidirectional Task Dispatch", "detail": "Human delegates routine execution OR agent escalates uncertain edge cases back to human" },
+        { "stage": "3. Monitoring & Coordination Loop", "detail": "Trace logs verify adherence against principal intent without micromanaging every step" },
+        { "stage": "4. Dynamic State Re-Calibration", "detail": "Confidence gains or error shocks expand/contract autonomous delegation authority" }
+      ],
+      "whereUsedToday": [
+        "Autonomous Coding & DevOps Agents: Engineering teams specify file-write scopes, test verification gates, and PR review escalation budgets.",
+        "Clinical & Financial Exception Triage: Diagnostic AI handles unambiguous baselines and delegates ambiguous rare-case patients directly to specialist panels.",
+        "Enterprise Multi-Agent Orchestration: Operations architects govern handoffs between specialized planner, fetcher, and executor models."
+      ],
+      "empiricalHighlights": [
+        "Liu et al. (2025, MISQ): Modeled longitudinal field traces showing human-AI dyads transition cleanly between under-delegation, balanced unity, and over-delegation regimes.",
+        "Fügener et al. (2022, ISR): Proved AI-initiated delegation of low-confidence cases beats human-initiated delegation because humans suffer metacognitive calibration errors."
+      ],
+      "pitfallsAndLimits": [
+        "Do Not Apply Classic TAM Blindly: 'Ease of Use' does not capture responsibility risk when delegating irreversible actions to autonomous software.",
+        "Moral Hazard & Liability Gaps: Multi-agent sub-delegation obscures root accountability unless explicit delegation contracts log every downstream tool call.",
+        "Escalation Fatigue: Reverse delegation fails if agents flood humans with low-signal alerts without clear priority triage."
+      ],
       "relatedPapers": [
         {
           "title": "The Next Generation of Research on IS Use: A Theoretical Framework of Delegation to and from Agentic IS Artifacts",
@@ -74,6 +136,7 @@
     },
     {
       "id": "concept-algorithmic-control",
+      "groupTitle": "5. Cross-Topic Sociomaterial & Governance Models",
       "name": "Algorithmic Control & Contested Terrain (Kellogg's 6 Rs)",
       "origin": "Kellogg, Valentine & Christin (2020)",
       "era": "Modern AI / GenAI Era",
@@ -86,23 +149,56 @@
         "Restricting & Recommending (Direction)",
         "Recording & Rating (Evaluation)",
         "Replacing & Rewarding (Discipline)",
-        "Algoactivism (Worker Resistance)"
+        "Algoactivism (Worker Resistance)",
+        "Technical Control Extension"
       ],
       "whatItDoes": "Connects socio-technical system design to workplace power dynamics, showing how opaque metrics and automated nudges reshape autonomy and trigger workarounds.",
       "usedToday": "Widely cited in platform labor studies, AI productivity monitoring debates, warehouse/logistics management, and white-collar telemetry governance.",
       "memoryHook": "Recall '6 Rs in 3 Pairs': Direct (Restrict, Recommend), Evaluate (Record, Rate), Discipline (Replace, Reward).",
       "whenToUseAndLimits": "Essential for analyzing worker autonomy, surveillance, and resistance in AI-managed workplaces. Focuses on control dynamics rather than raw technical accuracy.",
+      "definitionAndMechanism": [
+        "Beyond Bureaucratic Hierarchy: Algorithmic systems substitute statistical real-time visibility and automated nudges for traditional human middle-management supervision.",
+        "Algorithmic Direction (Restricting & Recommending): Interfaces limit choices to approved menus while prompting real-time pricing, routing, or sales scripts.",
+        "Algorithmic Evaluation (Recording & Rating): Ubiquitous telemetry tracks micro-second timestamps alongside automated customer/peer rankings.",
+        "Algorithmic Discipline & Resistance (Replacing & Rewarding -> Algoactivism): Rapidly promotes/deactivates accounts programmatically, sparking collective workarounds and platform obfuscation."
+      ],
+      "architectureFlow": [
+        { "stage": "1. Algorithmic Direction", "detail": "System Recommends optimal sequence and Restricts unapproved employee autonomy" },
+        { "stage": "2. Continuous Telemetry Evaluation", "detail": "System Records granular micro-behaviors and Rates performance automatically" },
+        { "stage": "3. Automated Discipline", "detail": "Bonuses Reward compliance while non-compliance triggers automated Replacing" },
+        { "stage": "4. Contested Resistance ('Algoactivism')", "detail": "Workers organize platform-gaming, shadow metrics, and collective legal pushes" }
+      ],
+      "whereUsedToday": [
+        "White-Collar Copilot Telemetry Governance: Auditing whether developer or call-center AI metrics breed gaming rather than authentic quality improvement.",
+        "Platform & Gig-Economy Policy Compliance: Regulators scrutinize opaque deactivation rules across ride-hailing, delivery, and freelance digital labor.",
+        "Logistics & Fulfillment Operations Design: Balancing automated pick-path pacing against worker burnout and injury variance."
+      ],
+      "empiricalHighlights": [
+        "Kellogg et al. (2020, Annals): Synthesized labor-process theory across dozens of platform and enterprise sites proving algorithmic control shifts power asymmetrically toward system architects.",
+        "Worker Gaming Patterns: Field studies consistently document workers reverse-engineering rating windows and coordinating collective log-offs to preserve wage floors."
+      ],
+      "pitfallsAndLimits": [
+        "Avoid Purely Deterministic Surveillance Claims: Even hyper-monitored algorithmic settings provoke creative human workarounds rather than passive obedience.",
+        "Separate Beneficial Workflow Aid from Punitive Control: Transparent recommender nudges owned by teams differ sharply from punitive unilateral monitoring."
+      ],
       "relatedPapers": [
         {
           "title": "Algorithms at Work: The New Contested Terrain of Control",
           "authors": "Katherine C. Kellogg, Melissa A. Valentine, Angèle Christin (Academy of Management Annals)",
           "year": 2020,
           "url": "https://doi.org/10.5465/annals.2018.0174"
+        },
+        {
+          "title": "Working and Organizing in the Digital Age: Next Steps in Datafication and Algorithmic Control",
+          "authors": "Samer Faraj, Stella Pachidi, Karla Sayegh (Information and Organization)",
+          "year": 2018,
+          "url": "https://doi.org/10.1016/j.infoandorg.2018.10.001"
         }
       ]
     },
     {
       "id": "concept-nist-ai-rmf",
+      "groupTitle": "5. Cross-Topic Sociomaterial & Governance Models",
       "name": "Socio-Technical AI Risk Governance (NIST AI RMF 1.0 & AI 600-1)",
       "origin": "NIST (2023, 2024)",
       "era": "Modern AI / GenAI Era",
@@ -115,12 +211,38 @@
         "GOVERN (Accountability & Culture)",
         "MAP (Socio-Technical Context & Impacts)",
         "MEASURE (Testing, Red-Teaming & Metrics)",
-        "MANAGE (Mitigation & Incident Response)"
+        "MANAGE (Mitigation & Incident Response)",
+        "GenAI Profile Risks (NIST AI 600-1)"
       ],
       "whatItDoes": "Turns abstract AI ethics principles into an auditable engineering and organizational risk workflow linking technical benchmarks with human-AI deployment contexts.",
       "usedToday": "Adopted as the primary voluntary/reference governance standard by enterprise AI risk committees, federal contractors, and model assurance teams.",
       "memoryHook": "Remember the 4-step loop: 'GOVERN sets rules -> MAP the context -> MEASURE the risks -> MANAGE in production.'",
       "whenToUseAndLimits": "Ideal for structuring enterprise AI governance and pre-deployment risk reviews. Voluntary guidance—must be paired with binding regional laws (e.g., EU AI Act) where applicable.",
+      "definitionAndMechanism": [
+        "Lifecycle Socio-Technical Bridging: Recognizes that AI failures emerge from interactions between datasets, model architectures, human operators, and organizational incentives—not code alone.",
+        "Four Core Functions: GOVERN establishes cross-functional ownership; MAP documents operational context and affected stakeholders; MEASURE quantifies bias, robustness, and security; MANAGE tracks deployment controls.",
+        "Trustworthy Characteristics: Anchors evaluation across seven properties—Valid & Reliable, Safe, Secure & Resilient, Accountable & Transparent, Explainable & Interpretable, Privacy-Enhanced, and Fair.",
+        "GenAI Specialization (NIST AI 600-1): Adds targeted mitigations for confabulation/hallucination, CBRN misuse, homogenization, supply-chain provenance, and pre-trained data leakage."
+      ],
+      "architectureFlow": [
+        { "stage": "1. GOVERN (Foundation)", "detail": "Charter enterprise AI risk policies, accountability sign-off, and culture" },
+        { "stage": "2. MAP (Socio-Technical Framing)", "detail": "Define use-case boundaries, affected populations, and failure harm pathways" },
+        { "stage": "3. MEASURE (Verification)", "detail": "Execute quantitative evals, bias checks, and red-team stress-testing" },
+        { "stage": "4. MANAGE (Production Control)", "detail": "Deploy kill-switches, post-market telemetry, and feedback back into GOVERN" }
+      ],
+      "whereUsedToday": [
+        "Enterprise Model Review Boards: Risk officers mandate NIST Map-Measure-Manage dossiers before signing off on external LLM API deployments.",
+        "Public Sector & Procurement Standards: Government RFPs benchmark vendor trustworthiness documentation directly against NIST AI RMF profiles.",
+        "Cross-Walking ISO/IEC 42001 & EU AI Act: Multinationals harmonize NIST voluntary functions with mandatory European regulatory conformity assessments."
+      ],
+      "empiricalHighlights": [
+        "Regulatory Convergence: Serves as the primary socio-technical translation taxonomy connecting academic fairness/safety findings (Selbst et al.; Raji et al.) with auditable enterprise controls.",
+        "NIST AI 600-1 Adoption: Rapidly standardized enterprise red-teaming criteria across confabulation, copyright provenance, and prompt-injection attack surfaces."
+      ],
+      "pitfallsAndLimits": [
+        "Paper-Compliance Theater: Completing NIST checklists as a one-time pre-launch ritual misses ongoing production distribution drift ('safetywashing').",
+        "Non-Binding Baseline: NIST provides voluntary risk architecture—organizations operating globally must verify binding regional obligations like EU AI Act high-risk mandates."
+      ],
       "relatedPapers": [
         {
           "title": "Artificial Intelligence Risk Management Framework (NIST AI RMF 1.0) and Socio-Technical Profile",
@@ -133,6 +255,12 @@
           "authors": "National Institute of Standards and Technology (NIST)",
           "year": 2024,
           "url": "https://doi.org/10.6028/NIST.AI.600-1"
+        },
+        {
+          "title": "Fairness and Abstraction in Sociotechnical Systems",
+          "authors": "Andrew D. Selbst, Danah Boyd, Sorelle A. Friedler, Suresh Venkatasubramanian, Janet Vertesi (ACM FAT*)",
+          "year": 2019,
+          "url": "https://doi.org/10.1145/3287560.3287598"
         }
       ]
     }

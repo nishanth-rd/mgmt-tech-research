@@ -44,10 +44,15 @@ Update the `data-publish-utc` attribute and label in `index.html`:
 ---
 
 ### Step 2: Content Audit & Integrity Check
-Verify that all existing records across the 3 domains remain valid:
-* `data/adoption.json` - Technology & AI Adoption in Organizations and Workplaces
-* `data/frameworks.json` - Socio-Technical & Diffusion Evaluation Frameworks
-* `data/systems-innovation.json` - Bridging Engineering Systems Design, Management & Innovation
+Verify that all existing records across Tab 1 (`data/topics/*.json`) and Tab 2 (`data/learning/*.json`) remain valid:
+* `data/topics/adoption.json` - Technology & AI Adoption in Organizations and Workplaces
+* `data/topics/frameworks.json` - Socio-Technical & Diffusion Evaluation Frameworks
+* `data/topics/systems-innovation.json` - Bridging Engineering Systems Design, Management & Innovation
+* `data/topics/human-ai.json` - Human-AI: Strategic Organizing, Management & Technology
+* `data/topics/agentic-organizing.json` - Agentic AI & Multi-Agent Organizing
+* `data/topics/ai-governance.json` - AI Governance, Regulation & Socio-Technical Assurance
+* `data/topics/research-tools.json` - Academic & GenAI Research Tools
+* `data/learning/*.json` - Definitions, Quick Read & Learning Datasets
 
 Ensure all records adhere to the 5-point structured summary schema:
 * *Core Theoretical Model*

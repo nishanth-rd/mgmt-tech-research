@@ -4,6 +4,7 @@
   "concepts": [
     {
       "id": "concept-automation-augmentation",
+      "groupTitle": "1. Strategic Boundaries & Frontier Performance",
       "name": "The Automation–Augmentation Paradox",
       "origin": "Raisch & Krakowski (2021)",
       "era": "Modern AI / GenAI Era",
@@ -15,24 +16,57 @@
       "keyConstructs": [
         "Automation (Task Substitution)",
         "Augmentation (Human-AI Collaboration)",
-        "Paradoxical Tension",
-        "Dynamic Rebalancing"
+        "Interdependent Paradoxical Tension",
+        "Capability Rebalancing",
+        "Human Expertise Erosion"
       ],
       "whatItDoes": "Shows that pure automation erodes human expertise needed to catch edge-case failures, while pure augmentation leaves organizations too slow and costly—requiring leaders to manage both in tension.",
       "usedToday": "Used by CHROs, engineering VPs, and strategy scholars designing hybrid customer-support, software, and R&D organizations.",
       "memoryHook": "Remember 'Both/And, Not Either/Or': Too much automation hollows out skill; too much augmentation caps scale.",
       "whenToUseAndLimits": "Great for strategic workforce and capability planning. Needs task-level metrics (like Jagged Frontier) to decide which subtasks belong where.",
+      "definitionAndMechanism": [
+        "Overcoming False Dichotomy: Early management advice urged leaders to pick 'human augmentation' over 'ruthless automation'—ignoring deep functional interdependence.",
+        "Why Pure Automation Backfires: Stripping humans out eliminates tacit judgment required when training data drifts or unexpected anomalies arise.",
+        "Why Pure Augmentation Stalls: Insisting humans touch every prediction sacrifices scale economies and invites cognitive rubber-stamping.",
+        "Dynamic Paradox Management: Successful organizations cycle between automating structured subtasks while upgrading human oversight on emergent boundaries."
+      ],
+      "architectureFlow": [
+        { "stage": "1. Dual Strategic Imperative", "detail": "Scale Efficiency (Automation) collides with Adaptive Judgment (Augmentation)" },
+        { "stage": "2. Single-Pole Overreach Risk", "detail": "Over-automation causes skill atrophy; over-augmentation creates costly bottlenecks" },
+        { "stage": "3. Paradoxical Integration", "detail": "Organizations partition routine tasks to AI while elevating humans to complex edge framing" },
+        { "stage": "4. Co-Evolving Resilience", "detail": "Efficiency gains fund continuous human capability reinvestment across cycles" }
+      ],
+      "whereUsedToday": [
+        "Enterprise AI Operating-Model Restructuring: Balancing automated Tier-1 resolution with expert Tier-2/3 human escalation.",
+        "Board-Level Workforce Strategy: Guarding against total junior pipeline cuts when automating routine analytical work.",
+        "Strategic Management Journal & AMR Research Programs: Anchoring multi-level paradox studies."
+      ],
+      "empiricalHighlights": [
+        "Raisch & Krakowski (2021, AMR): Synthesized paradox theory with computer science deployment cycles across law, logistics, and clinical diagnostics.",
+        "Meta-Analytic Validation: Vaccaro et al. (2024) empirically echoed this balance—automation excels on well-bounded prediction, augmentation excels on generative framing."
+      ],
+      "pitfallsAndLimits": [
+        "Avoid Static Org Charts: The optimal boundary between automation and augmentation shifts every time underlying AI error rates improve.",
+        "Ignoring Political Resistance: Calling pure layoffs 'augmentation' destroys internal psychological safety and triggers hidden pushback."
+      ],
       "relatedPapers": [
         {
           "title": "Artificial Intelligence and Management: The Automation-Augmentation Paradox",
           "authors": "Sebastian Raisch, Sebastian Krakowski (Academy of Management Review)",
           "year": 2021,
           "url": "https://doi.org/10.5465/amr.2018.0072"
+        },
+        {
+          "title": "When Combinations of Humans and AI Are Useful: A Systematic Review and Meta-Analysis",
+          "authors": "Michelle Vaccaro, Abdullah Almaatouq, Thomas W. Malone (Nature Human Behaviour)",
+          "year": 2024,
+          "url": "https://doi.org/10.1038/s41562-024-02024-1"
         }
       ]
     },
     {
       "id": "concept-jagged-frontier",
+      "groupTitle": "1. Strategic Boundaries & Frontier Performance",
       "name": "Navigating the Jagged Technological Frontier",
       "origin": "Dell'Acqua, McFowland, Mollick, Lifshitz-Assaf, Kellogg et al. (2023)",
       "era": "Modern AI / GenAI Era",
@@ -44,13 +78,39 @@
       "keyConstructs": [
         "Inside-Frontier Tasks (High AI Lift)",
         "Outside-Frontier Tasks (Silent Accuracy Drop)",
-        "Skill Leveling Effect",
-        "Boundary Misjudgment"
+        "Skill Leveling Effect (+43% vs +17%)",
+        "Boundary Misjudgment Penalty (-19 pp)",
+        "Dynamic Model Drift"
       ],
       "whatItDoes": "Explains why knowledge workers get huge speed and quality boosts inside the AI frontier (+40% quality) but perform worse than unassisted humans when they trust AI outside the frontier.",
       "usedToday": "Used across consulting, software engineering, legal, and medical AI training programs to teach workers where to trust vs. rigorously verify AI outputs.",
       "memoryHook": "Picture a jagged mountain ridge: easy-looking tasks can sit outside the cliff, while hard-looking ones sit safely inside.",
       "whenToUseAndLimits": "Essential for task decomposition and AI literacy design. Note that the exact shape of the frontier shifts with every new model release.",
+      "definitionAndMechanism": [
+        "Why the Frontier Is 'Jagged': Unlike classical software where task difficulty predicts automation smoothly, LLMs possess non-intuitive capability spikes and valleys.",
+        "Inside-Frontier Payoff: When creative/conceptual tasks fall inside the model's capability envelope, outputs jump sharply in speed and quality.",
+        "Outside-Frontier Cliff: When tasks require structured synthesis across conflicting corporate spreadsheets, convincing fluency tricks experts into wrong answers.",
+        "Boundary Recognition Skill: Top AI users distinguish reliable domains from brittle ones rather than trusting universally."
+      ],
+      "architectureFlow": [
+        { "stage": "1. Knowledge Task Arrival", "detail": "Employee faces creative synthesis vs. multi-constraint quantitative reasoning" },
+        { "stage": "2. Frontier Boundary Test", "detail": "Does subtask sit Inside or Outside current foundation-model capability ridge?" },
+        { "stage": "3. Critical Appraisal vs. Trust", "detail": "Unverified acceptance outside frontier causes silent quality degradation (-19 pp)" },
+        { "stage": "4. Stratified Outcome", "detail": "Verified inside-frontier execution captures +25% speed & +40% quality gains" }
+      ],
+      "whereUsedToday": [
+        "Corporate GenAI Upskilling Curricula: Teaching consultants, attorneys, and engineers to run red-team boundary tests before trusting drafts.",
+        "Task Decomposition in Software & R&D: Assigning boilerplate test generation to LLMs while isolating subtle security invariants for human engineers.",
+        "Entrepreneurship & Managerial Advisory Audits: Preventing misplaced reliance on confident strategic advice (Otis et al., 2026)."
+      ],
+      "empiricalHighlights": [
+        "Dell'Acqua et al. (2023, HBS/SSRN): RCT with 758 BCG consultants proved +25.1% faster / +40% higher quality inside frontier, but -19 pp accuracy drop outside frontier.",
+        "Skill Compression: Lower-baseline performers jumped +43% vs. +17% for top performers on inside-frontier creative writing tasks."
+      ],
+      "pitfallsAndLimits": [
+        "Moving Target Caution: A frontier tested in 2023 shifts under reasoning/tool-use models by 2026—benchmark periodically rather than assuming fixed limits.",
+        "Skill Polarization Outside Frontier: Low-capability users suffer doubly on outside-frontier tasks because they lack filtering expertise."
+      ],
       "relatedPapers": [
         {
           "title": "Navigating the Jagged Technological Frontier: Field Experimental Evidence of AI on Knowledge Worker Productivity and Quality",
@@ -68,6 +128,7 @@
     },
     {
       "id": "concept-centaur-cyborg",
+      "groupTitle": "2. Human-AI Teaming & Conjoined Agency",
       "name": "Centaur vs. Cyborg Workflow Archetypes",
       "origin": "Dell'Acqua et al. (2023)",
       "era": "Modern AI / GenAI Era",
@@ -77,25 +138,58 @@
       "shortSummary": "Describes two winning ways humans partner with AI: 'Centaurs' cleanly split tasks between human and AI, while 'Cyborgs' weave AI into every micro-step.",
       "tags": ["Centaur", "Cyborg", "Human-AI Workflow", "Teaming"],
       "keyConstructs": [
-        "Centaur Pattern (Strategic Task Division)",
+        "Centaur Pattern (Strategic Division of Labor)",
         "Cyborg Pattern (Continuous Co-Creation)",
-        "Boundary Discipline"
+        "Handoff Boundary Discipline",
+        "Iterative Prompt Integration"
       ],
       "whatItDoes": "Gives practitioners and researchers a clear vocabulary for how top performers actually work with generative AI rather than treating 'AI usage' as a single uniform behavior.",
       "usedToday": "Used to design enterprise prompt workflows, engineering copilot playbooks, and qualitative coding protocols where researchers alternate between Centaur handoffs and Cyborg iteration.",
       "memoryHook": "Centaur = half human, half horse with a clear seam (delegate cleanly). Cyborg = fully fused (co-iterate line by line).",
       "whenToUseAndLimits": "Useful for individual workflow coaching and experiment coding. Does not by itself specify team-level coordination or governance.",
+      "definitionAndMechanism": [
+        "Two High-Performing Interaction Archetypes: Field process logs reveal elite AI users rarely treat prompts identically—they deliberately adopt Centaur or Cyborg patterns.",
+        "The Centaur Strategy: Draws a sharp division of labor based on comparative advantage—human frames strategy/judges risk, AI drafts/analyzes defined chunks, human integrates.",
+        "The Cyborg Strategy: Intertwines human cognition and AI generation tightly across continuous micro-iterations (e.g., finishing half-written ideas, co-debugging code live).",
+        "Contrast with Passive Copy-Pasters: Unsuccessful workers neither divide cleanly nor co-iterate deeply—they passively accept full generated drafts."
+      ],
+      "architectureFlow": [
+        { "stage": "1. Workflow Mode Selection", "detail": "Worker picks modular handoff (Centaur) OR tight real-time co-editing (Cyborg)" },
+        { "stage": "2a. Centaur Track (Split)", "detail": "Subtasks cleanly partitioned by comparative accuracy before final human synthesis" },
+        { "stage": "2b. Cyborg Track (Fused)", "detail": "Rapid sentence-by-sentence or function-by-function interactive refinement" },
+        { "stage": "3. High-Ownership Outcome", "detail": "Both modes avoid uncritical delegation while cutting cognitive turnaround time" }
+      ],
+      "whereUsedToday": [
+        "Software Engineering Copilot Adoption: Comparing architectural Centaur delegation (generating unit tests) versus live Cyborg inline pair-coding.",
+        "Qualitative Academic Research Workflows: Using Centaur mode for batch source extraction vs. Cyborg mode during iterative memo-writing.",
+        "Team AI Playbooks: Coaching analysts which workflow pattern matches specific deliverable risks."
+      ],
+      "empiricalHighlights": [
+        "Dell'Acqua et al. (2023, SSRN): Behavioral trace analysis isolated Centaur and Cyborg clusters as the strongest predictors of sustained inside-frontier quality gains.",
+        "Educational & Coding Field Trials: Alternating between Centaur separation (before drafting) and Cyborg refinement guards independent thinking skills."
+      ],
+      "pitfallsAndLimits": [
+        "Cyborg Dependence Risk: Constant real-time Cyborg prompting can heighten cognitive offloading and erode solo fluency when AI access disappears.",
+        "Unclear Audit Trails: Tight Cyborg co-authoring blurs authorship and liability attribution compared to modular Centaur handoffs."
+      ],
       "relatedPapers": [
         {
           "title": "Navigating the Jagged Technological Frontier: Field Experimental Evidence of AI on Knowledge Worker Productivity and Quality",
           "authors": "Fabrizio Dell'Acqua et al. (SSRN)",
           "year": 2023,
           "url": "https://doi.org/10.2139/ssrn.4573321"
+        },
+        {
+          "title": "The Cybernetic Teammate: A Field Experiment on Generative AI Reshaping Teamwork and Expertise",
+          "authors": "Fabrizio Dell'Acqua et al. (Organization Science)",
+          "year": 2026,
+          "url": "https://doi.org/10.1287/orsc.2025.20702"
         }
       ]
     },
     {
       "id": "concept-cybernetic-teammate",
+      "groupTitle": "2. Human-AI Teaming & Conjoined Agency",
       "name": "The Cybernetic Teammate",
       "origin": "Dell'Acqua, Ayoubi, Lifshitz, Sadun, Mollick et al. (2025/2026)",
       "era": "Modern AI / GenAI Era",
@@ -105,15 +199,41 @@
       "shortSummary": "Field evidence showing that a single person paired with AI can match the performance of a two-person human team while breaking down functional silos.",
       "tags": ["Cybernetic Teammate", "Cross-Functional", "Team Design", "GenAI"],
       "keyConstructs": [
-        "Solo + AI Parity with Human Teams",
+        "Solo + AI Parity with 2-Human Teams",
         "Cross-Functional Knowledge Bridging",
-        "Emotional & Motivational Lift",
-        "Boundary Erosion"
+        "Positive Affect & Psychological Lift",
+        "Functional Silo Dissolution",
+        "Coordination Overhead Reduction"
       ],
       "whatItDoes": "Demonstrates that AI acts not just as a passive tool, but as a 'teammate' that supplies missing technical or commercial perspective—reducing coordination overhead and boosting positive affect.",
       "usedToday": "Shapes R&D org-chart experiments, product management team sizing, and solo-founder or lean-pod operating models.",
       "memoryHook": "Remember '1 + AI ≈ 2 Humans': AI fills the missing functional hat so individuals cross silos without extra meetings.",
       "whenToUseAndLimits": "Strong evidence for R&D and ideation teams; long-term effects on mentorship, accountability, and social cohesion remain active research questions.",
+      "definitionAndMechanism": [
+        "Rewriting Team Boundaries: Inside Procter & Gamble R&D teams, giving a solo specialist AI matched the product-innovation quality of two-person cross-functional human pairs.",
+        "Three Core Mechanisms: AI fulfills (1) Knowledge Complementarity (technical <-> commercial translation), (2) Coordination Cost Savings, and (3) Emotional Motivation Support.",
+        "Silo Dissolution: Commercial marketers generated technically plausible concepts while R&D engineers framed sharper business propositions.",
+        "Social Affect Surprise: Workers interacting with AI reported comparable positive mood and enthusiasm to human teammates rather than robotic alienation."
+      ],
+      "architectureFlow": [
+        { "stage": "1. Cross-Functional R&D Task", "detail": "Product problem requires both deep technical R&D and commercial market framing" },
+        { "stage": "2. Specialist + AI Pairing", "detail": "Solo employee collaborates with LLM trained across complementary domain knowledge" },
+        { "stage": "3. Silo Bridge & Affect Lift", "detail": "AI supplies missing disciplinary lens smoothly without inter-person meeting drag" },
+        { "stage": "4. Team-Equivalent Innovation", "detail": "1 Human + AI matches 2-Human teams in concept score & speed while top pairs go even higher" }
+      ],
+      "whereUsedToday": [
+        "Lean R&D & Product Pod Design: Restructuring bloated cross-functional committees into agile 1–2 person AI-supported innovation pods.",
+        "Startup Founding Team Economics: Compressing early engineering/product/GTM iteration cycles.",
+        "Organization Science Teaching Cases: Demonstrating empirically how AI shrinks classic firm coordination costs."
+      ],
+      "empiricalHighlights": [
+        "Dell'Acqua et al. (2026, Organization Science / P&G 776-professional RCT): Individuals with AI matched 2-person human teams without AI; teams with AI were 3x likelier to hit top-decile solutions.",
+        "Cross-Domain Convergence: Technical specialists produced market-aligned concepts on par with commercial veterans."
+      ],
+      "pitfallsAndLimits": [
+        "Watch Out for Social Mentorship Gaps: Replacing junior-senior dyads with solo+AI workers weakens tacit career socialization and apprenticeship.",
+        "Echo-Chamber Diversity: While individuals cross silos faster, shared AI priors still risk converging portfolio-wide ideas unless managed deliberately."
+      ],
       "relatedPapers": [
         {
           "title": "The Cybernetic Teammate: A Field Experiment on Generative AI Reshaping Teamwork and Expertise",
@@ -125,8 +245,9 @@
     },
     {
       "id": "concept-conjoined-agency",
+      "groupTitle": "2. Human-AI Teaming & Conjoined Agency",
       "name": "Conjoined Agency in Organizations",
-      "origin": "Murray, Rhymer & Siruby (2021)",
+      "origin": "Murray, Rhymer & Sirmon (2021)",
       "era": "Modern AI / GenAI Era",
       "levelOfAnalysis": "Organization & Routine",
       "isCoreCanon": true,
@@ -137,12 +258,38 @@
         "Assisting Technologies",
         "Arresting Technologies",
         "Augmenting Technologies",
-        "Automating Technologies"
+        "Automating Technologies",
+        "Action Selection vs. Action Development"
       ],
       "whatItDoes": "Maps whether humans or algorithms initiate vs. select actions inside organizational routines, showing how routines evolve when software gains protocol-level agency.",
       "usedToday": "Used by organizational theorists studying how AI agents alter hiring, underwriting, clinical triage, and software release routines.",
       "memoryHook": "Remember the '4 As of Conjoined Agency': Assisting, Arresting, Augmenting, Automating—sorted by who initiates and who decides.",
       "whenToUseAndLimits": "Ideal for analyzing routine-level shifts in governance and control. Abstract by design; pair with field data to test specific workflows.",
+      "definitionAndMechanism": [
+        "Deconstructing Organizational Routines: Splits routine execution into Action Selection (choosing what happens) and Action Development (creating new variations).",
+        "Four Ideal-Type Combinations: Assisting (Human decides & adapts, Tech executes), Arresting (Human adapts, Tech enforces immutable smart-contract rules), Augmenting (Joint co-evolution across humans & learning models), Automating (Tech both chooses & evolves actions).",
+        "Structural Governance Trade-Off: Shifting from Assisting toward Arresting or Automating accelerates scale reliability while reducing improvised human flexibility.",
+        "Dynamic Routine Micro-Foundations: Bridges Feldman & Pentland's organizational routines literature directly with autonomous software systems."
+      ],
+      "architectureFlow": [
+        { "stage": "1. Routine Agency Allocation", "detail": "Partition Action Selection vs. Action Development between Human and AI" },
+        { "stage": "2. Archetype Mode Determination", "detail": "Emerges as Assisting, Arresting (rule-locked), Augmenting (co-learning), or Automating" },
+        { "stage": "3. Protocol Execution Loop", "detail": "Daily handoffs and constraints execute inside production workflows" },
+        { "stage": "4. Organizational Shift", "detail": "Reconfigures structural accountability, variance control, and adaptability" }
+      ],
+      "whereUsedToday": [
+        "Web3 / Enterprise Compliance Smart Rules (Arresting): Hard-coding spend limits and authorization gates AI cannot negotiate away.",
+        "Hiring, Credit & Triage Pipeline Audits: Diagnosing silently creeping transitions from Augmenting decision-support toward de facto Automating routines.",
+        "Agentic Workflow Architecture: Specifying explicit human override points before permitting autonomous execution."
+      ],
+      "empiricalHighlights": [
+        "Murray et al. (2021, AMR): Provided organization theorists the premier 2x2 taxonomy classifying algorithmic vs. blockchain protocol agency.",
+        "Field Adoption: Widely cited across ISR, MISQ, and Organization Science to trace routine power shifts during ML deployments."
+      ],
+      "pitfallsAndLimits": [
+        "Typological Simplicity vs. Messy Reality: Single enterprise workflows frequently mix Arresting compliance gates alongside Augmenting analytics.",
+        "Overlooks Emotional/Trust Drivers: Structural agency allocation ignores whether frontline staff psychologically accept shared authority."
+      ],
       "relatedPapers": [
         {
           "title": "Humans and Technology: Forms of Conjoined Agency in Organizations",
@@ -154,6 +301,7 @@
     },
     {
       "id": "concept-hitl-paradox",
+      "groupTitle": "3. Oversight, Expertise & Pipeline Risks",
       "name": "Human-in-the-Loop Paradox & Automation Complacency",
       "origin": "Dell'Acqua (2022); Green (2022)",
       "era": "Modern AI / GenAI Era",
@@ -166,12 +314,38 @@
         "Automation Complacency",
         "Vigilance Decrement",
         "Rubber-Stamping Risk",
-        "Meaningful Human Control"
+        "Meaningful Human Control",
+        "Legal Scapegoating Trap"
       ],
       "whatItDoes": "Exposes why simply putting a human reviewer at the end of a high-accuracy AI pipeline fails to catch rare catastrophic errors—and why oversight design must actively preserve human judgment.",
       "usedToday": "Central to EU AI Act human-oversight debates, clinical AI alert fatigue mitigation, and recruiting/credit review audits.",
       "memoryHook": "Think '95% accurate AI -> 50% awake human': Better AI can lull reviewers into rubber-stamping the hardest 5% of cases.",
       "whenToUseAndLimits": "Vital whenever designing approval gates or regulatory compliance. Highlights that oversight must be engineered, not just mandated on paper.",
+      "definitionAndMechanism": [
+        "The High-Accuracy Trap ('Falling Asleep at the Wheel'): When algorithmic quality jumps from 75% to 90%+, human reviewers slash mental scrutiny to save effort.",
+        "Catastrophic Net Drop: Because sleepy reviewers fail to catch subtle algorithmic flaws AND neglect independent cue checking, net hiring/diagnostic quality can drop below inferior AI conditions.",
+        "Regulatory Policy Flaw (Green 2022): Mandating 'Human Oversight' (e.g., Article 14 laws) frequently turns workers into 'moral crumple zones' absorbing blame for automated decisions they cannot realistically audit.",
+        "Engineering Real Oversight: Requires deliberate cognitive forcing functions, blind pre-assessments, or selective confidence abstention."
+      ],
+      "architectureFlow": [
+        { "stage": "1. High-Accuracy AI Stream", "detail": "Model gets 90%+ predictions right, reducing perceived human need for skepticism" },
+        { "stage": "2. Cognitive Complacency", "detail": "Reviewer reduces effort and stops checking primary source signals independently" },
+        { "stage": "3. Edge-Case Blindness", "detail": "Rare out-of-distribution AI failures slip past silent rubber-stamping" },
+        { "stage": "4. Governance Remedy", "detail": "Enforce blind human-first scoring, randomized audits, or uncertainty-triggered pauses" }
+      ],
+      "whereUsedToday": [
+        "EU AI Act Article 14 Compliance Design: Proving regulators can rely on audited override latency metrics rather than nominal checkbox human signatures.",
+        "Healthcare Radiology & Recruiting Pipelines: Replacing continuous click-through approval queues with targeted exception-only reviews.",
+        "Autonomous Driving & Avionics Safety Engineering: Countering vigilance decay across passive supervision roles."
+      ],
+      "empiricalHighlights": [
+        "Dell'Acqua (2022, SSRN Field Experiment): Recruiters given top-quality AI made significantly worse final screening judgments than peers paired with weaker AI due to vigilance drop.",
+        "Green (2022, CLSR): Documented legal & psychological evidence across government bail/welfare trials proving human reviewers validate biased algorithmic recommendations ~80–90% of the time."
+      ],
+      "pitfallsAndLimits": [
+        "Checkbox Liability Shifting: Never appoint underpaid junior operators as 'human reviewers' with 5 seconds per ticket just to satisfy legal sign-off.",
+        "Alert Fatigue Overload: Flooding humans with constant pop-up warnings accelerates total desensitization."
+      ],
       "relatedPapers": [
         {
           "title": "Falling Asleep at the Wheel: Human/AI Collaboration in a Field Experiment on Recruiting",
@@ -189,6 +363,7 @@
     },
     {
       "id": "concept-cognitive-offloading",
+      "groupTitle": "3. Oversight, Expertise & Pipeline Risks",
       "name": "Cognitive Offloading & Junior Pipeline Erosion",
       "origin": "Lee et al. (2025 CHI); Brynjolfsson et al. (2025)",
       "era": "Modern AI / GenAI Era",
@@ -199,14 +374,40 @@
       "tags": ["Deskilling", "Cognitive Offloading", "Talent Pipeline", "Critical Thinking"],
       "keyConstructs": [
         "Cognitive Offloading",
-        "Skill Atrophy",
-        "Junior-to-Senior Pipeline",
-        "Metacognitive Effort"
+        "Critical Thinking Effort Shift",
+        "Apprenticeship & Pipeline Hollowing",
+        "Skill Atrophy vs. Verification",
+        "Canaries in the Coal Mine"
       ],
       "whatItDoes": "Connects micro-level mental habits (skipping verification when AI confidence is high) with macro-level labor shifts (fewer entry-level roles in AI-exposed coding and customer support).",
       "usedToday": "Used by engineering leaders and universities redesigning junior onboarding, code-review apprenticeship, and AI-assisted coursework.",
       "memoryHook": "Think 'If AI does all the junior reps, where do tomorrow's senior reviewers come from?'",
       "whenToUseAndLimits": "Essential for long-term talent strategy and education design; should be balanced against immediate productivity gains.",
+      "definitionAndMechanism": [
+        "Micro-Level Cognitive Reallocation (Lee et al., 2025): Knowledge workers using GenAI report shifting mental effort away from active synthesis/evaluation toward passive supervision whenever personal AI confidence rises.",
+        "Skill Acquisition Paradox: Novices gain immediate output equality (+34% speed) by borrowing codified AI knowledge—potentially bypassing deep struggle that builds tacit mental schemas.",
+        "Macro Pipeline Erosion (Brynjolfsson et al., 2025): Early payroll data detects noticeable hiring drops (~10–13%) disproportionately hitting ages 22–25 in AI-exposed software & support occupations.",
+        "Future Seniority Bottleneck: If firms automate away junior analyst and junior coder benches today, nobody remains experienced enough to verify complex AI architectures in 2030."
+      ],
+      "architectureFlow": [
+        { "stage": "1. AI Absorbs Entry Tasks", "detail": "Firms deploy GenAI copilots for boilerplate code, drafting, and Tier-1 support" },
+        { "stage": "2. Micro Offloading Habit", "detail": "Users conserve mental effort, relying heavily on fluent synthesized answers" },
+        { "stage": "3. Pipeline Slowdown ('Canaries')", "detail": "Firms shrink junior hiring benches while relying on AI-boosted seniors" },
+        { "stage": "4. Deliberate Apprenticeship Fix", "detail": "Reintroduce 'AI-free reps', oral architecture defenses, & structured verification practice" }
+      ],
+      "whereUsedToday": [
+        "Software Engineering & Law Firm Junior Programs: Instituting closed-book code/memo reasoning exercises prior to AI tool access.",
+        "University Assessment Redesign: Pivoting away from take-home essays toward interactive oral exams and process-trace verification.",
+        "CHRO Long-Term Succession Planning: Modeling 5-year senior-architect talent supply gaps under aggressive headcount cuts."
+      ],
+      "empiricalHighlights": [
+        "Lee et al. (2025, ACM CHI): Survey of 319 regular GenAI knowledge workers proved high confidence in AI significantly lowers perceived critical-thinking engagement.",
+        "Brynjolfsson et al. (2025, SIEPR): ADP payroll microdata revealed early-career employment contraction specifically inside AI-codifiable occupations."
+      ],
+      "pitfallsAndLimits": [
+        "Do Not Confuse Tool Use with Learning Loss Everywhere: When paired with Socratic prompting and active critique, AI can accelerate skilled mastery rather than erode it.",
+        "Distinguish Task Automation vs. Cognitive Augmentation in Labor Data: Hiring freezes stem from macro rates AND tech substitution simultaneously."
+      ],
       "relatedPapers": [
         {
           "title": "The Impact of Generative AI on Critical Thinking: Self-Reported Reductions in Cognitive Effort and Confidence Effects",
@@ -215,15 +416,16 @@
           "url": "https://doi.org/10.1145/3706598.3713778"
         },
         {
-          "title": "Generative AI at Work",
-          "authors": "Erik Brynjolfsson, Danielle Li, Lindsey R. Raymond (NBER)",
-          "year": 2023,
-          "url": "https://doi.org/10.3386/w31161"
+          "title": "Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence",
+          "authors": "Erik Brynjolfsson, Bharat Chandar, Ruyu Chen (Stanford SIEPR)",
+          "year": 2025,
+          "url": "https://siepr.stanford.edu/publications/canaries-coal-mine-six-facts-about-recent-employment-effects-artificial-intelligence"
         }
       ]
     },
     {
       "id": "concept-epistemic-resistance",
+      "groupTitle": "3. Oversight, Expertise & Pipeline Risks",
       "name": "Epistemic Resistance & Invisible Knowledge Work",
       "origin": "Lebovitz et al. (2022); Sergeeva et al. (2020); Anthony (2021)",
       "era": "Modern AI / GenAI Era",
@@ -233,15 +435,41 @@
       "shortSummary": "Explains why domain experts reject opaque AI recommendations when models ignore tacit context, and how automation can hide the human judgment needed for safe outcomes.",
       "tags": ["Epistemic Resistance", "Tacit Knowledge", "Opaque AI", "Professions"],
       "keyConstructs": [
-        "Epistemic Resistance",
+        "Epistemic Authority",
         "Know-What vs. Know-How",
+        "Interrogation Practices",
         "Invisible Knowledge Work",
-        "Interrogation Practices"
+        "Professional Identity"
       ],
       "whatItDoes": "Reveals that expert pushback against AI is often rational quality control rather than 'fear of tech'—because black-box scores cannot justify high-stakes decisions without human interrogation.",
       "usedToday": "Used in medical radiology, surgical robotics, and financial risk modeling to design explainable, contestable interfaces rather than opaque scorecards.",
       "memoryHook": "Remember 'Experts resist black boxes, not help': If an expert cannot interrogate WHY the model said X, they cannot stake their license on it.",
       "whenToUseAndLimits": "Critical for high-stakes professional domains (medicine, law, engineering). Less relevant for low-stakes consumer personalization.",
+      "definitionAndMechanism": [
+        "Competing Epistemic Worlds (Lebovitz et al., 2022): ML models excel at 'Know-What' (correlating pixel/text patterns) while domain professionals rely on contextual causal 'Know-How'.",
+        "Unengaged vs. Engaged Interrogation: Doctors who simply view black-box scores ignore AI safely OR follow blindly; peak outcomes arise when specialists engage in deep cross-examination against patient history.",
+        "Invisible Knowledge Work (Anthony, 2021): Quantitative investment banks and hospitals rely heavily on backstage human troubleshooting that automated dashboards hide—causing senior managers to misjudge skill needs.",
+        "Embodied Surgical Shift (Sergeeva et al., 2020): Even physical robotic consoles transform team communication when tactile perception separates lead operators from bedside nurses."
+      ],
+      "architectureFlow": [
+        { "stage": "1. Opaque AI Prediction Arrival", "detail": "Algorithm flags risk score lacking transparent causal justification" },
+        { "stage": "2. Epistemic Friction Point", "detail": "Expert struggles to reconcile probabilistic score with patient/client tacit cues" },
+        { "stage": "3. Rejection vs. Interrogation Split", "detail": "Superficial rollout triggers abandonment; structured interrogation builds judgment bridge" },
+        { "stage": "4. Preserving Tacit Calibration", "detail": "Organizations formally recognize and reward backstage contextual verification work" }
+      ],
+      "whereUsedToday": [
+        "Clinical AI Radiology & Oncology Boards: Structuring case conferences where clinicians actively challenge algorithmic anomalies instead of silent suppression.",
+        "Quantitative Asset Management & Credit Committees: Auditing hidden manual feature fixes before deploying autonomous rebalancing rules.",
+        "Enterprise Legal & Engineering Reviews: Ensuring AI tools preserve transparent source evidence so senior partners can sign off ethically."
+      ],
+      "empiricalHighlights": [
+        "Lebovitz, Lifshitz-Assaf & Levina (2022, Organization Science): Radiologists using identical FDA-approved breast/lung AI rejected un-interrogable scores yet integrated AI effectively once interrogation time was institutionalized.",
+        "Anthony (2021, ASQ): Revealed how automated trading interfaces obscured vital epistemic work performed by quantitative analysts during market shocks."
+      ],
+      "pitfallsAndLimits": [
+        "Misdiagnosing Pushback as 'Ludditism': Labeling expert skepticism as 'change resistance' misses vital ground-truth model flaws.",
+        "Zero Time Allocation for Verification: Demanding higher throughput simultaneously blocks the exact interrogation practices that make human-AI work safe."
+      ],
       "relatedPapers": [
         {
           "title": "To Incorporate or Not to Incorporate: The Role of Expert Knowledge in AI Integration",
@@ -254,11 +482,18 @@
           "authors": "Callen Anthony (Administrative Science Quarterly)",
           "year": 2021,
           "url": "https://doi.org/10.1177/00018392211025547"
+        },
+        {
+          "title": "Through the Eyes of Artificial Intelligence: Professional Identity and Practice in Robotic Surgery",
+          "authors": "Anastasia V. Sergeeva, Samer Faraj, Marleen Huysman (Information and Organization)",
+          "year": 2020,
+          "url": "https://doi.org/10.1016/j.infoandorg.2020.100298"
         }
       ]
     },
     {
       "id": "concept-calibrated-trust",
+      "groupTitle": "4. Trust & Bounded Agentic Ecologies",
       "name": "Calibrated Human Trust in AI",
       "origin": "Glikson & Woolley (2020)",
       "era": "Modern AI / GenAI Era",
@@ -268,15 +503,41 @@
       "shortSummary": "Separates cognitive trust (reliability and transparency) from emotional trust (anthropomorphism), showing that the goal is calibrated trust—not blind trust.",
       "tags": ["Trust", "Calibration", "Transparency", "Anthropomorphism"],
       "keyConstructs": [
-        "Cognitive Trust",
-        "Emotional Trust",
+        "Cognitive Trust (Capability & Transparency)",
+        "Emotional Trust (Humanlikeness)",
         "AI Embodiment (Robotic, Virtual, Embedded)",
-        "Trust Calibration vs. Over-Trust"
+        "Trust Calibration vs. Over-Trust",
+        "Trust Repair Post-Error"
       ],
       "whatItDoes": "Synthesizes empirical findings on how AI appearance, explanation quality, and error visibility shape whether users over-trust or under-trust algorithmic partners.",
       "usedToday": "Used by UX researchers and AI safety teams designing confidence indicators, citation grounding, and non-deceptive conversational agents.",
       "memoryHook": "Remember 'Trust =/= Good; Calibrated Trust = Good': Users should trust AI where it is strong and doubt it where it guesses.",
       "whenToUseAndLimits": "Foundational for human-computer interaction and trust surveys. Must be paired with actual task accuracy metrics to detect over-trust.",
+      "definitionAndMechanism": [
+        "Two Distinct Psychological Pathways: Cognitive trust evaluates perceived predictability, reliability, and explainability; emotional trust stems from humanlike warmth, voice, and avatars.",
+        "Representation Embodiment Matters: Users form higher initial emotional trust—and forgive errors differently—across physical Robots, conversational Virtual Agents, and invisible Embedded analytics.",
+        "Deceptive Anthropomorphism Trap: Friendly conversational chat syntax inflates unjustified emotional trust even when factual accuracy collapses ('hallucinations').",
+        "Goal = Strict Calibration: Maximizing total user trust harms outcomes when models fail; UX should match trust dynamically to real task reliability."
+      ],
+      "architectureFlow": [
+        { "stage": "1. System Embodiment & Signals", "detail": "Tool presents predictions via embedded UI, chatbot avatar, or physical robot" },
+        { "stage": "2. Dual Trust Appraisal", "detail": "Accuracy & explanations drive Cognitive Trust; tone & warmth trigger Emotional Trust" },
+        { "stage": "3. Reliance Calibration Check", "detail": "Ideally: User reliance tracks real capability cleanly without blind over-trust" },
+        { "stage": "4. Dynamic Error Feedback", "detail": "Transparent uncertainty & clear error disclosures recalibrate future delegation" }
+      ],
+      "whereUsedToday": [
+        "Enterprise GenAI UX Design: Replacing confident conversational personas with verifiable inline citations and bounded confidence badges.",
+        "Safety & Human Factors Benchmarking: Auditing whether voice-assisted models induce excessive user deference in legal or healthcare advice.",
+        "Post-Incident Organizational Rollouts: Repairing collapsed workforce cognitive trust after premature defective model launches."
+      ],
+      "empiricalHighlights": [
+        "Glikson & Woolley (2020, Academy of Management Annals): Synthesized >200 empirical AI trust studies establishing Embodiment x Transparency matrix.",
+        "Algorithm Aversion Asymmetric Sensitivity: Users punish visible deterministic failures far faster on simple tasks than human peers—unless models acknowledge uncertainty upfront."
+      ],
+      "pitfallsAndLimits": [
+        "Avoid Maximizing Trust Uncritically: 'Higher trust' on a survey means failure if it causes employees to miss AI errors.",
+        "Beware Polite Chat Personas: Designing conversational models to sound empathetic creates artificial authority in factual workflows."
+      ],
       "relatedPapers": [
         {
           "title": "Human Trust in Artificial Intelligence: Review of Empirical Research",
@@ -288,6 +549,7 @@
     },
     {
       "id": "concept-bounded-autonomy",
+      "groupTitle": "4. Trust & Bounded Agentic Ecologies",
       "name": "Human-AI Ecologies & Bounded Autonomy",
       "origin": "Grisold et al. (2025); Tomašev et al. (2026); Wheeler et al. (2026)",
       "era": "Modern AI / GenAI Era",
@@ -297,15 +559,41 @@
       "shortSummary": "Defines how autonomous AI agents should operate inside explicit permission, budget, and escalation guardrails so multi-agent systems remain accountable to humans.",
       "tags": ["Bounded Autonomy", "Agentic AI", "Guardrails", "Ecologies"],
       "keyConstructs": [
-        "Norm-Based Guardrails",
-        "Delegation Boundaries",
-        "Scope & Budget Constraints",
-        "Escalation Triggers"
+        "Norm-Based Ecological Guardrails",
+        "Delegation Scopes & Budgets",
+        "Least-Privilege Agent Sandboxing",
+        "Deterministic Escalation Triggers",
+        "Human Agency Preservation"
       ],
       "whatItDoes": "Translates principal-agent theory and organizational norms into concrete system boundaries—specifying what an AI agent can execute alone, what requires peer checks, and when it must halt for human sign-off.",
       "usedToday": "Actively applied in enterprise coding agents, multi-agent workflow orchestrators, and runtime authorization layers.",
       "memoryHook": "Think 'Freedom Inside a Fence': Give agents autonomy to act fast, but hard-code budget, scope, and escalation fences.",
       "whenToUseAndLimits": "Essential for deploying multi-step tool-using agents in production. Emerging field—specific benchmark standards are still maturing.",
+      "definitionAndMechanism": [
+        "Beyond Dyads to Socio-Technical Ecologies (Grisold et al., 2025): Organizations no longer coordinate single tools—multiple human specialists and semi-autonomous agents interact across interconnected feedback loops.",
+        "Why Unbounded Agents Fail: Prompted autonomy without external constraints suffers cascading specification gaming, tool loops, and unrecoverable database side effects.",
+        "Intelligent Delegation Principles (Tomašev et al., 2026): Combines trust calibration, dynamic subtasking contracts, verification milestones, and crisp revocation keys.",
+        "Preserving Meaningful Human Agency (Wheeler et al., 2026): Audits empirically which strategic/ethical decisions workers refuse to yield regardless of efficiency."
+      ],
+      "architectureFlow": [
+        { "stage": "1. Explicit Scope & Policy Charter", "detail": "Encode allowed APIs, spend caps, data visibility, and irreversible action locks" },
+        { "stage": "2. Bounded Autonomous Execution", "detail": "Agents decompose and run multi-step subtasks cleanly inside sandbox fences" },
+        { "stage": "3. Deterministic Anomaly Escalation", "detail": "Confidence drops, threshold breaches, or external state changes pause for human sign-off" },
+        { "stage": "4. Ecological Audit Trail", "detail": "Immutable execution telemetry links every downstream action to authorizing principal" }
+      ],
+      "whereUsedToday": [
+        "Enterprise Coding & Security Agents: Enforcing sandboxed branches, test gates, and human sign-off prior to external pushes or billing APIs.",
+        "Compositional Multi-Agent Authorization: Checking sub-agent permissions deterministically at protocol boundaries.",
+        "IS Design-Science Research Programs: Designing norm-aligned organizational guardrails for human-agent co-working."
+      ],
+      "empiricalHighlights": [
+        "Grisold et al. (2025, MISQ): Established ecological design rules treating multi-agent coordination as shared socio-technical norms rather than isolated UX widgets.",
+        "Human Delegation Studies (2026): Consistently confirm professionals gladly automate verifiable execution yet jealously protect ethical judgment and client identity."
+      ],
+      "pitfallsAndLimits": [
+        "Prompt-Only Guardrails Are Brittle: Always enforce critical access, spend, and delete bounds outside the LLM context window via deterministic code/policy engines.",
+        "Escalation Bottlenecks: Poorly tuned thresholds either halt continuously (killing utility) or miss catastrophic subtle drifts."
+      ],
       "relatedPapers": [
         {
           "title": "Guardrails for Human-AI Ecologies: Norm-Based Coordination and Design",
@@ -318,6 +606,12 @@
           "authors": "Nenad Tomašev, Matija Franklin, Simon Osindero (arXiv)",
           "year": 2026,
           "url": "https://arxiv.org/abs/2602.11865"
+        },
+        {
+          "title": "What to Delegate, What to Preserve: Human Preferences for Agentic AI",
+          "authors": "Wheeler et al. (arXiv)",
+          "year": 2026,
+          "url": "https://arxiv.org/abs/2611.09730"
         }
       ]
     }

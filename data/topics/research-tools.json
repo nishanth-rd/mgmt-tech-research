@@ -9,12 +9,54 @@
       "Reproducible Causal & Structural Pipelines: Professors and postdocs pair specialized econometric and structural equation tools (Stata, R lavaan/SEMinR, SmartPLS 4, fsQCA) with Git-versioned repositories and AI coding IDEs (Cursor, Claude) to eliminate manual script fragility.",
       "Source-Grounded Qualitative & Literature Synthesis: Rather than using unconstrained chatbots, scholars adopt source-locked workspaces (NotebookLM, Elicit, Consensus, Scite) and IRB-compliant CAQDAS suites (MAXQDA Local AI, NVivo AURA, ATLAS.ti) to accelerate coding without sacrificing construct validity.",
       "Socio-Technical Mirroring & Simulation Toolchains: Engineering systems researchers integrate Design Structure Matrix tools (Cambridge Advanced Modeller), repository miners (PyDriller, CodeScene), and agent-based simulators (Mesa, NetLogo, Vensim) to test Conway's Law and architectural modularity at scale."
+    ],
+    "groups": [
+      {
+        "groupTitle": "1. Source-Grounded GenAI & Literature Verification",
+        "points": [
+          "Corpus-Locked Synthesis Over Open Chat: Scholars increasingly reject unconstrained web chatbots in favor of source-locked RAG workspaces (NotebookLM, Elicit) that bind every claim to uploaded PDFs or field transcripts.",
+          "Citation Context Auditing: Smart citation graphs (Scite, Consensus) shift literature reviews from raw citation counts toward verifying whether subsequent empirical studies support, contrast, or fail to replicate focal claims.",
+          "Open Bibliometric Infrastructure: Research teams migrate away from paywalled legacy exports toward OpenAlex APIs paired with VOSviewer to build reproducible co-citation and knowledge-diffusion maps.",
+          "PRISMA-Audited Screening Discipline: Multi-author systematic reviews combine automated deduplication and semantic column extraction with blinded dual-reviewer workflows in Covidence to satisfy top-journal audit trails.",
+          "Zero-Hallucination Framing Guardrails: Editorial boards now treat unverified AI-generated references as desk-rejection grounds, making passage-level quote traceability mandatory in grant and manuscript preparation."
+        ]
+      },
+      {
+        "groupTitle": "2. Reproducible Econometric, SEM & Configurational Pipelines",
+        "points": [
+          "AI-Accelerated Script Authoring: Empirical economists and IS scholars pair StataNow, R (lavaan/SEMinR), and Python with AI-native IDEs (Cursor, Claude Code) to write, refactor, and test multi-file replication packages.",
+          "Staggered Causal Identification Standards: Applied adoption studies routinely deploy heterogeneity-robust estimators (xthdidregress, causal forests via PyStata) to isolate treatment effects across phased enterprise AI rollouts.",
+          "Composite & Covariance SEM Convergence: Psychometric validation combines SmartPLS 4 predictive checks (PLSpredict, HTMT) with fully scripted R lavaan invariance testing across organizational cohorts and cultures.",
+          "Configurational Equifinality Modeling: Researchers pair linear regression with fsQCA truth-table minimization to uncover asymmetric recipes of technological, organizational, and environmental readiness.",
+          "Manuscript-Code Synchronization: Quarto, LaTeX, and Git-diff workflows linked directly to statistical scripts eliminate manual transcription errors between estimation logs and published regression tables."
+        ]
+      },
+      {
+        "groupTitle": "3. Privacy-Preserving CAQDAS & Experimental Field Toolchains",
+        "points": [
+          "On-Device Qualitative AI Execution: Field scholars studying NDA-bound enterprises or clinical settings adopt MAXQDA Local AI to run offline transcript coding without transmitting human-subjects data to cloud endpoints.",
+          "Traceable Abductive Coding Trails: NVivo AURA and ATLAS.ti Intentional AI require explicit researcher confirmation and link suggested codes back to informant quotes, preserving Gioia and grounded-theory rigor.",
+          "Interactive Human-AI Lab Infrastructure: Behavioral and organizational researchers embed live LLM APIs inside oTree frameworks to observe centaur versus cyborg delegation choices with millisecond interaction logging.",
+          "Stratified Occupational Evaluation Pools: Prolific HUMAINE and specialized practitioner panels enable randomized testing of trust calibration, automation complacency, and TAM/UTAUT mechanisms among real knowledge workers.",
+          "Multi-Wave Longitudinal Instrumentation: Qualtrics XM panel triggers capture pre-adoption baselines alongside 30- and 90-day post-deployment waves to distinguish transient novelty compliance from durable routines."
+        ]
+      },
+      {
+        "groupTitle": "4. Systems Mirroring, Simulation & Agentic Assurance Suites",
+        "points": [
+          "Architectural-Organizational Mirroring Analytics: Engineering strategy teams combine Cambridge Advanced Modeller DSMs with PyDriller and CodeScene git mining to quantify Conway's Law coupling and change propagation.",
+          "Hybrid Simulation & LLM Agents: Computational organization scholars pair Mesa and NetLogo BehaviorSpace sweeps with generative agent APIs and Vensim feedback models to test NK landscapes and capability traps.",
+          "Standardized Agentic Safety Harnesses: Governance researchers adopt UK AISI's Inspect AI to benchmark autonomous tool-use reliability, prompt-injection resilience, and policy compliance inside sandboxed containers.",
+          "Automated Adversarial Red-Teaming: Promptfoo regression suites operationalize NIST AI 600-1 and OWASP LLM threat taxonomies to compare guardrail failure rates before and after compositional authorization controls.",
+          "Convergent Multi-Tool Research Stacks: Leading research labs orchestrate empirical data collection, simulation, qualitative triangulation, and agent evaluation inside version-controlled repositories ready for peer audit."
+        ]
+      }
     ]
   },
   "topicRelevance": {
     "title": "Toolchain Relevance Today: Active Scholarly & GenAI Stack",
-    "verifiedDate": "2026-11-28",
-    "verifiedUtc": "2026-11-28T07:04:30Z",
+    "verifiedDate": "2026-11-29",
+    "verifiedUtc": "2026-11-29T08:51:42Z",
     "timeServer": "time.cloudflare.com (NTP UDP:123)",
     "verdict": "High methodological leverage in late 2026: researchers who combine verified causal/structural suites (Stata, R lavaan, SmartPLS 4, CAM) with source-grounded GenAI and agent-evaluation harnesses dramatically compress replication and review cycles.",
     "worthLookingInto": "Yes—vital for research productivity and methodological rigor. Adopting modern open scholarly graphs (OpenAlex), local-LLM CAQDAS (MAXQDA Local AI), and automated eval harnesses (Inspect AI) avoids obsolete tools while satisfying journal replication standards.",
@@ -22,7 +64,49 @@
     "topResearchers": "Christian Ringle & Marko Sarstedt (SmartPLS 4); Yves Rosseel (R lavaan); Nick Danks & Soumya Ray (SEMinR); Nees Jan van Eck & Ludo Waltman (VOSviewer); UK AI Security Institute (Inspect AI); John Clarkson & Cambridge EDC (Cambridge Advanced Modeller).",
     "futureTrend": "Deeper convergence between empirical IDEs (Cursor, Claude Code), Model Context Protocol (MCP) connectors into statistical/CAQDAS tools, and reproducible AI-assisted simulation and red-teaming pipelines.",
     "researcherRelevance": "Essential for PhD students, postdocs, and PIs—provided tools remain domain-anchored and auditable. Never use ungrounded chatbots for citations or unapproved cloud uploads for IRB-protected interview transcripts; favor OpenAlex, NotebookLM, MAXQDA Local AI, and scripted R/Python/Stata workflows.",
-    "coreOutcomes": "Zero-hallucination literature synthesis; peer-auditable SEM/econometric/ABM replication repositories; IRB-compliant qualitative acceleration; and reproducible evaluation of agentic and governance hypotheses."
+    "coreOutcomes": "Zero-hallucination literature synthesis; peer-auditable SEM/econometric/ABM replication repositories; IRB-compliant qualitative acceleration; and reproducible evaluation of agentic and governance hypotheses.",
+    "groups": [
+      {
+        "groupTitle": "1. Strategic Worth & Methodological Leverage in 2026",
+        "points": [
+          "Compressing Replication Cycles: Pairing verified statistical/modeling engines (Stata, R lavaan, CAM) with AI coding editors and source-locked synthesis cuts literature extraction and pipeline debugging from months to days.",
+          "Eliminating Toolchain Obsolescence: Shifting from retired proprietary citation indexes and ad-hoc spreadsheets to OpenAlex, SEMinR, and Dockerized eval harnesses future-proofs multi-year doctoral and grant programs.",
+          "Bridging Qualitative-Quantitative Divides: Mixed-methods CAQDAS (MAXQDA Local AI), repository miners (PyDriller), and behavioral engines (oTree) allow teams to triangulate mechanism, behavior, and causal effect.",
+          "Protecting Institutional Ethics & IP: Selecting local-LLM qualitative suites and university-governed Edu environments unlocks AI acceleration for sensitive corporate and clinical field studies without breaching IRB boundaries.",
+          "High Return Across All Five Domains: Every domain—from TAM/UTAUT surveys to Conway's Law modularity and AI governance auditing—now has mature, specialized tooling rather than generic one-size-fits-all software."
+        ]
+      },
+      {
+        "groupTitle": "2. Publishing Mandates & Leading Methodological Communities",
+        "points": [
+          "Strict Replication Package Audits: Premier journals (MISQ, ISR, Management Science, SMJ) increasingly enforce pre-publication code execution and data-provenance checks favoring scripted R, Python, and Stata workflows.",
+          "Transparent Review & Eval Protocols: Implementation science and AI assurance outlets expect PRISMA flow exports (Covidence) and standardized benchmark logs (Inspect AI, Promptfoo) rather than ad-hoc scoring scripts.",
+          "Key Methodological Architects: Christian Ringle and Marko Sarstedt (SmartPLS 4), Yves Rosseel (R lavaan), Nick Danks and Soumya Ray (SEMinR), and Charles Ragin (fsQCA) anchor quantitative rigor.",
+          "Scientometric & Systems Pioneers: Nees Jan van Eck and Ludo Waltman (VOSviewer) alongside John Clarkson and Cambridge EDC (CAM) maintain foundational open toolkits for citation and architectural dependency mapping.",
+          "Institutional Assurance Builders: The UK AI Security Institute (Inspect AI) and open-source red-teaming maintainers normalize reproducible white-box and external agent evaluation standards across governance scholarship."
+        ]
+      },
+      {
+        "groupTitle": "3. Rigor Guardrails, Saturated Traps & Common Pitfalls",
+        "points": [
+          "Never Cite Ungrounded LLM Output: Submitting references or statistics generated from unconstrained LLM memory risks fabricated DOIs and immediate editorial rejection; verify every citation via Scite, OpenAlex, or primary PDFs.",
+          "Respect Human-Subjects Data Boundaries: Uploading unredacted interview transcripts or proprietary corporate logs to consumer cloud tools violates IRB and NDA commitments; mandate offline Local AI or zero-retention Edu tiers.",
+          "Prevent Epistemic Outsourcing in Coding: Letting GenAI auto-label qualitative themes or pick SEM paths without human abductive inspection destroys construct validity and theoretical novelty.",
+          "Audit AI-Generated Econometric Code: Coding assistants frequently mis-specify clustered standard errors, staggered DiD reference periods, or HTMT thresholds; run deterministic unit tests and manual specification checks.",
+          "Avoid Black-Box Simulation Opacity: Parameter sweeps in Mesa, NetLogo, or Vensim and agent evals in Promptfoo must archive exact seeds, prompt templates, and model snapshots to remain peer-reproducible."
+        ]
+      },
+      {
+        "groupTitle": "4. Future Trajectory & Core Scholarly Outcomes",
+        "points": [
+          "MCP-Connected Research Environments: Model Context Protocol integrations in ATLAS.ti, coding IDEs, and statistical shells will enable auditable, permission-scoped agent queries directly over curated project schemas.",
+          "Unified Empirical-Agentic Evaluation: Behavioral platforms (oTree, Prolific) will increasingly fuse with safety harnesses (Inspect AI) to test human-agent teaming alongside automated safety and delegation failure modes.",
+          "Continuous Open-Science Traceability: Automated pipelines linking OpenAlex discovery, Covidence screening, Quarto statistical notebooks, and public replication archives will make living meta-analyses routine.",
+          "Zero-Hallucination Synthesis Outcomes: Scholars establish verifiable evidence matrices and Smart Citation trees that isolate settled empirical consensus from genuine theoretical anomalies.",
+          "Publication-Ready Assurance Artifacts: Research teams deliver reproducible SEM/econometric packages, DSM modularity indices, IRB-safe codebooks, and red-team safety scorecards alongside theoretical manuscripts."
+        ]
+      }
+    ]
   },
   "tools": [
     {
@@ -46,7 +130,43 @@
       "whyUsed": "Provides a strictly source-grounded GenAI workspace locked exclusively to uploaded PDFs, interview transcripts, and field notes, preventing hallucinated citations during deep scholarly reading.",
       "whereItHelps": "Early literature synthesis, cross-document comparison of theoretical constructs (e.g., TAM vs. UTAUT vs. STS), and interrogating qualitative workplace interview corpora.",
       "topicFeatures": "Inline passage-level citations back to exact PDF pages or transcript lines; multi-document thematic synthesis across up to dozens of papers or field case dossiers; structured study guides and briefing tables.",
-      "howResearchersUse": "Professors and postdocs upload a curated corpus—such as 30 workplace AI field-study interviews or a cluster of modularity papers—and query contradictions, construct definitions, or boundary conditions as a rapid verification advantage before formal CAQDAS coding."
+      "howResearchersUse": "Professors and postdocs upload a curated corpus—such as 30 workplace AI field-study interviews or a cluster of modularity papers—and query contradictions, construct definitions, or boundary conditions as a rapid verification advantage before formal CAQDAS coding.",
+      "modalGroups": {
+        "whyUsedPoints": [
+          "Corpus-Locked Grounding: Restricts retrieval strictly to scholar-uploaded PDFs, interview transcripts, and field notes so syntheses never bleed in unverified external web claims.",
+          "Passage-Level Traceability: Attaches clickable inline citations pointing back to exact source documents and passages for rapid verification during deep reading."
+        ],
+        "whereItHelpsPoints": [
+          "Theoretical Cross-Walking: Comparing construct definitions, boundary conditions, and measurement items across foundational TAM, UTAUT, STS, and modularity papers.",
+          "Qualitative Immersion: Rapidly interrogating 20–50 field interview transcripts or case dossiers to surface contradictions before formal CAQDAS coding."
+        ],
+        "workflowArchitecture": [
+          {
+            "stage": "1. Curate Source Corpus",
+            "detail": "Assemble vetted peer-reviewed PDFs, regulatory texts, or de-identified field transcripts into a single domain-scoped notebook."
+          },
+          {
+            "stage": "2. Interrogate Constructs",
+            "detail": "Run targeted prompts asking for construct divergences, empirical moderators, or informant contradictions across documents."
+          },
+          {
+            "stage": "3. Audit Inline Citations",
+            "detail": "Click every numbered passage link to verify exact wording, sample context, and statistical caveats in the original source."
+          },
+          {
+            "stage": "4. Export Briefing Synthesis",
+            "detail": "Distill verified findings into structured study matrices or theoretical memos feeding formal manuscript drafting or NVivo coding."
+          }
+        ],
+        "topicLeveragePoints": [
+          "Multi-Document Context Window: Synthesizes dozens of dense papers or case dossiers simultaneously to surface cross-study anomalies in Adoption, Frameworks, and Systems Design.",
+          "Pre-CAQDAS Verification: Professors and postdocs use structured study guides and comparison tables to refine interview protocols and theoretical framing before heavy coding."
+        ],
+        "limitationsAndFuture": [
+          "IRB & Cloud Governance Guardrail: Do not upload unredacted human-subjects transcripts or NDA-restricted corporate documents unless institutional data agreements explicitly permit cloud processing.",
+          "Not a Substitute for Formal Coding: NotebookLM accelerates exploratory synthesis but lacks inter-coder reliability (kappa) metrics and formal Gioia node hierarchies required for qualitative publication."
+        ]
+      }
     },
     {
       "id": "tool-elicit",
@@ -68,7 +188,43 @@
       "whyUsed": "Automates structured evidence extraction across large scholarly corpora, turning unstructured empirical PDFs into auditable comparison tables of methods, samples, and effect sizes.",
       "whereItHelps": "Systematic literature reviews, meta-analyses of TAM/UTAUT/CFIR determinants, and benchmarking empirical AI productivity experiments across occupations.",
       "topicFeatures": "Custom column extraction (e.g., sample size, identification strategy, level of analysis, moderator variables); semantic screening criteria; shared team research workspaces with traceable source quotes.",
-      "howResearchersUse": "Scholars feed inclusion-screened papers on workplace GenAI adoption or implementation science into Elicit to extract standardized study tables in hours instead of weeks, then audit every extracted cell against the linked quote."
+      "howResearchersUse": "Scholars feed inclusion-screened papers on workplace GenAI adoption or implementation science into Elicit to extract standardized study tables in hours instead of weeks, then audit every extracted cell against the linked quote.",
+      "modalGroups": {
+        "whyUsedPoints": [
+          "Structured Table Extraction: Converts dozens or hundreds of empirical PDFs into uniform evidence matrices capturing methods, sample sizes, and effect directions.",
+          "Traceable Quote Linking: Pairs each extracted table cell with supporting verbatim text snippets from the source paper so authors can audit accuracy."
+        ],
+        "whereItHelpsPoints": [
+          "Systematic Evidence Synthesis: Building comparative meta-analysis tables across TAM, UTAUT, CFIR, or workplace GenAI productivity field experiments.",
+          "Identification Strategy Benchmarking: Cataloging econometric designs (RCT, staggered DiD, IV) and moderator variables across dispersed management and IS journals."
+        ],
+        "workflowArchitecture": [
+          {
+            "stage": "1. Import Screened Corpus",
+            "detail": "Upload full-text PDFs or execute targeted scholarly queries filtered to peer-reviewed empirical studies."
+          },
+          {
+            "stage": "2. Define Extraction Schema",
+            "detail": "Configure custom columns for level of analysis, sample size, empirical method, focal constructs, and boundary conditions."
+          },
+          {
+            "stage": "3. Audit Cell-Level Quotes",
+            "detail": "Inspect linked source excerpts on every row to catch misread tables, subgroup confusions, or p-value transcription slips."
+          },
+          {
+            "stage": "4. Export Evidence Matrix",
+            "detail": "Export audited CSV/BibTeX tables into R, Stata, or manuscript appendices for quantitative synthesis or narrative review."
+          }
+        ],
+        "topicLeveragePoints": [
+          "Custom Column Engineering: Lets adoption and socio-technical scholars extract domain-specific fields such as algorithmic management mechanism or organizational level.",
+          "Team Screening Alignment: Shared workspaces allow PhD students and PIs to standardize extraction rubrics and compress multi-week literature coding into hours."
+        ],
+        "limitationsAndFuture": [
+          "Cell Verification Mandate: Automated extractors can misinterpret complex regression interactions or robustness columns; every reported number must be human-checked in the source PDF.",
+          "Database Coverage Limits: Pair Elicit discovery with OpenAlex or Scopus exports to ensure complete PRISMA recall across niche engineering and management outlets."
+        ]
+      }
     },
     {
       "id": "tool-consensus",
@@ -91,7 +247,43 @@
       "whyUsed": "Queries over 400 million peer-reviewed scholarly records to synthesize empirical consensus and surface conflicting findings without pulling unvetted web content.",
       "whereItHelps": "Hypotheses formulation, checking empirical consensus on contested propositions (e.g., automation vs. augmentation effects, algorithmic control resistance, modularity-performance trade-offs), and grant background framing.",
       "topicFeatures": "Consensus Meter quantifying supporting, mixed, and contradicting empirical evidence; study-design filters (RCT, longitudinal, meta-analysis); multi-step research agent synthesis restricted to scholarly publishers.",
-      "howResearchersUse": "Postdocs and PhD researchers run directional empirical queries during paper framing to spot whether a proposed moderator in UTAUT or dynamic capabilities already has settled empirical support or remains an unresolved gap."
+      "howResearchersUse": "Postdocs and PhD researchers run directional empirical queries during paper framing to spot whether a proposed moderator in UTAUT or dynamic capabilities already has settled empirical support or remains an unresolved gap.",
+      "modalGroups": {
+        "whyUsedPoints": [
+          "Peer-Reviewed Corpus Constraint: Searches over 400 million scholarly publications to surface empirical findings without diluting results with blog posts or commercial hype.",
+          "Directional Consensus Metering: Aggregates supporting, mixed, and contradicting study counts to give an immediate empirical pulse on contested propositions."
+        ],
+        "whereItHelpsPoints": [
+          "Hypothesis & Framing Validation: Checking whether proposed relationships (e.g., automation vs. augmentation, algorithmic resistance, modularity trade-offs) have settled support.",
+          "Grant & Introduction Scoping: Rapidly assembling peer-reviewed baselines across RCTs, longitudinal panels, and meta-analyses."
+        ],
+        "workflowArchitecture": [
+          {
+            "stage": "1. Formulate Directional Query",
+            "detail": "Pose a falsifiable research question specifying population, intervention, and organizational or technical outcome."
+          },
+          {
+            "stage": "2. Filter by Study Design",
+            "detail": "Restrict results to RCTs, meta-analyses, longitudinal studies, or high-impact journal tiers to weed out weak cross-sectional signals."
+          },
+          {
+            "stage": "3. Inspect Consensus Meter",
+            "detail": "Examine the balance of supporting versus contradicting papers and read underlying sample contexts for conflicting results."
+          },
+          {
+            "stage": "4. Triangulate Primary Texts",
+            "detail": "Pull focal citations into reference managers or Scite/NotebookLM to verify exact effect sizes and theoretical mechanisms."
+          }
+        ],
+        "topicLeveragePoints": [
+          "Design-Aware Evidence Filtering: Separates rigorous field experiments and meta-analyses from conceptual essays across Technology Adoption and Systems Innovation.",
+          "Gap & Anomaly Discovery: Postdocs use contradicting evidence clusters to pinpoint unresolved moderators in UTAUT or dynamic capability theories."
+        ],
+        "limitationsAndFuture": [
+          "Vote-Counting Pitfall: Consensus Meter tallies reflect study counts rather than sample-weighted meta-analytic effect sizes or publication bias adjustments.",
+          "Domain Nuance Verification: Always read full methods sections before citing, as operational definitions of constructs like \"AI adoption\" vary sharply across disciplines."
+        ]
+      }
     },
     {
       "id": "tool-scite",
@@ -114,7 +306,43 @@
       "whyUsed": "Classifies citation contexts ('Smart Citations') to show whether subsequent papers support, contrast, or merely mention a foundational theory or empirical finding.",
       "whereItHelps": "Critical literature reviews, peer-review rebuttal preparation, and verifying whether seminal claims (such as the Mirroring Hypothesis or jagged frontier effects) have held up in follow-up replications.",
       "topicFeatures": "Supporting vs. contrasting citation classification; snippet-level citation statements; evidence-aware AI Assistant grounded in verified citation graphs.",
-      "howResearchersUse": "Researchers inspect Smart Citations on landmark papers (e.g., Henderson & Clark 1990, Venkatesh et al. 2003, Colfer & Baldwin 2016) to identify empirical exceptions and boundary conditions that strengthen their theoretical contribution."
+      "howResearchersUse": "Researchers inspect Smart Citations on landmark papers (e.g., Henderson & Clark 1990, Venkatesh et al. 2003, Colfer & Baldwin 2016) to identify empirical exceptions and boundary conditions that strengthen their theoretical contribution.",
+      "modalGroups": {
+        "whyUsedPoints": [
+          "Citation Polarity Classification: Distinguishes whether citing papers empirically support, contrast, or merely mention a focal theorem or empirical claim.",
+          "Replication & Robustness Tracking: Reveals quickly if landmark findings have encountered boundary-condition failures in subsequent empirical tests."
+        ],
+        "whereItHelpsPoints": [
+          "Theoretical Contribution Framing: Identifying empirical exceptions to foundational frameworks (e.g., Mirroring Hypothesis, UTAUT, jagged frontier effects).",
+          "Peer-Review Rebuttal Preparation: Locating corroborating or contrasting follow-up studies to address referee challenges with verifiable citation snippets."
+        ],
+        "workflowArchitecture": [
+          {
+            "stage": "1. Query Foundational Paper",
+            "detail": "Look up a seminal DOI or author claim to inspect its lifetime supporting, contrasting, and mentioning citation profile."
+          },
+          {
+            "stage": "2. Filter Contrasting Snippets",
+            "detail": "Isolate contrasting citation statements to uncover specific industries, sample sizes, or contexts where the original thesis broke down."
+          },
+          {
+            "stage": "3. Trace Citation Graph Context",
+            "detail": "Read surrounding in-text citation snippets across newer publications to verify whether methodological critiques have emerged."
+          },
+          {
+            "stage": "4. Ground Manuscript Claims",
+            "detail": "Cite both supportive replications and verified boundary anomalies to sharpen theoretical hypotheses and discussion sections."
+          }
+        ],
+        "topicLeveragePoints": [
+          "Evidence-Aware Assistant: Grounds synthesis in verified publisher citation graphs rather than unverified predictive text completion.",
+          "Boundary-Condition Mining: Scholars inspect Smart Citations on Henderson & Clark (1990), Venkatesh et al. (2003), and Colfer & Baldwin (2016) to anchor new moderators."
+        ],
+        "limitationsAndFuture": [
+          "Full-Text Publisher Coverage: Contrasting-citation recall depends on publisher indexing agreements; supplement with manual Google Scholar/OpenAlex checks for niche proceedings.",
+          "Classifier Nuance Audit: Automated NLP polarity labels occasionally misclassify polite scholarly hedging as support or contrast, requiring human reading of the snippet."
+        ]
+      }
     },
     {
       "id": "tool-claude",
@@ -139,7 +367,43 @@
       "whyUsed": "High-reasoning foundation model and terminal coding agent favored by quantitative and qualitative scholars for complex statistical programming, simulation scaffolding, and abductive codebook iteration.",
       "whereItHelps": "Writing and debugging Stata/R/Python scripts, prototyping qualitative coding trees, translating formal mathematical models into simulation code, and drafting structured referee responses.",
       "topicFeatures": "Long-context Projects storing variable dictionaries, pre-analysis plans, and theoretical constructs; terminal-level refactoring for R `lavaan`, Python `Mesa`, and econometric pipelines; structured JSON/LaTeX table generation.",
-      "howResearchersUse": "Empirical scholars place de-identified schema specifications and regression outputs into Claude Projects to write robustness checks (e.g., staggered DiD diagnostics, clustered standard errors) and test alternative theoretical explanations."
+      "howResearchersUse": "Empirical scholars place de-identified schema specifications and regression outputs into Claude Projects to write robustness checks (e.g., staggered DiD diagnostics, clustered standard errors) and test alternative theoretical explanations.",
+      "modalGroups": {
+        "whyUsedPoints": [
+          "High-Reasoning Technical Partner: Excels at complex statistical programming, simulation architecture design, and structured abductive codebook iteration.",
+          "Persistent Project Schemas: Projects retain variable dictionaries, pre-analysis plans, and theoretical construct definitions across long analytical sessions."
+        ],
+        "whereItHelpsPoints": [
+          "Empirical Pipeline Engineering: Writing and refactoring R lavaan, Stata, Python Mesa, and econometric robustness scripts (e.g., staggered DiD diagnostics).",
+          "Abductive Qualitative Prototyping: Testing hierarchical coding trees and comparing alternative theoretical explanations against de-identified excerpts."
+        ],
+        "workflowArchitecture": [
+          {
+            "stage": "1. Load De-Identified Schema",
+            "detail": "Upload variable codebooks, pre-analysis plans, or anonymized codebook definitions into a dedicated Claude Project."
+          },
+          {
+            "stage": "2. Scaffold Script or Codebook",
+            "detail": "Generate modular R/Python/Stata estimation routines or propose candidate second-order theoretical themes from sample quotes."
+          },
+          {
+            "stage": "3. Execute & Verify Locally",
+            "detail": "Run generated scripts in local R/Stata/Python runtimes and inspect residual diagnostics, standard errors, and log files."
+          },
+          {
+            "stage": "4. Audit & Format Outputs",
+            "detail": "Cross-check LaTeX/JSON output tables against raw regression logs and document all modeling assumptions in version control."
+          }
+        ],
+        "topicLeveragePoints": [
+          "Cross-Domain Technical Fluency: Translates formal mathematical models into executable agent-based or econometric code across all five portal research domains.",
+          "Referee Response Structuring: Helps PIs organize multi-point empirical robustness checks and crisp theoretical clarifications during revise-and-resubmit cycles."
+        ],
+        "limitationsAndFuture": [
+          "Zero-Trust Code Verification: AI-generated econometric or SEM syntax can silently mis-specify cluster levels, fixed effects, or identification assumptions; test every line locally.",
+          "Data Privacy & De-Identification: Never paste raw identifiable human-subjects transcripts or restricted firm microdata into standard cloud prompts without approved enterprise agreements."
+        ]
+      }
     },
     {
       "id": "tool-chatgpt-edu",
@@ -162,7 +426,43 @@
       "whyUsed": "Provides multi-step Deep Research synthesis, Python code execution, and university-governed data privacy (ChatGPT Edu) for institutional research teams.",
       "whereItHelps": "Cross-disciplinary scoping across management, IS, and engineering literatures, generating synthetic pilot vignettes for Qualtrics pre-testing, and exploratory data diagnostics.",
       "topicFeatures": "Zero-training institutional data isolation in university Edu workspaces; autonomous multi-source Deep Research briefings; sandboxed Python data visualization and mathematical derivation checks.",
-      "howResearchersUse": "Research groups use ChatGPT Edu under IRB-approved protocols to stress-test survey vignette wording, check mathematical proofs in platform competition models, and generate preliminary cross-industry policy maps."
+      "howResearchersUse": "Research groups use ChatGPT Edu under IRB-approved protocols to stress-test survey vignette wording, check mathematical proofs in platform competition models, and generate preliminary cross-industry policy maps.",
+      "modalGroups": {
+        "whyUsedPoints": [
+          "Institutional Zero-Training Governance: ChatGPT Edu workspaces enforce university-level data isolation so research prompts and pilot files are excluded from model training.",
+          "Multi-Step Deep Research & Sandbox: Combines autonomous multi-source literature scouting with sandboxed Python execution for rapid quantitative exploration."
+        ],
+        "whereItHelpsPoints": [
+          "Cross-Disciplinary Scoping: Bridging terminology gaps across strategic management, information systems, labor economics, and engineering systems.",
+          "Pilot Material & Proof Checks: Pre-testing survey vignette clarity before Qualtrics launch and checking formal derivations in platform competition models."
+        ],
+        "workflowArchitecture": [
+          {
+            "stage": "1. Verify Edu Workspace Scope",
+            "detail": "Confirm institutional workspace login and IRB compliance status before uploading de-identified study materials or pilot instruments."
+          },
+          {
+            "stage": "2. Run Deep Research or Sandbox",
+            "detail": "Execute multi-step literature briefings or upload synthetic/public CSVs to the Python sandbox for exploratory visualization."
+          },
+          {
+            "stage": "3. Cross-Check Primary Sources",
+            "detail": "Independently open and validate every DOI, regulatory clause, and empirical statistic surfaced during Deep Research runs."
+          },
+          {
+            "stage": "4. Transition to Formal Stack",
+            "detail": "Migrate validated vignette wording to Qualtrics and tested exploratory scripts into Git-tracked R, Stata, or Python repositories."
+          }
+        ],
+        "topicLeveragePoints": [
+          "University-Governed Access: Lowers barriers for lab teams and doctoral seminars needing shared AI workflows compliant with campus IT security policies.",
+          "Exploratory Triangulation: Helps teams stress-test survey items, construct edge cases, and policy mappings across Adoption, Frameworks, and Systems Innovation."
+        ],
+        "limitationsAndFuture": [
+          "Citation & Statute Hallucination Check: Even multi-step research agents can conflate regulatory clauses or misattribute findings; verify primary texts before citing.",
+          "Ephemeral Sandbox Pitfall: Python data-analysis sessions reset across runs and lack full dependency pinning—always export reproducible scripts for publication."
+        ]
+      }
     },
     {
       "id": "tool-cursor",
@@ -186,7 +486,43 @@
       "whyUsed": "AI-native code editor enabling quantitative economists, systems modelers, and IS researchers to author, debug, and refactor multi-file empirical and simulation repositories.",
       "whereItHelps": "End-to-end replication packages, Git repository mining for Conway's Law studies, agent-based simulation parameter sweeps, and LaTeX manuscript automation synced with empirical tables.",
       "topicFeatures": "Codebase-wide context indexing across R, Python, Stata, and LaTeX files; automated unit-test generation for ABM/DSM algorithms; seamless Git diff auditing for reproducible science.",
-      "howResearchersUse": "Postdocs and computational researchers run their entire empirical workflow inside Cursor—asking the IDE agent to align regression scripts with preregistration specs, optimize PyDriller mining loops, and export publication-grade figures."
+      "howResearchersUse": "Postdocs and computational researchers run their entire empirical workflow inside Cursor—asking the IDE agent to align regression scripts with preregistration specs, optimize PyDriller mining loops, and export publication-grade figures.",
+      "modalGroups": {
+        "whyUsedPoints": [
+          "Repository-Wide Code Intelligence: Indexes entire multi-file empirical, simulation, and LaTeX repositories so edits respect project-wide variable names and helper functions.",
+          "Reproducible Pipeline Velocity: Enables economists, computational social scientists, and systems modelers to refactor, document, and test research code rapidly."
+        ],
+        "whereItHelpsPoints": [
+          "End-to-End Replication Packages: Aligning data-cleaning scripts, estimation notebooks, unit tests, and LaTeX manuscript tables inside one Git repository.",
+          "Repository Mining & ABM Sweeps: Optimizing PyDriller Git-mining pipelines for Conway's Law studies and parameter sweeps in Mesa or Python."
+        ],
+        "workflowArchitecture": [
+          {
+            "stage": "1. Index Research Repository",
+            "detail": "Open the Git-tracked empirical or simulation repository so Cursor maps data loaders, estimation scripts, and LaTeX outputs."
+          },
+          {
+            "stage": "2. Author & Refactor Modules",
+            "detail": "Use inline edits and codebase-aware agent commands to align regression specifications or ABM rules with preregistration specs."
+          },
+          {
+            "stage": "3. Generate & Run Unit Tests",
+            "detail": "Write automated assertions checking sample counts, missing-value handling, and matrix invariants before running full estimation jobs."
+          },
+          {
+            "stage": "4. Audit Git Diffs & Replicate",
+            "detail": "Review line-by-line diffs, commit clean changes, and execute end-to-end build scripts to verify deterministic table generation."
+          }
+        ],
+        "topicLeveragePoints": [
+          "Unified Empirical-Manuscript Sync: Eliminates copy-paste drift by wiring R/Python/Stata outputs directly into LaTeX or Quarto tables.",
+          "Computational Organization Scaling: Empowers small academic teams to maintain software-engineering rigor across complex agentic and systems-mining codebases."
+        ],
+        "limitationsAndFuture": [
+          "Silent Logic Drift Risk: Multi-file agent edits can unintentionally alter sample filters or random seeds; enforce strict Git diff reviews and regression tests.",
+          "Confidentiality & Rules Configuration: Configure `.cursorignore` on restricted microdata directories so proprietary CSVs or API keys are never indexed in cloud context."
+        ]
+      }
     },
     {
       "id": "tool-otree",
@@ -208,7 +544,43 @@
       "whyUsed": "Open-source Python framework specifically built to implement controlled interactive experiments, human-AI delegation tasks, and randomized workplace simulations.",
       "whereItHelps": "Testing human-AI teaming dynamics (e.g., centaur vs. cyborg workflows, jagged-frontier task allocation, algorithmic advice adherence) under strict randomization.",
       "topicFeatures": "Real-time multi-player and human-bot interaction states; seamless integration with live LLM APIs inside experimental pages; native export of millisecond-level interaction logs and Prolific completion redirects.",
-      "howResearchersUse": "Professors and behavioral lab directors program realistic decision tasks in oTree where treated participants interact with an embedded AI co-agent while control participants work unassisted, logging delegation choices and quality outcomes."
+      "howResearchersUse": "Professors and behavioral lab directors program realistic decision tasks in oTree where treated participants interact with an embedded AI co-agent while control participants work unassisted, logging delegation choices and quality outcomes.",
+      "modalGroups": {
+        "whyUsedPoints": [
+          "Controlled Interactive Experimentation: Open-source Python framework purpose-built for randomized multi-player games, delegation tasks, and workplace simulations.",
+          "Native Behavioral Telemetry: Captures exact decision latencies, prompt histories, override counts, and payoff outcomes in clean relational exports."
+        ],
+        "whereItHelpsPoints": [
+          "Human-AI Teaming Trials: Testing centaur versus cyborg workflows, jagged-frontier task allocation, and algorithmic advice adherence under randomization.",
+          "Multi-Agent Delegation Studies: Observing how participants supervise, override, or blindly defer to embedded AI co-agents across varying risk stakes."
+        ],
+        "workflowArchitecture": [
+          {
+            "stage": "1. Model Experimental Protocol",
+            "detail": "Define treatment arms, payoff structures, and round progression in Python `otree` app classes and HTML/JS templates."
+          },
+          {
+            "stage": "2. Integrate Live LLM APIs",
+            "detail": "Connect backend wait/decision pages to rate-limited model endpoints while logging full prompts, latencies, and model outputs."
+          },
+          {
+            "stage": "3. Connect Participant Recruitment",
+            "detail": "Deploy to cloud servers linked with Prolific completion URLs, attention checks, and comprehension quizzes."
+          },
+          {
+            "stage": "4. Export Telemetry & Analyze",
+            "detail": "Download timestamped interaction tables and merge treatment assignments into Stata or R for causal inference."
+          }
+        ],
+        "topicLeveragePoints": [
+          "Live AI Co-Agent Embedding: Allows behavioral economists and org theorists to test real generative interactions rather than static text vignettes.",
+          "Millisecond Process Tracing: Separates genuine cognitive scrutiny from automation complacency by logging reading times and revision patterns."
+        ],
+        "limitationsAndFuture": [
+          "API Latency & Reproducibility: Live frontier LLM calls introduce variable latency and non-deterministic responses across subjects; log exact model snapshots and seed/temperature settings.",
+          "Incentive Compatibility Design: Online tasks require careful bonus calibration and comprehension gating so participants treat AI delegation stakes seriously."
+        ]
+      }
     },
     {
       "id": "tool-prolific",
@@ -232,7 +604,43 @@
       "whyUsed": "High-integrity academic participant recruitment platform offering verified occupational pre-screening and specialized human-in-the-loop AI evaluation infrastructure.",
       "whereItHelps": "Recruiting domain-specific knowledge workers (software engineers, managers, healthcare staff) for randomized AI adoption experiments and validating trust/TAM/UTAUT psychometric instruments.",
       "topicFeatures": "Granular occupational and industry demographic filters; HUMAINE human-AI evaluation tooling for measuring trust calibration, automation complacency, and model safety perceptions; attention-check and bot-prevention controls.",
-      "howResearchersUse": "Scholars connect Prolific to oTree or Qualtrics to run preregistered randomized trials on realistic writing, coding, or managerial evaluation tasks with stratified professional cohorts."
+      "howResearchersUse": "Scholars connect Prolific to oTree or Qualtrics to run preregistered randomized trials on realistic writing, coding, or managerial evaluation tasks with stratified professional cohorts.",
+      "modalGroups": {
+        "whyUsedPoints": [
+          "Stratified Occupational Pre-Screening: Connects scholars with verified domain professionals (engineers, managers, clinicians) rather than generic convenience pools.",
+          "Human-AI Evaluation Tooling: HUMAINE infrastructure supports structured evaluation of trust calibration, model safety perceptions, and human-in-the-loop quality."
+        ],
+        "whereItHelpsPoints": [
+          "Randomized Adoption Trials: Recruiting targeted knowledge-worker cohorts for preregistered writing, coding, or managerial evaluation experiments.",
+          "Psychometric Scale Validation: Validating extended TAM, UTAUT, and AI governance trust instruments across industry verticals and experience strata."
+        ],
+        "workflowArchitecture": [
+          {
+            "stage": "1. Define Stratified Sample",
+            "detail": "Configure occupational, industry, managerial-tenure, and language pre-screeners aligned with preregistered power calculations."
+          },
+          {
+            "stage": "2. Link Survey or Lab Engine",
+            "detail": "Route verified participant IDs seamlessly into oTree or Qualtrics with custom completion codes and fair hourly compensation."
+          },
+          {
+            "stage": "3. Enforce Attention & Quality Gates",
+            "detail": "Deploy instructional manipulation checks, AI-copied response detectors, and HUMAINE evaluation rubrics."
+          },
+          {
+            "stage": "4. Audit & Analyze Cohort",
+            "detail": "Verify demographic balance, inspect attrition across treatment arms, and archive anonymized participant metadata for replication."
+          }
+        ],
+        "topicLeveragePoints": [
+          "Ecological Validity Gains: Testing algorithmic management or coding assistants on practicing software engineers and managers overcomes student-sample critiques.",
+          "Cross-Domain Assurance Reach: Serves Technology Adoption, Frameworks, Agentic Organizing, and AI Governance evaluations simultaneously."
+        ],
+        "limitationsAndFuture": [
+          "LLM-Assisted Respondent Risk: Participants increasingly try using external LLMs on open-ended tasks; implement copy-paste telemetry, bespoke interactive tasks, and behavioral checks.",
+          "Selection & Platform Saturation: Frequent gig-platform respondents may exhibit survey fatigue or self-selection bias; triangulate key findings with field partner samples."
+        ]
+      }
     },
     {
       "id": "tool-qualtrics",
@@ -254,7 +662,43 @@
       "whyUsed": "Enterprise-grade academic survey and experimental vignette platform supporting complex randomization blocks, longitudinal panels, and institutional IRB compliance.",
       "whereItHelps": "Administering multi-wave TAM/UTAUT/CFIR organizational readiness surveys, randomized scenario experiments on algorithmic management, and pre-deployment attitude tracking.",
       "topicFeatures": "Embedded experimental randomization and piping; longitudinal panel contact triggers for pre/post technology rollout waves; Synthetic Personas pre-testing and AI text analytics on open-ended responses.",
-      "howResearchersUse": "Organizational researchers deploy multi-wave Qualtrics instruments at T1 (pre-rollout), T2 (30 days), and T3 (90 days) across partner firms to separate initial novelty compliance from sustained perceived usefulness."
+      "howResearchersUse": "Organizational researchers deploy multi-wave Qualtrics instruments at T1 (pre-rollout), T2 (30 days), and T3 (90 days) across partner firms to separate initial novelty compliance from sustained perceived usefulness.",
+      "modalGroups": {
+        "whyUsedPoints": [
+          "Institutional Survey & Vignette Standard: Enterprise-grade survey engine trusted by university IRBs for complex randomization, piping, and secure data storage.",
+          "Longitudinal Panel Tracking: Automated contact triggers support multi-wave organizational surveys tracking attitudes before and after technology rollouts."
+        ],
+        "whereItHelpsPoints": [
+          "Multi-Wave Readiness Studies: Administering T1/T2/T3 TAM, UTAUT, and CFIR panels inside partner firms to track habituation versus disillusionment.",
+          "Factorial Scenario Experiments: Randomizing vignettes on algorithmic supervision, transparency cues, and human-override accountability."
+        ],
+        "workflowArchitecture": [
+          {
+            "stage": "1. Architect Survey & Randomizer",
+            "detail": "Program validated psychometric scales, embedded data flags, and balanced block randomizers in Qualtrics Survey Flow."
+          },
+          {
+            "stage": "2. Pre-Test & Pilot Instrumentation",
+            "detail": "Validate branching logic and item clarity using Synthetic Personas and small-N cognitive pre-tests before field launch."
+          },
+          {
+            "stage": "3. Deploy Multi-Wave Panels",
+            "detail": "Distribute tokenized institutional links across baseline and post-rollout waves while enforcing IRB consent and anonymity keys."
+          },
+          {
+            "stage": "4. Export & Validate Psychometrics",
+            "detail": "Export coded numeric datasets into R lavaan, SmartPLS 4, or Stata for CFA, invariance testing, and panel modeling."
+          }
+        ],
+        "topicLeveragePoints": [
+          "Pre/Post Rollout Separation: Longitudinal panel IDs let adoption researchers disentangle initial mandate compliance from sustained perceived usefulness.",
+          "Integrated Text Analytics: Built-in open-ended coding tools help surface unanticipated worker workarounds during large-N organizational surveys."
+        ],
+        "limitationsAndFuture": [
+          "Common Method Bias Hazard: Collecting predictor and outcome Likert scales in a single cross-sectional Qualtrics wave invites common method variance; separate waves or link behavioral outcomes.",
+          "Synthetic Pre-Test Guardrail: Synthetic Personas help catch confusing survey wording but must never substitute for genuine human psychometric estimation."
+        ]
+      }
     },
     {
       "id": "tool-stata",
@@ -275,7 +719,43 @@
       "whyUsed": "Gold-standard statistical software in management, economics, and IS for panel econometrics, staggered difference-in-differences, and reproducible causal identification.",
       "whereItHelps": "Estimating firm-level and worker-level productivity effects of staggered AI rollouts, heterogeneity across tenure quintiles, and labor-market vacancy shifts.",
       "topicFeatures": "Native `xthdidregress` / `didregress` for staggered adoption designs; H2OML integration for causal forest and CATE heterogeneity estimation; PyStata bridge for combining Python ML embeddings with econometric regressions.",
-      "howResearchersUse": "Applied economists write version-controlled `.do` pipelines in Stata to analyze millions of customer-support tickets, GitHub commits, or firm-level AI adoption panels with rigorous robustness checks and publication tables."
+      "howResearchersUse": "Applied economists write version-controlled `.do` pipelines in Stata to analyze millions of customer-support tickets, GitHub commits, or firm-level AI adoption panels with rigorous robustness checks and publication tables.",
+      "modalGroups": {
+        "whyUsedPoints": [
+          "Causal Identification Benchmark: De facto standard in applied economics, strategy, and IS for panel econometrics, fixed effects, and staggered difference-in-differences.",
+          "Hybrid ML-Econometric Bridge: StataNow H2OML and PyStata integrate causal forests and Python text/code embeddings directly into disciplined `.do` pipelines."
+        ],
+        "whereItHelpsPoints": [
+          "Staggered AI Rollout Evaluation: Estimating worker productivity, quality, and tenure-heterogeneity effects across phased enterprise GenAI deployments.",
+          "Labor & Vacancy Shifts: Analyzing large administrative or job-posting panels with high-dimensional fixed effects and clustered inference."
+        ],
+        "workflowArchitecture": [
+          {
+            "stage": "1. Structure Master Do-File",
+            "detail": "Organize reproducible `.do` pipelines separating raw data ingestion, panel construction, balance diagnostics, and estimation."
+          },
+          {
+            "stage": "2. Implement Identification Design",
+            "detail": "Run `xthdidregress` or `didregress` for staggered adoption cohorts alongside event-study pre-trend plots and placebo checks."
+          },
+          {
+            "stage": "3. Estimate Heterogeneity via PyStata",
+            "detail": "Bridge Python embeddings or H2OML causal forests into Stata to quantify conditional average treatment effects across skill quintiles."
+          },
+          {
+            "stage": "4. Export Publication Tables",
+            "detail": "Generate deterministic LaTeX/Word regression tables via `esttab` or `collect` with full log files archived for journal replication."
+          }
+        ],
+        "topicLeveragePoints": [
+          "Native Staggered DiD Diagnostics: Prevents two-way fixed effects (TWFE) negative-weighting bias in empirical Technology Adoption panels.",
+          "Scale & Auditability: Handles millions of support tickets, commit logs, or firm-year observations with transparent command logs demanded by top reviewers."
+        ],
+        "limitationsAndFuture": [
+          "Proprietary Licensing Barrier: Commercial Stata licenses can restrict open replication for under-resourced reviewers; document package versions (`which`) and consider parallel R scripts when feasible.",
+          "Pre-Trend & SUTVA Vigilance: Even modern `xthdidregress` estimators fail if early adopters spill AI artifacts onto control units; explicitly test network interference."
+        ]
+      }
     },
     {
       "id": "tool-nvivo",
@@ -297,7 +777,43 @@
       "whyUsed": "Leading qualitative data analysis suite supporting deep inductive coding, inter-coder reliability auditing, and traceable theoretical abstraction across field studies.",
       "whereItHelps": "Analyzing semi-structured interviews and ethnographic field notes on algorithmic control, invisible knowledge work, epistemic resistance, and technology-in-practice.",
       "topicFeatures": "Hierarchical node/code matrices aligned with Gioia methodology; inter-rater Cohen's kappa calculation across co-authors; AURA AI assistant for traceable transcript summarization and codebook suggestions requiring researcher confirmation.",
-      "howResearchersUse": "Qualitative management scholars import hundreds of transcribed interviews with clinicians, engineers, or platform workers to iteratively code first-order informant terms into second-order socio-technical mechanisms."
+      "howResearchersUse": "Qualitative management scholars import hundreds of transcribed interviews with clinicians, engineers, or platform workers to iteratively code first-order informant terms into second-order socio-technical mechanisms.",
+      "modalGroups": {
+        "whyUsedPoints": [
+          "Inductive Coding & Gioia Rigor: Supports deep hierarchical node structures linking first-order informant terms to second-order socio-technical mechanisms.",
+          "Inter-Coder Auditability: Built-in Cohen's kappa matrices and coding-comparison queries verify interpretive consistency across multi-author qualitative teams."
+        ],
+        "whereItHelpsPoints": [
+          "Ethnographic & Interview Fieldwork: Analyzing semi-structured interviews on algorithmic control, invisible knowledge work, and epistemic resistance.",
+          "Technology-in-Practice Studies: Tracking how workarounds, shadow AI use, and professional norms evolve across multi-site field notes."
+        ],
+        "workflowArchitecture": [
+          {
+            "stage": "1. Ingest & Organize Field Corpus",
+            "detail": "Import anonymized interview transcripts, observation logs, and organizational artifacts with case attributes (role, tenure, site)."
+          },
+          {
+            "stage": "2. Build First-Order Codebook",
+            "detail": "Code informant-centric passages iteratively while using AURA AI only for human-confirmed transcript summaries and candidate prompts."
+          },
+          {
+            "stage": "3. Audit Reliability & Matrix Queries",
+            "detail": "Compute inter-coder kappa scores across team members and run matrix coding queries across roles or deployment phases."
+          },
+          {
+            "stage": "4. Abstract Theoretical Mechanisms",
+            "detail": "Consolidate second-order themes and aggregate dimensions with unbroken hyperlinks back to verbatim field quotes."
+          }
+        ],
+        "topicLeveragePoints": [
+          "Traceable AURA Assistance: Accelerates initial transcript navigation while requiring explicit scholar confirmation so theoretical insight stays researcher-led.",
+          "Cross-Case Pattern Comparison: Matrix queries let Adoption and Socio-Technical scholars compare resistance patterns between veteran specialists and junior staff."
+        ],
+        "limitationsAndFuture": [
+          "Data Sovereignty & Cloud Check: Verify institutional ethics approval and local versus cloud processing settings before activating AURA AI features on sensitive field transcripts.",
+          "Avoid Mechanical Code Counts: High inter-coder kappa does not rescue shallow thematic labeling; anchor abstraction in processual theory and deviant-case analysis."
+        ]
+      }
     },
     {
       "id": "tool-maxqda",
@@ -319,7 +835,43 @@
       "whyUsed": "Mixed-methods qualitative software featuring on-device Local AI execution so researchers with strict NDA or IRB human-subjects restrictions never transmit data to cloud LLMs.",
       "whereItHelps": "Proprietary corporate field studies of AI rollout, hospital/clinical implementation science (CFIR), and mixed-methods triangulation linking survey scores with interview codes.",
       "topicFeatures": "Local AI routing through offline/local language models for zero-cloud-leakage coding; joint displays linking quantitative adoption metrics to qualitative quotes; automated subcode and memo synthesis.",
-      "howResearchersUse": "Field researchers studying sensitive enterprise or surgical AI deployments use MAXQDA Local AI to accelerate initial segment coding offline while maintaining full institutional ethics compliance."
+      "howResearchersUse": "Field researchers studying sensitive enterprise or surgical AI deployments use MAXQDA Local AI to accelerate initial segment coding offline while maintaining full institutional ethics compliance.",
+      "modalGroups": {
+        "whyUsedPoints": [
+          "Zero-Cloud Local AI Option: Executes AI-assisted segment coding and memo drafting via offline/local language models so sensitive field data never leaves the researcher's device.",
+          "Mixed-Methods Joint Displays: Seamlessly integrates quantitative survey scores and adoption metrics alongside qualitative interview segments."
+        ],
+        "whereItHelpsPoints": [
+          "NDA & IRB-Restricted Field Sites: Studying proprietary corporate AI deployments, defense engineering teams, or hospital clinical workflows (CFIR).",
+          "Mixed-Methods Triangulation: Linking employee TAM/UTAUT survey subscales directly to qualitative explanations of friction or trust breakdown."
+        ],
+        "workflowArchitecture": [
+          {
+            "stage": "1. Configure Offline Local AI",
+            "detail": "Enable MAXQDA Local AI execution mode inside an encrypted project container meeting strict IRB and NDA data-residency rules."
+          },
+          {
+            "stage": "2. Link Mixed-Methods Cases",
+            "detail": "Import interview transcripts paired with quantitative demographic, survey, and usage-metric variables per informant or organization."
+          },
+          {
+            "stage": "3. Execute Human-Verified Coding",
+            "detail": "Run local AI subcode and summary suggestions segment by segment, reviewing and refining every generated memo manually."
+          },
+          {
+            "stage": "4. Generate Joint Displays",
+            "detail": "Build mixed-methods matrices and visual code-relations displays linking empirical outcome tiers with illustrative field quotes."
+          }
+        ],
+        "topicLeveragePoints": [
+          "Clinical & Enterprise Compliance: Removes the primary ethics barrier preventing qualitative adoption scholars from using AI acceleration on sensitive interviews.",
+          "Quantitative-Qualitative Synthesis: Ideal for CFIR and socio-technical evaluations combining structured readiness scores with rich contextual narratives."
+        ],
+        "limitationsAndFuture": [
+          "Local Hardware Footprint: Running on-device Local AI models demands sufficient workstation RAM/GPU capacity; benchmark throughput before large-corpus deadlines.",
+          "Mixed-Methods Integration Depth: Joint displays only add explanatory value when quantitative groupings and qualitative codes map onto shared theoretical constructs."
+        ]
+      }
     },
     {
       "id": "tool-atlasti",
@@ -341,7 +893,43 @@
       "whyUsed": "Visual network-centric qualitative analysis platform ideal for building relational grounded-theory diagrams of human-material imbrication and organizational routines.",
       "whereItHelps": "Mapping how flexible technological affordances and constraints reshape organizational roles, professional identity, and socio-technical structuration.",
       "topicFeatures": "Intentional AI Coding steered by explicit research questions; visual code-co-occurrence network editors; Model Context Protocol (MCP) hooks allowing controlled external assistant queries within project boundaries.",
-      "howResearchersUse": "Organization theorists construct visual relational networks connecting observed workplace workarounds, artifact constraints, and managerial interventions across multi-site field data."
+      "howResearchersUse": "Organization theorists construct visual relational networks connecting observed workplace workarounds, artifact constraints, and managerial interventions across multi-site field data.",
+      "modalGroups": {
+        "whyUsedPoints": [
+          "Visual Grounded-Theory Networks: Specializes in relational network diagrams mapping how material artifacts, organizational routines, and actor strategies imbricate.",
+          "Question-Steered AI & MCP Hooks: Combines Intentional AI Coding guided by explicit research questions with emerging Model Context Protocol (MCP) project boundaries."
+        ],
+        "whereItHelpsPoints": [
+          "Affordance & Structuration Studies: Visualizing how flexible AI tools create enabling affordances and unanticipated constraints across workgroups.",
+          "Abductive Theory Building: Tracing co-occurrence and causal links among workarounds, managerial interventions, and professional identity shifts."
+        ],
+        "workflowArchitecture": [
+          {
+            "stage": "1. Anchor Research Questions",
+            "detail": "Import multi-site field documents and define explicit research questions and theoretical sensitizing concepts inside the project."
+          },
+          {
+            "stage": "2. Run Intentional AI & Manual Coding",
+            "detail": "Steer Intentional AI Coding toward specific conceptual lenses while manually coding nuanced socio-material practices and quotations."
+          },
+          {
+            "stage": "3. Construct Relational Networks",
+            "detail": "Build interactive Network Views linking codes with typed semantic relations (e.g., triggers, constrains, enables workaround)."
+          },
+          {
+            "stage": "4. Query via Scoped MCP & Export",
+            "detail": "Inspect code-co-occurrence tables and controlled MCP queries to export traceable grounded-theory diagrams for manuscripts."
+          }
+        ],
+        "topicLeveragePoints": [
+          "Typed Relational Semantics: Goes beyond flat code trees to formalize socio-technical imbrication and mutual-shaping relationships.",
+          "Controlled External Assistant Hooks: MCP integration lets scholars interrogate project memos cleanly without losing quotation provenance."
+        ],
+        "limitationsAndFuture": [
+          "Diagram Complexity Creep: Network Views can quickly become unreadable hairballs; prune visual graphs to core theoretical mechanisms before publication.",
+          "AI Governance Verification: Audit whether Intentional AI or MCP connectors invoke external endpoints when working with restricted human-subjects datasets."
+        ]
+      }
     },
     {
       "id": "tool-smartpls",
@@ -363,7 +951,43 @@
       "whyUsed": "De facto standard for Partial Least Squares Structural Equation Modeling (PLS-SEM) in Information Systems and Technology Management journals.",
       "whereItHelps": "Estimating complex extended TAM, UTAUT/UTAUT2, Task-Technology Fit, and DeLone & McLean IS Success models with formative constructs and interaction moderators.",
       "topicFeatures": "Graphical path-model builder with bootstrapping, HTMT discriminant validity, VIF collinearity diagnostics, PLSpredict out-of-sample predictive power, and multi-group analysis (MGA) across adopter segments.",
-      "howResearchersUse": "IS and management scholars test multi-construct adoption hypotheses on organizational survey data, validating reliability, convergent validity, and conditional indirect effects across firm sizes or experience levels."
+      "howResearchersUse": "IS and management scholars test multi-construct adoption hypotheses on organizational survey data, validating reliability, convergent validity, and conditional indirect effects across firm sizes or experience levels.",
+      "modalGroups": {
+        "whyUsedPoints": [
+          "IS & Management PLS-SEM Standard: Provides an end-to-end graphical workflow tailored to composite structural equation modeling in MISQ, ISR, and tech management journals.",
+          "Comprehensive Diagnostic Suite: Automates bootstrapping, HTMT discriminant validity, VIF collinearity, PLSpredict out-of-sample checks, and multi-group analysis (MGA)."
+        ],
+        "whereItHelpsPoints": [
+          "Complex Adoption Path Models: Estimating extended TAM, UTAUT/UTAUT2, Task-Technology Fit, and DeLone & McLean IS Success models with formative constructs.",
+          "Moderated Mediation & Segment Tests: Comparing structural path strengths across firm sizes, adopter cohorts, or experience strata."
+        ],
+        "workflowArchitecture": [
+          {
+            "stage": "1. Specify Measurement Model",
+            "detail": "Map reflective and formative indicators onto latent constructs and distinguish composite versus common-factor theoretical assumptions."
+          },
+          {
+            "stage": "2. Audit Outer Model Validity",
+            "detail": "Evaluate outer loadings, CR/rho_A reliability, AVE convergent validity, and HTMT (<0.85/0.90) discriminant thresholds."
+          },
+          {
+            "stage": "3. Estimate Structural Paths",
+            "detail": "Run bias-corrected bootstrapping (5,000+ resamples), check inner VIF collinearity, and evaluate conditional indirect effects."
+          },
+          {
+            "stage": "4. Validate Out-of-Sample & MGA",
+            "detail": "Execute PLSpredict cross-validation and MICOM measurement invariance before interpreting multi-group path differences."
+          }
+        ],
+        "topicLeveragePoints": [
+          "Predictive-Explanatory Balance: Bridges theoretical explanation with out-of-sample predictive power (PLSpredict) prioritized by contemporary IS editors.",
+          "Rapid Model Prototyping: Allows doctoral and faculty teams to visualize higher-order constructs and interaction slopes cleanly."
+        ],
+        "limitationsAndFuture": [
+          "Endogeneity & Common Method Pitfalls: PLS-SEM cannot fix cross-sectional self-report bias or omitted variables; supplement with Gaussian copula checks and temporal separation.",
+          "Reproducibility Transparency: Because GUI clicks are harder to audit than code, export full model reports and pair with scripted R SEMinR files when journals require open code."
+        ]
+      }
     },
     {
       "id": "tool-r-lavaan-seminr",
@@ -385,7 +1009,43 @@
       "whyUsed": "Gold-standard open-source R ecosystem (`lavaan` for covariance-based SEM and `SEMinR` for composite PLS-SEM) ensuring fully scripted, peer-auditable psychometric modeling.",
       "whereItHelps": "Confirmatory Factor Analysis (CFA), measurement invariance testing across cultures or cohorts, and rigorous CB-SEM / PLS-SEM comparison in top-tier MISQ/ISR submissions.",
       "topicFeatures": "Full-information maximum likelihood (FIML), robust Satorra-Bentler standard errors, multi-group invariance testing (configural/metric/scalar), and syntax-driven higher-order construct specification in `SEMinR`.",
-      "howResearchersUse": "Quantitative IS methodologists publish open R Markdown / Quarto scripts using `lavaan` and `SEMinR` so reviewers can reproduce every fit index (CFI, RMSEA, SRMR) and structural path directly."
+      "howResearchersUse": "Quantitative IS methodologists publish open R Markdown / Quarto scripts using `lavaan` and `SEMinR` so reviewers can reproduce every fit index (CFI, RMSEA, SRMR) and structural path directly.",
+      "modalGroups": {
+        "whyUsedPoints": [
+          "Fully Scripted Open-Science SEM: Pairs `lavaan` (covariance-based SEM) and `SEMinR` (composite PLS-SEM) in reproducible R scripts inspectable by any peer reviewer.",
+          "Psychometric Invariance Rigor: Native support for configural, metric, and scalar measurement invariance plus robust Satorra-Bentler standard errors and FIML."
+        ],
+        "whereItHelpsPoints": [
+          "Top-Tier Psychometric Validation: Conducting rigorous Confirmatory Factor Analysis (CFA) and cross-cultural invariance testing in MISQ/ISR submissions.",
+          "Methodological Benchmarking: Comparing CB-SEM and PLS-SEM structural estimates side-by-side on identical organizational survey datasets."
+        ],
+        "workflowArchitecture": [
+          {
+            "stage": "1. Script Measurement Syntax",
+            "detail": "Specify latent factor equations in `lavaan` or composite/higher-order constructs in `SEMinR` inside a Quarto or R Markdown notebook."
+          },
+          {
+            "stage": "2. Test CFA & Invariance Ladder",
+            "detail": "Evaluate global fit (CFI, TLI, RMSEA, SRMR) and run multi-group configural, metric, and scalar invariance constraints."
+          },
+          {
+            "stage": "3. Estimate & Bootstrap Paths",
+            "detail": "Fit structural regressions using FIML for missing data and robust standard errors or 10,000-sample SEMinR bootstraps."
+          },
+          {
+            "stage": "4. Publish Executable Archive",
+            "detail": "Lock package versions with `renv` and deposit the self-contained script and anonymized correlation/data matrix in public repositories."
+          }
+        ],
+        "topicLeveragePoints": [
+          "Reviewer-Auditable Transparency: Eliminates black-box GUI ambiguity by making every covariance constraint, modification index, and seed explicit in code.",
+          "Unified Factor-Composite Stack: Enables Socio-Technical Frameworks scholars to match estimator choice (`lavaan` vs. `SEMinR`) directly to construct epistemology."
+        ],
+        "limitationsAndFuture": [
+          "Modification Index Overfitting: Iteratively freeing correlated error residuals to chase CFI > 0.95 capitalizes on sample noise; justify any respecification theoretically and cross-validate.",
+          "Convergence & Sample Size Sensitivity: Complex CB-SEM models in `lavaan` can fail to converge on small organizational samples without careful scaling or composite estimation."
+        ]
+      }
     },
     {
       "id": "tool-fsqca",
@@ -407,7 +1067,43 @@
       "whyUsed": "Set-theoretic configurational analysis tool that uncovers multiple equifinal combinations ('recipes') of technological, organizational, and environmental conditions driving adoption or innovation.",
       "whereItHelps": "Evaluating TOE, CFIR, and dynamic capability frameworks where linear net-effects regressions fail to capture conjunctural causation and asymmetric barriers.",
       "topicFeatures": "Fuzzy-set calibration (direct/indirect thresholds), truth-table minimization via Quine-McCluskey algorithm, necessity/sufficiency consistency and coverage diagnostics, and intermediate vs. parsimonious solutions.",
-      "howResearchersUse": "Innovation and IS researchers calibrate firm readiness, leadership support, and external pressure variables into fuzzy sets to identify distinct causal configurations separating high-adoption firms from laggards."
+      "howResearchersUse": "Innovation and IS researchers calibrate firm readiness, leadership support, and external pressure variables into fuzzy sets to identify distinct causal configurations separating high-adoption firms from laggards.",
+      "modalGroups": {
+        "whyUsedPoints": [
+          "Set-Theoretic Equifinality Modeling: Uncovers multiple distinct combinations (\"recipes\") of causal conditions sufficient to produce high adoption or innovation outcomes.",
+          "Asymmetric Causality Capture: Models how conditions explaining successful AI implementation differ asymmetrically from conditions driving non-adoption or failure."
+        ],
+        "whereItHelpsPoints": [
+          "TOE & CFIR Configuration Studies: Evaluating how technological readiness, leadership support, and regulatory pressure combine across heterogeneous firms.",
+          "Medium-N Comparative Research: Bridging small-N qualitative case depth and large-N regression when sample sizes (N = 20–150 organizations) constrain interaction terms."
+        ],
+        "workflowArchitecture": [
+          {
+            "stage": "1. Calibrate Fuzzy Sets",
+            "detail": "Define theoretically anchored full-membership, crossover, and non-membership thresholds to transform raw metrics into [0, 1] set scores."
+          },
+          {
+            "stage": "2. Test Necessary Conditions",
+            "detail": "Run necessity analysis checking whether any single organizational or environmental condition exceeds 0.90 consistency."
+          },
+          {
+            "stage": "3. Construct & Minimize Truth Table",
+            "detail": "Set frequency and raw/PRI consistency cutoffs, then apply Quine-McCluskey minimization with explicit directional expectations."
+          },
+          {
+            "stage": "4. Interpret Parsimonious vs. Intermediate",
+            "detail": "Report core versus peripheral conditions using Fiss notation and run sensitivity checks on alternative calibration anchors."
+          }
+        ],
+        "topicLeveragePoints": [
+          "Conjunctural TOE Insights: Explains why two firms with opposite resource profiles achieve comparable digital transformation outcomes via different configuration paths.",
+          "Mixed-Method Case Dialogue: Keeps scholars close to individual organizational cases rather than reducing firms to average net effects."
+        ],
+        "limitationsAndFuture": [
+          "Calibration Subjectivity Risk: Arbitrary percentile thresholds or shifting the 0.50 crossover point dramatically alters truth-table solutions; anchor thresholds substantively and test robustness.",
+          "Limited-Diversity & Software Limits: Desktop fsQCA handles static cross-sections well, whereas large-N or panel QCA scholars increasingly supplement with R `QCA` and `SetMethods` packages."
+        ]
+      }
     },
     {
       "id": "tool-covidence",
@@ -429,7 +1125,43 @@
       "whyUsed": "Collaborative systematic-review governance platform enforcing blinded dual-reviewer screening, conflict resolution, and PRISMA flow-diagram auditing.",
       "whereItHelps": "Multi-author systematic reviews of CFIR 2.0 / RE-AIM technology implementations, Greenhalgh-style service diffusion syntheses, and organizational AI adoption meta-reviews.",
       "topicFeatures": "Blinded title/abstract and full-text voting; customizable PICO/CFIR data-extraction templates; automated deduplication and real-time PRISMA flow generation.",
-      "howResearchersUse": "Research teams upload deduplicated search exports from OpenAlex/Scopus into Covidence, independently screen thousands of candidate papers, and resolve inclusion disagreements before quantitative synthesis."
+      "howResearchersUse": "Research teams upload deduplicated search exports from OpenAlex/Scopus into Covidence, independently screen thousands of candidate papers, and resolve inclusion disagreements before quantitative synthesis.",
+      "modalGroups": {
+        "whyUsedPoints": [
+          "Blinded Dual-Reviewer Governance: Enforces independent title/abstract and full-text screening with structured conflict resolution across multi-author teams.",
+          "Automated PRISMA Compliance: Generates real-time deduplication logs and audit-ready PRISMA flow diagrams demanded by systematic review editors."
+        ],
+        "whereItHelpsPoints": [
+          "Implementation Science Reviews: Synthesizing CFIR 2.0, RE-AIM, and Greenhalgh-style healthcare and organizational diffusion studies.",
+          "Meta-Analytic Scoping Governance: Managing screening across thousands of candidate records pulled from OpenAlex, Scopus, and Web of Science."
+        ],
+        "workflowArchitecture": [
+          {
+            "stage": "1. Import & Deduplicate Exports",
+            "detail": "Upload RIS/XML search results from multiple databases into Covidence to remove duplicate records automatically."
+          },
+          {
+            "stage": "2. Execute Blinded Dual Screening",
+            "detail": "Have two independent reviewers vote on titles/abstracts against preregistered inclusion/exclusion rules, resolving conflicts transparently."
+          },
+          {
+            "stage": "3. Complete Full-Text & Extraction",
+            "detail": "Assess full-text eligibility, log explicit exclusion reasons, and populate customizable PICO/CFIR data-extraction forms."
+          },
+          {
+            "stage": "4. Export PRISMA & Dataset",
+            "detail": "Download publication-ready PRISMA flow counts and clean consensus extraction tables for quantitative or narrative synthesis."
+          }
+        ],
+        "topicLeveragePoints": [
+          "Audit-Proof Team Coordination: Eliminates error-prone shared spreadsheets when distributed faculty and PhD co-authors screen large literature pools.",
+          "Domain Template Flexibility: Supports custom socio-technical extraction fields such as level of analysis, theoretical lens, and institutional setting."
+        ],
+        "limitationsAndFuture": [
+          "Commercial Subscription Cost: Requires institutional or grant licensing beyond small trial reviews; plan budget or open-source alternatives for unfunded solo projects.",
+          "Search Quality Dependency: Covidence governs screening rigor but cannot rescue narrow or poorly constructed search strings imported from upstream bibliographic databases."
+        ]
+      }
     },
     {
       "id": "tool-vosviewer",
@@ -452,7 +1184,43 @@
       "whyUsed": "Standard scientometric visualization software for mapping co-citation clusters, bibliographic coupling, and temporal keyword evolution across scholarly domains.",
       "whereItHelps": "Tracing how diffusion paradigms (TAM -> UTAUT -> STS/CFIR) or modularity scholarship (Baldwin & Clark -> platform ecosystems) split, merge, and evolve over decades.",
       "topicFeatures": "Direct OpenAlex API querying without legacy proprietary export bottlenecks; modularity-based clustering; time-overlay visualizations showing emerging research fronts.",
-      "howResearchersUse": "Professors and PhD students generate co-citation and term-co-occurrence maps for state-of-the-field review articles to empirically demonstrate paradigm shifts across decades."
+      "howResearchersUse": "Professors and PhD students generate co-citation and term-co-occurrence maps for state-of-the-field review articles to empirically demonstrate paradigm shifts across decades.",
+      "modalGroups": {
+        "whyUsedPoints": [
+          "Standard Scientometric Mapping: Industry-benchmark software for visualizing co-citation networks, bibliographic coupling, and temporal keyword clusters.",
+          "Direct OpenAlex API Integration: Queries open scholarly metadata directly without requiring costly proprietary export bottlenecks."
+        ],
+        "whereItHelpsPoints": [
+          "Paradigm Evolution Reviews: Tracing how adoption theories (TAM -> UTAUT -> STS/CFIR) or modularity research split and converge over decades.",
+          "Research Front Identification: Using time-overlay coloring to pinpoint emerging clusters in agentic organizing and AI governance."
+        ],
+        "workflowArchitecture": [
+          {
+            "stage": "1. Query OpenAlex or Bibliographic Files",
+            "detail": "Pull curated corpus records via the built-in OpenAlex connector or standardized Scopus/Web of Science exports."
+          },
+          {
+            "stage": "2. Clean & Normalize Thesaurus",
+            "detail": "Apply custom thesaurus files to merge author initials, British/American spellings, and synonymous constructs (e.g., GenAI vs. generative AI)."
+          },
+          {
+            "stage": "3. Compute Modularity Clustering",
+            "detail": "Configure citation/co-occurrence thresholds and VOS layout attraction/repulsion parameters to generate interpretable clusters."
+          },
+          {
+            "stage": "4. Interpret & Export Overlay Maps",
+            "detail": "Analyze cluster exemplars, capture high-resolution network and average-year overlays, and pair visuals with close qualitative reading."
+          }
+        ],
+        "topicLeveragePoints": [
+          "Empirical Landscape Legitimacy: Gives state-of-the-field review articles quantitative bibliometric backing across Socio-Technical and Systems Innovation literatures.",
+          "Temporal Shift Detection: Overlay maps vividly reveal when older mechanistic paradigms give way to human-AI and governance research fronts."
+        ],
+        "limitationsAndFuture": [
+          "Garbage-In Thesaurus Pitfall: Uncleaned keyword synonyms and disambiguation errors distort cluster boundaries; always inspect and curate a domain thesaurus file.",
+          "Descriptive Rather Than Explanatory: Co-citation clusters show intellectual structure but do not explain theoretical mechanisms—always synthesize underlying papers substantively."
+        ]
+      }
     },
     {
       "id": "tool-openalex",
@@ -475,7 +1243,43 @@
       "whyUsed": "Open, actively maintained catalog of hundreds of millions of scholarly works, authors, institutions, and citation links—replacing retired legacy graphs like Microsoft Academic Graph.",
       "whereItHelps": "Large-scale empirical studies of scientific knowledge diffusion, institutional AI adoption trends, and reproducible systematic review retrieval.",
       "topicFeatures": "Free high-throughput REST API and bulk snapshots; hierarchical concept/topic tagging; open-access status, funding, and institutional affiliation disambiguation.",
-      "howResearchersUse": "Computational social scientists and scientometricians query OpenAlex via Python/R or VOSviewer to construct open, replicable citation networks without paywalled database lock-in."
+      "howResearchersUse": "Computational social scientists and scientometricians query OpenAlex via Python/R or VOSviewer to construct open, replicable citation networks without paywalled database lock-in.",
+      "modalGroups": {
+        "whyUsedPoints": [
+          "Open Global Citation Graph: Catalogs hundreds of millions of works, authors, institutions, concepts, and citation links under CC0 open data—replacing retired legacy graphs.",
+          "Reproducible Programmatic Access: Free high-throughput REST API and bulk snapshots enable anyone to rerun and verify exact literature retrieval queries."
+        ],
+        "whereItHelpsPoints": [
+          "Knowledge Diffusion Econometrics: Measuring cross-disciplinary citation lags, institutional AI adoption trends, and open-access impact across fields.",
+          "Systematic Review Backbone: Building transparent, script-driven retrieval pipelines feeding Covidence, VOSviewer, or Python NLP clustering."
+        ],
+        "workflowArchitecture": [
+          {
+            "stage": "1. Prototype Query Filters",
+            "detail": "Test concept tags, publication years, venue filters, and institution IDs using the OpenAlex web explorer or API query parameters."
+          },
+          {
+            "stage": "2. Pull Corpus via Python/R API",
+            "detail": "Write paginated REST requests (with polite-pool email header) to retrieve full bibliographic metadata and referenced_works links."
+          },
+          {
+            "stage": "3. Validate Coverage & Disambiguate",
+            "detail": "Check venue completeness and author ROR/ORCID mappings against known benchmark papers in the target management or engineering subfield."
+          },
+          {
+            "stage": "4. Archive Query & Snapshot",
+            "detail": "Save exact API query strings, retrieval dates, and frozen JSON/Parquet snapshots so systematic reviews remain fully replicable."
+          }
+        ],
+        "topicLeveragePoints": [
+          "Zero Paywall Lock-In: Empowers computational social scientists and scientometricians to share complete retrieval code and citation networks openly.",
+          "Rich Institutional Linking: ROR affiliation and funder metadata allow empirical studies of industry-university collaboration and regional technology diffusion."
+        ],
+        "limitationsAndFuture": [
+          "Living Index Drift: Because OpenAlex continuously updates and re-indexes records, identical API queries run months apart yield different counts unless snapshots are frozen.",
+          "Metadata Completeness Variance: Abstract availability and niche conference indexing vary by publisher; cross-check critical systematic-review recall against domain indices."
+        ]
+      }
     },
     {
       "id": "tool-cam",
@@ -496,7 +1300,43 @@
       "whyUsed": "University-backed modeling environment built specifically for Design Structure Matrix (DSM), Domain Mapping Matrix (DMM), and complex engineering dependency analysis.",
       "whereItHelps": "Operationalizing Baldwin & Clark design rules, Sosa/Eppinger/Rowles architecture-organization alignment, and engineering change-propagation risk.",
       "topicFeatures": "Native DSM/DMM matrix editors; automated clustering and sequencing algorithms to uncover modular boundaries; Monte Carlo simulation of engineering task iteration and change cascades.",
-      "howResearchersUse": "Engineering systems researchers map component interfaces alongside team communication matrices in CAM to pinpoint architectural-organizational misalignments and calculate modularity indices."
+      "howResearchersUse": "Engineering systems researchers map component interfaces alongside team communication matrices in CAM to pinpoint architectural-organizational misalignments and calculate modularity indices.",
+      "modalGroups": {
+        "whyUsedPoints": [
+          "Purpose-Built DSM/DMM Environment: University-developed modeling suite crafted specifically for Design Structure Matrices, Domain Mapping Matrices, and Multi-Domain Matrices.",
+          "Change-Propagation Simulation: Pairs structural matrix clustering with Monte Carlo simulation of engineering task iteration and change cascades."
+        ],
+        "whereItHelpsPoints": [
+          "Operationalizing Modularity Theory: Measuring Baldwin & Clark design rules, component coupling, and Sosa/Eppinger/Rowles team-architecture alignment.",
+          "Systems Engineering Risk Analysis: Quantifying how interface changes propagate across interdependent hardware, software, and organizational boundaries."
+        ],
+        "workflowArchitecture": [
+          {
+            "stage": "1. Define Multi-Domain Entities",
+            "detail": "Construct product component, engineering task, and team communication domains inside a unified CAM project workspace."
+          },
+          {
+            "stage": "2. Populate Interface & Alignment Matrices",
+            "detail": "Encode technical dependencies (DSM) alongside organizational communication ties (DMM) derived from engineering audits or surveys."
+          },
+          {
+            "stage": "3. Cluster & Sequence Modules",
+            "detail": "Run built-in clustering and partitioning algorithms to expose tightly coupled modules, bus architectures, and cross-boundary integrators."
+          },
+          {
+            "stage": "4. Simulate Change Cascades",
+            "detail": "Execute Monte Carlo iteration and change-propagation runs to compute modularity indices and schedule-rework risk distributions."
+          }
+        ],
+        "topicLeveragePoints": [
+          "Direct Theory Operationalization: Translates abstract architectural mirroring and design-rule concepts into rigorous quantitative matrix metrics.",
+          "Cross-Domain Alignment Diagnostics: Visualizes structural mismatches where technical interfaces lack corresponding cross-team communication channels."
+        ],
+        "limitationsAndFuture": [
+          "Static Snapshot Constraint: Manual DSM elicitation captures architecture at one point in time; pair with PyDriller commit histories for longitudinal architectural drift.",
+          "Boundary Definition Sensitivity: Modularity indices depend heavily on the chosen component granularity—document decomposition rules explicitly for peer review."
+        ]
+      }
     },
     {
       "id": "tool-pydriller",
@@ -518,7 +1358,43 @@
       "whyUsed": "Python framework for Mining Software Repositories (MSR) that extracts commit histories, developer collaboration graphs, and structural code evolution from Git repositories.",
       "whereItHelps": "Testing Conway's Law and the Mirroring Hypothesis (MacCormack et al., Colfer & Baldwin), plus measuring real-world developer throughput shifts after AI coding-assistant adoption.",
       "topicFeatures": "Commit-by-commit traversal of diffs, modified files, cyclomatic complexity (via Lizard), and author-file co-modification edges convertible into architectural DSMs.",
-      "howResearchersUse": "Empirical software and strategy researchers mine hundreds of open-source or enterprise Git repositories with PyDriller to compute propagation cost, co-change coupling, and organizational mirroring metrics."
+      "howResearchersUse": "Empirical software and strategy researchers mine hundreds of open-source or enterprise Git repositories with PyDriller to compute propagation cost, co-change coupling, and organizational mirroring metrics.",
+      "modalGroups": {
+        "whyUsedPoints": [
+          "Scalable Git Repository Mining: Python framework automating commit-by-commit extraction of diffs, developer networks, and code-complexity metrics across repositories.",
+          "Mirroring Hypothesis Engine: Converts author-file modification histories directly into co-change coupling matrices and architectural-organizational DSMs."
+        ],
+        "whereItHelpsPoints": [
+          "Testing Conway's Law Empirically: Measuring propagation cost, architectural modularity, and organizational mirroring across open-source and enterprise codebases.",
+          "AI Coding Productivity Field Metrics: Tracking commit velocity, churn, rework, and cyclomatic complexity shifts following AI coding-assistant adoption."
+        ],
+        "workflowArchitecture": [
+          {
+            "stage": "1. Select & Clone Target Repos",
+            "detail": "Curate stratified Git repositories (matching language, governance model, or AI-adoption rollout dates) and pin commit ranges."
+          },
+          {
+            "stage": "2. Traverse Commits & Metrics",
+            "detail": "Iterate via `Repository()` to extract file-level additions/deletions, Lizard cyclomatic complexity, and normalized author identities."
+          },
+          {
+            "stage": "3. Build Bipartite & DSM Matrices",
+            "detail": "Construct developer-file bipartite graphs and temporal co-change matrices to compute modularity, propagation cost, and mirroring scores."
+          },
+          {
+            "stage": "4. Merge into Econometric Panels",
+            "detail": "Aggregate commit-window panels into Stata or R to estimate productivity, defect, or architectural-coupling shifts over time."
+          }
+        ],
+        "topicLeveragePoints": [
+          "Objective Behavioral Traces: Replaces self-reported developer surveys with granular, longitudinal software evolution records.",
+          "Unified Adoption-Architecture Bridge: Connects Systems Design modularity literature directly with empirical Technology Adoption impact studies."
+        ],
+        "limitationsAndFuture": [
+          "Developer Identity Fragmentation: Contributors frequently commit under multiple emails or bot accounts; apply rigorous alias resolution and squash-merge filtering.",
+          "Lines-of-Code Illusion: AI coding assistants inflate raw commit volume and churn without necessarily improving value; pair PyDriller metrics with code review, bug, or survival outcomes."
+        ]
+      }
     },
     {
       "id": "tool-codescene",
@@ -539,7 +1415,43 @@
       "whyUsed": "Behavioral software analytics platform combining version-control social patterns with code-health metrics to evaluate team-architecture alignment.",
       "whereItHelps": "Diagnosing Conway's Law violations, invisible temporal coupling across microservices/modules, and technical-debt drag in AI-accelerated engineering organizations.",
       "topicFeatures": "Automated hotspot and temporal-coupling detection across architectural components; team-ownership and knowledge-distribution maps; CodeHealth degradation tracking.",
-      "howResearchersUse": "Applied systems engineering researchers and industry-academic consortia analyze enterprise codebases with CodeScene to measure whether Inverse Conway team restructurings reduce cross-team coordination overhead."
+      "howResearchersUse": "Applied systems engineering researchers and industry-academic consortia analyze enterprise codebases with CodeScene to measure whether Inverse Conway team restructurings reduce cross-team coordination overhead.",
+      "modalGroups": {
+        "whyUsedPoints": [
+          "Socio-Technical Behavioral Analytics: Combines version-control social patterns (team ownership, knowledge distribution) with automated CodeHealth metrics.",
+          "Invisible Coupling Detection: Surfaces temporal coupling across files or microservices that change together even when static call graphs look decoupled."
+        ],
+        "whereItHelpsPoints": [
+          "Inverse Conway Diagnostics: Measuring whether team topology restructurings actually reduce cross-team coordination overhead and delivery friction.",
+          "AI-Era Technical Debt Tracking: Monitoring whether rapid GenAI code generation erodes maintainability and architectural health inside hotspots."
+        ],
+        "workflowArchitecture": [
+          {
+            "stage": "1. Connect Version-Control History",
+            "detail": "Ingest Git repositories and define team-membership mappings reflecting formal organizational squad boundaries."
+          },
+          {
+            "stage": "2. Map Hotspots & Temporal Coupling",
+            "detail": "Identify high-churn architectural bottlenecks and cross-boundary files exhibiting statistically linked co-commit patterns."
+          },
+          {
+            "stage": "3. Audit Team-Architecture Alignment",
+            "detail": "Overlay developer ownership and coordination-waste scores onto module hierarchies to spot Conway's Law misalignments."
+          },
+          {
+            "stage": "4. Track Longitudinal Health Shifts",
+            "detail": "Benchmark CodeHealth and coordination metrics pre- and post-reorganization or AI tooling rollout for industry-academic studies."
+          }
+        ],
+        "topicLeveragePoints": [
+          "Team Topologies Operationalization: Bridges software engineering telemetry with organizational design scholarship on modularity and coordination costs.",
+          "Industry Consortium Fit: Provides executive-legible diagnostics suited for collaborative university-enterprise empirical studies."
+        ],
+        "limitationsAndFuture": [
+          "Commercial Telemetry Transparency: Proprietary CodeHealth composite scores should be triangulated with open complexity and defect metrics for academic peer review.",
+          "Team-Mapping Currency: Stale HR team rosters distort ownership and coordination diagnostics; verify squad boundaries longitudinally across the study window."
+        ]
+      }
     },
     {
       "id": "tool-gephi",
@@ -561,7 +1473,43 @@
       "whyUsed": "Open-source graph exploration platform for computing network modularity, betweenness centrality, and structural holes in large socio-technical dependency graphs.",
       "whereItHelps": "Visualizing developer-module bipartite networks, organizational communication structures, platform API ecosystems, and institutional diffusion ties.",
       "topicFeatures": "Louvain modularity community detection; ForceAtlas2 spatialization exposing tightly coupled component clusters; dynamic timeline filtering for longitudinal network evolution.",
-      "howResearchersUse": "Scholars import adjacency matrices from CAM, PyDriller, or OpenAlex into Gephi to visually inspect structural bottlenecks, bridge actors, and architectural decoupling over product generations."
+      "howResearchersUse": "Scholars import adjacency matrices from CAM, PyDriller, or OpenAlex into Gephi to visually inspect structural bottlenecks, bridge actors, and architectural decoupling over product generations.",
+      "modalGroups": {
+        "whyUsedPoints": [
+          "Interactive Socio-Technical Graph Exploration: Open-source network engine computing Louvain modularity, betweenness centrality, and structural holes at scale.",
+          "Force-Directed Structural Clarity: ForceAtlas2 spatialization visually exposes tightly coupled architectural clusters, bus components, and organizational silos."
+        ],
+        "whereItHelpsPoints": [
+          "Developer-Module & API Ecosystems: Inspecting bipartite developer-component networks, platform dependency hubs, and architectural decoupling over releases.",
+          "Diffusion & Citation Topology: Visualizing bridge actors, institutional clusters, and knowledge bottlenecks exported from OpenAlex or field surveys."
+        ],
+        "workflowArchitecture": [
+          {
+            "stage": "1. Prepare Edge & Node Tables",
+            "detail": "Export clean directed/undirected adjacency lists and node attributes (team, release era, domain) from PyDriller, CAM, or OpenAlex."
+          },
+          {
+            "stage": "2. Compute Graph Statistics",
+            "detail": "Run modularity community detection, weighted degree, and betweenness centrality metrics inside Gephi's statistics engine."
+          },
+          {
+            "stage": "3. Spatialize & Filter Dynamics",
+            "detail": "Apply ForceAtlas2 layout with overlap prevention and configure timeline filters to inspect structural drift across product generations."
+          },
+          {
+            "stage": "4. Export Figures & Metrics",
+            "detail": "Export high-resolution SVG/PDF network figures for manuscripts alongside node-level centrality tables for regression analysis."
+          }
+        ],
+        "topicLeveragePoints": [
+          "Cross-Toolchain Visual Hub: Acts as the natural visualization and structural-metrics layer downstream of CAM, PyDriller, and OpenAlex.",
+          "Bridge-Actor Identification: Surfaces boundary-spanning engineers or institutions critical to knowledge transfer and socio-technical alignment."
+        ],
+        "limitationsAndFuture": [
+          "Visual Layout Subjectivity: Force-directed spatial layouts depend on random starting positions and tuning parameters; never infer quantitative distances solely from 2D visual placement.",
+          "Scripted Reproducibility Gap: Pair interactive Gephi exploration with Python `NetworkX` or R `igraph` scripts so reported modularity and centrality numbers are deterministically repeatable."
+        ]
+      }
     },
     {
       "id": "tool-mesa",
@@ -584,7 +1532,43 @@
       "whyUsed": "Modern Python agent-based modeling framework enabling researchers to pair computational organization and innovation simulations directly with Python ML, NetworkX, and SciPy ecosystems.",
       "whereItHelps": "Simulating NK fitness landscapes (Ethiraj & Levinthal), platform tipping dynamics, boundedly rational technology diffusion, and LLM-agent organizational behavior.",
       "topicFeatures": "BatchRunner parameter sweeps across thousands of seeds; NetworkX graph grids for structural mirroring simulations; direct integration with PyTorch/LLM APIs for generative agent experiments.",
-      "howResearchersUse": "Computational organization theorists formalize analytical propositions in Mesa, executing large parameter sweeps across modular vs. interdependent architectures to test emergent performance under turbulence."
+      "howResearchersUse": "Computational organization theorists formalize analytical propositions in Mesa, executing large parameter sweeps across modular vs. interdependent architectures to test emergent performance under turbulence.",
+      "modalGroups": {
+        "whyUsedPoints": [
+          "Python-Native ABM Ecosystem: Embeds agent-based modeling directly inside Python, enabling seamless linkage with NetworkX graphs, SciPy statistics, and LLM APIs.",
+          "High-Throughput Parameter Sweeps: BatchRunner executes thousands of stochastic simulation seeds across factorial experimental designs."
+        ],
+        "whereItHelpsPoints": [
+          "NK Landscapes & Modularity Theory: Simulating Ethiraj & Levinthal fitness landscapes, boundedly rational search, and architectural interdependence under turbulence.",
+          "Generative Agent Organizations: Modeling how LLM-backed agents coordinate, learn, or amplify cascades inside structured organizational networks."
+        ],
+        "workflowArchitecture": [
+          {
+            "stage": "1. Formalize Agent & Grid Rules",
+            "detail": "Define `Agent` decision heuristics, `Model` step schedules, and NetworkX interaction topologies matching theoretical propositions."
+          },
+          {
+            "stage": "2. Integrate ML or LLM Backends",
+            "detail": "Connect boundedly rational rules or optional PyTorch/LLM policy modules with explicit prompt logging and fallback controls."
+          },
+          {
+            "stage": "3. Execute BatchRunner Sweeps",
+            "detail": "Run multi-core factorial parameter sweeps across modularity levels, turbulence rates, and random seeds collecting DataCollector metrics."
+          },
+          {
+            "stage": "4. Analyze & Archive Code",
+            "detail": "Plot phase transitions and confidence bands in Python/R and publish pinned `requirements.txt` and random seeds for open replication."
+          }
+        ],
+        "topicLeveragePoints": [
+          "Formal Theory Verification: Tests internal logical consistency of verbal management theories on modularity, platform tipping, and technology diffusion.",
+          "Hybrid Generative-ABM Frontier: Uniquely positioned to bridge classic computational organization science with multi-agent LLM organizing."
+        ],
+        "limitationsAndFuture": [
+          "Over-Parameterization Hazard: Adding excessive agent parameters creates untraceable degrees of freedom; anchor baseline models to parsimonious published benchmarks (e.g., NK or March 1991).",
+          "LLM-Agent Cost & Nondeterminism: Embedding live frontier LLMs inside large BatchRunner sweeps incurs high API costs and variance; validate core mechanisms with deterministic rules first."
+        ]
+      }
     },
     {
       "id": "tool-netlogo",
@@ -606,7 +1590,43 @@
       "whyUsed": "Accessible, battle-tested multi-agent modeling environment widely standardized across complexity science, technology diffusion, and organizational simulation journals.",
       "whereItHelps": "Modeling Rogers-style social contagion and threshold adoption cascades, decentralized exploration-exploitation trade-offs, and socio-technical resilience.",
       "topicFeatures": "BehaviorSpace automated factorial experiment runner; real-time spatial and network state inspection; Python bridging via Netlogopy for hybrid ML-ABM workflows.",
-      "howResearchersUse": "Professors and PhD scholars build transparent, replicable BehaviorSpace simulations in NetLogo (often archived on CoMSES Net) to verify boundary conditions of diffusion and organizational adaptation theories."
+      "howResearchersUse": "Professors and PhD scholars build transparent, replicable BehaviorSpace simulations in NetLogo (often archived on CoMSES Net) to verify boundary conditions of diffusion and organizational adaptation theories.",
+      "modalGroups": {
+        "whyUsedPoints": [
+          "Complexity Science Standard: Accessible, deeply documented multi-agent environment widely recognized by computational organization and diffusion journal reviewers.",
+          "BehaviorSpace Factorial Runner: Built-in experimental suite systematically varies parameter combinations across stochastic seeds with direct CSV/table export."
+        ],
+        "whereItHelpsPoints": [
+          "Social Contagion & Threshold Cascades: Modeling Rogers-style peer influence, critical-mass adoption tipping, and institutional resistance.",
+          "Exploration-Exploitation Dynamics: Visualizing decentralized search trade-offs and socio-technical resilience across spatial or network topologies."
+        ],
+        "workflowArchitecture": [
+          {
+            "stage": "1. Specify Breed & Patch Rules",
+            "detail": "Program agent breeds, network links, and world patches in NetLogo's transparent syntax with real-time visual monitors."
+          },
+          {
+            "stage": "2. Stress-Test Behavior Visually",
+            "detail": "Inspect spatial cascades and extreme boundary cases interactively in the Interface tab to catch coding bugs early."
+          },
+          {
+            "stage": "3. Run BehaviorSpace Experiments",
+            "detail": "Configure factorial parameter grids and 50–100+ repetitions per cell in BehaviorSpace to map statistical distributions."
+          },
+          {
+            "stage": "4. Analyze & Deposit on CoMSES",
+            "detail": "Process exported BehaviorSpace CSVs in R/Python (or bridge via Netlogopy) and archive the `.nlogo` model under ODD documentation."
+          }
+        ],
+        "topicLeveragePoints": [
+          "Pedagogical & Reviewer Legibility: Readable model interfaces and CoMSES Net archival standards simplify peer-review verification across management journals.",
+          "Python Hybrid Bridging: Connects cleanly with Python workflows via Netlogopy when downstream ML analysis or visualization is required."
+        ],
+        "limitationsAndFuture": [
+          "Execution Speed & Memory Ceiling: Very large agent populations (>100k agents) or heavy matrix algebra run slower than vectorized Python/Julia; keep models focused or optimize list operations.",
+          "ODD Protocol Mandate: Top ABM outlets expect standardized Overview, Design concepts, and Details (ODD) documentation alongside raw `.nlogo` code."
+        ]
+      }
     },
     {
       "id": "tool-vensim",
@@ -628,7 +1648,43 @@
       "whyUsed": "Premier System Dynamics simulation environment for modeling continuous stock-and-flow accumulations, reinforcing feedback loops, and delayed capability traps.",
       "whereItHelps": "Operationalizing Teece dynamic capabilities, Cooper stage-gate R&D pipeline congestion, platform network effects, and organizational deskilling/learning delays.",
       "topicFeatures": "Causal loop and stock-flow diagramming; SyntheSim instant sensitivity testing; Monte Carlo calibration and optimization against longitudinal firm or industry time-series.",
-      "howResearchersUse": "Systems strategy researchers calibrate stock-and-flow models in Vensim to explain counterintuitive dynamics—such as why rushing short-term AI deployment erodes long-term engineering capability accumulation."
+      "howResearchersUse": "Systems strategy researchers calibrate stock-and-flow models in Vensim to explain counterintuitive dynamics—such as why rushing short-term AI deployment erodes long-term engineering capability accumulation.",
+      "modalGroups": {
+        "whyUsedPoints": [
+          "Continuous Feedback & Stock-Flow Rigor: Premier System Dynamics engine built to capture non-linear accumulations, time delays, and reinforcing/balancing loops.",
+          "Calibration & Sensitivity Power: SyntheSim live sliders and Monte Carlo optimization allow researchers to fit differential-equation models against firm time series."
+        ],
+        "whereItHelpsPoints": [
+          "Capability Traps & Deskilling Delays: Modeling Teece dynamic capabilities and why rushing short-term AI automation erodes long-term engineering skill stocks.",
+          "R&D & Platform Flywheels: Operationalizing Cooper stage-gate congestion, two-sided network effects, and technical-debt rework loops."
+        ],
+        "workflowArchitecture": [
+          {
+            "stage": "1. Map Causal Loop Structure",
+            "detail": "Elicit reinforcing and balancing feedback loops from field interviews, archival cases, or dynamic-capability theory."
+          },
+          {
+            "stage": "2. Formulate Stock-Flow Equations",
+            "detail": "Convert conceptual loops into dimensionally consistent stocks, flows, lookup tables, and explicit time-delay structures."
+          },
+          {
+            "stage": "3. Run Dimensional & Extreme Tests",
+            "detail": "Verify unit consistency, test extreme boundary conditions via SyntheSim, and calibrate key parameters against longitudinal data."
+          },
+          {
+            "stage": "4. Conduct Policy & Sensitivity Runs",
+            "detail": "Execute Monte Carlo multivariate sensitivity sweeps to identify high-leverage managerial interventions and tipping thresholds."
+          }
+        ],
+        "topicLeveragePoints": [
+          "Counterintuitive Policy Insight: Exposes \"worse-before-better\" J-curves and long-run unintended consequences missed by static cross-sectional regressions.",
+          "Strategic Strategy-Engineering Bridge: Connects dynamic capabilities and resource-accumulation strategy directly to R&D and operational system physics."
+        ],
+        "limitationsAndFuture": [
+          "Aggregate Homogeneity Assumption: Standard stock-and-flow equations average across populations; use Mesa or NetLogo when individual heterogeneity or network topology drives outcomes.",
+          "Equation Validation Discipline: Never tune ungrounded lookup curves merely to match historical time series—justify every behavioral decision rule with empirical field evidence."
+        ]
+      }
     },
     {
       "id": "tool-inspect-ai",
@@ -650,7 +1706,43 @@
       "whyUsed": "Open-source Python evaluation framework created by the UK AI Security Institute to run reproducible capability, safety, and autonomous-agent tool-use benchmarks.",
       "whereItHelps": "Auditing agentic reliability, testing safetywashing claims (Ren et al. 2024), running sandboxed multi-step agent evaluations, and executing formal assurance checks.",
       "topicFeatures": "Sandboxed Docker/tool-execution environments for agentic tasks; extensible solver-scorer pipelines separating task execution from grading; full transcript logging for white-box and external audit trails.",
-      "howResearchersUse": "AI governance and agentic systems researchers write standardized Python eval suites in Inspect AI to benchmark autonomous delegation failures, policy adherence, and prompt-injection resilience across open and frontier models."
+      "howResearchersUse": "AI governance and agentic systems researchers write standardized Python eval suites in Inspect AI to benchmark autonomous delegation failures, policy adherence, and prompt-injection resilience across open and frontier models.",
+      "modalGroups": {
+        "whyUsedPoints": [
+          "Reproducible Agent Evaluation Standard: Open-source Python framework created by the UK AI Security Institute to standardize capability, safety, and autonomous tool-use evals.",
+          "Decoupled Solver-Scorer Architecture: Separates sandboxed task execution from grading logic and records full white-box interaction transcripts."
+        ],
+        "whereItHelpsPoints": [
+          "Auditing Agentic Reliability: Testing autonomous delegation failures, multi-step planning breakdowns, and prompt-injection resilience across frontier and open models.",
+          "Exposing Safetywashing & Assurance Gaps: Running independent empirical benchmarks to test vendor safety claims and governance compliance controls."
+        ],
+        "workflowArchitecture": [
+          {
+            "stage": "1. Define Task & Sandboxed Tools",
+            "detail": "Author Python `@task` specifications pairing evaluation datasets with Docker-isolated bash, browser, or API tool environments."
+          },
+          {
+            "stage": "2. Configure Solver & Scorer",
+            "detail": "Compose modular prompting/agent-loop solvers alongside deterministic, regex, or calibrated model-graded scorers."
+          },
+          {
+            "stage": "3. Execute Multi-Model Sweeps",
+            "detail": "Run parallel evaluations across candidate frontier and open-weight models while logging complete tool calls and token traces."
+          },
+          {
+            "stage": "4. Audit Transcripts & Publish",
+            "detail": "Inspect failure modes in the Inspect View transcript explorer and archive reproducible eval scripts for independent governance verification."
+          }
+        ],
+        "topicLeveragePoints": [
+          "Sandboxed Agentic Realism: Evaluates real multi-turn tool invocation and permission boundaries rather than static single-turn multiple-choice trivia.",
+          "Cross-Model Governance Benchmarking: Gives AI Governance and Agentic Organizing scholars an authoritative, regulator-aligned open harness."
+        ],
+        "limitationsAndFuture": [
+          "Benchmark Contamination & Drift: Static public eval prompts quickly leak into pre-training corpora, and hosted API models shift silently; version-pin weights or rotate private holdouts.",
+          "Model-Grader Calibration Bias: When using LLM-as-a-judge scorers, validate inter-rater agreement against blinded human domain experts to prevent systematic grading bias."
+        ]
+      }
     },
     {
       "id": "tool-promptfoo",
@@ -672,7 +1764,43 @@
       "whyUsed": "Open-source automated red-teaming and regression-testing suite enabling researchers and governance auditors to probe LLM applications and agents for policy, privacy, and injection vulnerabilities.",
       "whereItHelps": "Operationalizing NIST AI 600-1 / AI 100-2 adversarial risk testing, evaluating human-AI ecology guardrails, and measuring failure rates across multi-turn agent tool calls.",
       "topicFeatures": "Automated adversarial prompt generation aligned with OWASP LLM and NIST frameworks; deterministic assertion matrices across models; local execution supporting sensitive enterprise or lab prototypes.",
-      "howResearchersUse": "Empirical AI governance and systems researchers use Promptfoo to run reproducible red-team stress tests against RAG and agentic prototypes—comparing guardrail effectiveness before and after compositional authorization controls."
+      "howResearchersUse": "Empirical AI governance and systems researchers use Promptfoo to run reproducible red-team stress tests against RAG and agentic prototypes—comparing guardrail effectiveness before and after compositional authorization controls.",
+      "modalGroups": {
+        "whyUsedPoints": [
+          "Automated Adversarial Red-Teaming: Generates systematic adversarial probes mapped to NIST AI 600-1 and OWASP LLM taxonomies to stress-test agentic and RAG systems.",
+          "Deterministic Assertion Matrices: Evaluates guardrail effectiveness across prompts, system policies, and model versions inside reproducible YAML/CLI pipelines."
+        ],
+        "whereItHelpsPoints": [
+          "Operationalizing NIST Adversarial Testing: Quantifying jailbreak, PII leakage, indirect prompt-injection, and policy-evasion failure rates in enterprise prototypes.",
+          "Compositional Guardrail Ablations: Measuring failure reductions before and after adding authorization gates, context isolation, or output classifiers."
+        ],
+        "workflowArchitecture": [
+          {
+            "stage": "1. Specify Target & Threat Scope",
+            "detail": "Configure YAML targets (local endpoints, RAG pipelines, or multi-turn agent wrappers) and select NIST/OWASP red-team plugins."
+          },
+          {
+            "stage": "2. Generate Adversarial Test Suite",
+            "detail": "Synthesize multi-strategy adversarial inputs (encoding, roleplay, indirect injection) tailored to the application's domain policy."
+          },
+          {
+            "stage": "3. Run Assertion Matrix",
+            "detail": "Execute automated passes across baseline versus hardened guardrail configurations, scoring policy violations deterministically."
+          },
+          {
+            "stage": "4. Export Assurance Scorecard",
+            "detail": "Review interactive failure matrices, archive test suites in CI/CD, and report vulnerability rates in governance assurance manuscripts."
+          }
+        ],
+        "topicLeveragePoints": [
+          "Local-First Prototype Auditing: Runs locally against sensitive lab or enterprise agent prototypes without exposing internal architectures to external SaaS portals.",
+          "Empirical Governance Quantification: Converts abstract AI safety principles into replicable pass/fail rates across compositional defense layers."
+        ],
+        "limitationsAndFuture": [
+          "Coverage vs. Zero-Day Limits: Automated red-teaming catches known vulnerability classes efficiently but cannot guarantee immunity against novel socio-technical or human-mediated exploits.",
+          "Target Realism Requirement: Evaluating isolated system prompts without realistic tool permissions understates real-world agentic risk—test end-to-end tool chains."
+        ]
+      }
     }
   ]
 }

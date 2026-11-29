@@ -1,0 +1,1263 @@
+{
+  "tabId": "human-ai",
+  "tabTitle": "Human-AI: Strategic Organizing, Management & Technology",
+  "macroTrends": {
+    "title": "Macro Trends: Human-AI Strategy, Complementarity & Organizational Architecture",
+    "timeframe": "2023–2028 Strategic Horizon",
+    "disclaimer": "⚠️ [AI-Generated Synthesis Notice]: Macro trends are synthesized from peer-reviewed strategic management, organization science, and information systems scholarship for executive and scholarly planning.",
+    "points": [
+      "From Raw Model Access to Situated Complementarity: Because foundation models rapidly commoditize, sustainable firm advantage shifts to human-AI resource bundles combining proprietary context, specialized routines, and domain judgment.",
+      "Organizational Design of Decision Rights: High-performing enterprises treat human-AI interaction as an explicit architecture problem—partitioning full delegation, sequential handoffs, and statistical ensembling by ambiguity and risk.",
+      "Managing Productivity J-Curves & Cognitive Cliffs: Capturing strategic value requires intangible complementary investments while guarding against expert-aversion traps, oversight fatigue, and homogenizing convergence."
+    ],
+    "groups": [
+      {
+        "groupTitle": "1. Strategic Competitive Advantage & Situated Complementarity",
+        "points": [
+          "Beyond Technical Parity: Standard models and off-the-shelf APIs quickly become table stakes across rivals, eroding temporary early-mover rents unless paired with proprietary organizational assets.",
+          "Situated AI Resource Bundles: Lasting competitive advantage stems from grounding models in firm-specific tacit workflows, unique longitudinal feedback loops, and non-imitable cross-functional coordination.",
+          "Capability Substitution vs. Recombination: Algorithms substitute easily for codified analytical prediction, elevating the scarcity and strategic premium of human contextual judgment, empathy, and cross-domain framing.",
+          "Dynamic Capabilities for Hybrid Learning: Firms out-execute competitors when sensing, seizing, and reconfiguring routines allow human teams and algorithmic predictors to learn reciprocally over time.",
+          "Intangible Co-Investment Imperative: Realizing aggregate firm productivity follows a classic J-curve where software spend initially depresses measured output until process redesign and workforce reskilling mature."
+        ]
+      },
+      {
+        "groupTitle": "2. Decision-Rights Architecture & Hybrid Collaboration Modes",
+        "points": [
+          "Ensembles Over Solo Choice: Combining orthogonal human intuition with statistical machine predictions outperforms either actor alone primarily when error correlations between human and machine remain low.",
+          "Structural Partitioning by Stakes: Leaders route low-ambiguity, high-frequency choices to automated execution, reserve irreversible high-stakes pivots for humans, and deploy sequential pipelines in the middle.",
+          "Overcoming Human-in-the-Loop Illusions: Mandating blanket human sign-off on high-volume AI outputs degrades vigilance and creates compliance theater rather than substantive risk control.",
+          "Calibrating Authority Dynamics: Optimal authority shifts smoothly based on comparative accuracy, explainability, and whether human actors can interrogate machine confidence without anchoring bias.",
+          "Strategic Evaluation Loops: Top-management teams increasingly leverage generative models as structured adversarial devil's-advocates during market-entry and resource-allocation reviews."
+        ]
+      },
+      {
+        "groupTitle": "3. Organizational Learning, Expertise & Talent Strategy",
+        "points": [
+          "The Experience–Aversion Trade-Off: Veteran domain experts often show stronger ability to spot AI flaws yet suffer higher algorithm aversion, while novices embrace AI quickly with weaker error discrimination.",
+          "Organizational Learning Myopia: Replacing human exploratory search with machine exploitation accelerates short-term efficiency while narrowing long-run organizational variety and creative variance.",
+          "Protecting Collective Idea Diversity: Generative tools raise individual creative quality floors while compressing cross-team novelty into lookalike outputs unless firms reward divergent exploration.",
+          "Skill-Leveling & Workforce Stratification: AI compresses performance dispersion inside routine tasks while widening divergence in entrepreneurial and strategic tasks where filtering advice separates winners from laggards.",
+          "Reinventing Talent Pipelines: CHROs must pair AI augmentation tools with deliberate apprenticeship tracks and EPOCH human skills (Empathy, Presence, Opinion, Creativity, Hope)."
+        ]
+      },
+      {
+        "groupTitle": "4. Governance, Operating Models & C-Suite Accountability",
+        "points": [
+          "Enterprise AI Capability Maturity: Empirical studies confirm firm performance depends equally on data pipelines, interdisciplinary talent, risk culture, and top-leadership commitment.",
+          "AI Factory Operating Cores: Leading digital enterprises rebuild around unified data cores that power cross-functional reuse rather than isolated pilot silos across HR, finance, and operations.",
+          "Traceable Accountability Contracts: Organizations establish explicit escalation thresholds defining liability, audit logs, and override authority when human supervisors and autonomous models disagree.",
+          "Cost & ROI Visibility Discipline: Mature deployments track downstream verification overhead and rework costs alongside upfront license savings to prevent phantom productivity claims.",
+          "Contestable Explanation Interfaces: Explanations alone can increase blind persuasion; strategic governance prioritizes contestable workflows that surface alternative hypotheses and uncertainty bounds."
+        ]
+      }
+    ]
+  },
+  "topicRelevance": {
+    "title": "Topic Relevance Today: Human-AI Strategic Organizing & Management",
+    "verifiedDate": "2026-11-29",
+    "verifiedUtc": "2026-11-29T08:51:42Z",
+    "timeServer": "time.cloudflare.com (NTP UDP:123)",
+    "verdict": "Core frontier of strategic management in late 2026: firms now treat human-AI alignment, decision rights, and intangible co-investment—rather than raw model access—as the primary bottleneck to AI value capture.",
+    "worthLookingInto": "Yes—essential for strategy scholars, organization designers, and executives pivoting from AI pilots to firm-wide competitive advantage.",
+    "publishingTrends": "Surging special issues and flagship articles across SMJ, AMR, AMJ, Organization Science, Management Science, Strategy Science, MISQ, and Nature Human Behaviour.",
+    "topResearchers": "Phanish Puranam, Sebastian Raisch, Karim Lakhani, Felipe Csaszar, Patrick Mikalef, Prasanna Tambe, Yash Raj Shrestha, and Tom Malone.",
+    "futureTrend": "Longitudinal firm-panel econometrics measuring organizational redesign, EPOCH human-capital reallocation, and situated AI competitive moats.",
+    "researcherRelevance": "High strategic impact when grounded in competitive heterogeneity, governance tradeoffs, or field causal identification rather than generic prompt surveys.",
+    "coreOutcomes": "Formal conditions for human-AI ensemble superiority; situated AI theories of competitive advantage; organizational J-curve diagnostics; and human-capital complementarity maps.",
+    "groups": [
+      {
+        "groupTitle": "1. Strategic Worth & 2026 Organizational Inflection",
+        "points": [
+          "Core Value Bottleneck: By late 2026, nearly every large enterprise licenses comparable frontier models, making human-AI organizational design the decisive differentiator in P&L impact.",
+          "Solving the Enterprise Paradox: Micro-level worker speedups rarely translate automatically into firm profitability without structural reallocation of decision rights and workflow handoffs.",
+          "From IT Tooling to Org Theory: Strategy journals have reframed AI from an IS implementation topic into an overarching theory-of-the-firm question spanning boundaries, hierarchy, and routines.",
+          "Executive Priority Shift: Boards now audit organizational readiness, data proprietary moats, and accountability chains ahead of experimental pilot counts.",
+          "Cross-Functional Relevance: Findings directly connect strategic management, labor economics, HR analytics, and technology governance under one coherent research umbrella."
+        ]
+      },
+      {
+        "groupTitle": "2. Publishing Momentum & Flagship Scholarly Voices",
+        "points": [
+          "Top Strategy & Org Outlets: Recent landmark papers populate Strategic Management Journal (Krakowski et al.), Academy of Management Review (Kemp; Balasubramanian et al.), and AMJ (Jia et al.).",
+          "Quantitative Management & IS Leadership: Management Science (Boyaci et al.; Otis et al.), Strategy Science (Csaszar et al.), MISQ, and ISR publish formal routing and cognitive delegation proofs.",
+          "Empirical Meta-Evidence: Nature Human Behaviour (Vaccaro et al.) and Science Advances (Doshi & Hauser) establish benchmark boundary conditions for human-AI synergy vs. homogenization.",
+          "Key Global Research Clusters: Phanish Puranam (INSEAD), Sebastian Raisch (Geneva), Karim Lakhani (HBS), Erik Brynjolfsson & Roberto Rigobon (Stanford/MIT), and Felipe Csaszar (Michigan).",
+          "Growing Cross-Disciplinary Citations: Organizational strategy scholars increasingly bridge computer science HCI work (Bansal et al.; Steyvers & Kumar) with econometrics and RBV theory."
+        ]
+      },
+      {
+        "groupTitle": "3. Research Viability, Saturated Traps & Rigor Guardrails",
+        "points": [
+          "Avoid Toy Vignettes: Reviewers in top strategy journals routinely desk-reject hypothetical student scenarios or single-turn chatbot prompts lacking ecological validity.",
+          "Measure Net Ensemble Performance: Studies must benchmark human+AI teams against BOTH unassisted humans AND standalone AI—many combinations fail to beat AI alone.",
+          "Isolate Complementary Intangibles: High-impact econometric papers control for pre-existing management quality, data maturity, and incentive alignment to separate tech effects from org skill.",
+          "Beware Reproducibility & Selection: Audit vendor benchmarks and field opt-in bias carefully, especially when measuring differential impact across novice versus expert cohorts.",
+          "Anchor on Enduring Mechanisms: Focus hypotheses on structural variance—such as search space size, reversibility, correlated errors, and tacit context—rather than fleeting model quirks."
+        ]
+      },
+      {
+        "groupTitle": "4. Future Horizon & Critical Practical Outcomes",
+        "points": [
+          "Human-AI Decision Routing Systems: Next-wave research designs adaptive triage engines matching strategic ambiguity and stakes to human, algorithmic, or ensemble tracks.",
+          "Preserving Collective Creativity: Organizations learn how to inject structured randomness and minority dissent so generative AI augments novel breakthroughs without converging to mean outputs.",
+          "Redefining Managerial Middle Layers: Field work will track how AI reshapes span of control, exception escalation, and mentorship from tactical supervision toward strategic orchestration.",
+          "EPOCH Capability Valuation: Empirical wage and promotion studies will quantify rising returns to empathy, ethical judgment, stakeholder presence, and creative framing.",
+          "Auditable Situated Governance: Firms build verifiable governance scorecards tying human-AI team performance directly to institutional trust and competitive moat durability."
+        ]
+      }
+    ]
+  },
+  "papers": [
+    {
+      "id": "krakowski-luger-raisch-competitive-advantage-2023",
+      "year": 2023,
+      "title": "Artificial Intelligence and the Changing Sources of Competitive Advantage",
+      "authors": "Sebastian Krakowski, Johannes Luger, Sebastian Raisch (Strategic Management Journal)",
+      "tags": ["Competitive Advantage", "Resource-Based View", "Substitution", "Chess Field Study", "SMJ"],
+      "paperUrl": "https://doi.org/10.1002/smj.3387",
+      "isRecommended": true,
+      "isPeerReviewed": true,
+      "publicationType": "Peer-Reviewed Article",
+      "levelOfAnalysis": "Firm & Competitive Field",
+      "teaser": "Demonstrates empirically how AI disrupts traditional domain-specific human capabilities and shifts competitive advantage toward rare human-machine complementors.",
+      "summaryPoints": [
+        "Core Argument: Tests how machine-learning superiority reshapes competitive advantage across evolving capability regimes.",
+        "Empirical Setting: Longitudinal study of competitive tournament chess spanning pure human, human+engine, and AI-dominant eras.",
+        "Capability Obsolescence: Previously valuable analytical human skills become commoditized once machines reach superhuman threshold parity.",
+        "New Sources of Rents: Competitive advantage concentrates among actors combining algorithmic insight with unique complementary human capabilities.",
+        "Strategic Implication: Managers must actively divest obsolete analytical routines and cultivate scarce human-AI synthesis skills."
+      ],
+      "modalGroups": {
+        "objective": [
+          "Investigate how AI adoption alters the foundational sources of sustainable competitive advantage in strategy theory.",
+          "Examine what happens to incumbent domain capabilities when machines match or surpass expert human pattern recognition."
+        ],
+        "outcomes": [
+          "Domain capabilities historically underpinning performance become structurally obsolete once algorithmic tools diffuse broadly.",
+          "Superior competitive performance shifts to 'centaur' combinations where heterogeneous humans leverage shared AI differently."
+        ],
+        "importantConcepts": [
+          "Capability Substitution — Erosion of traditional human skill rents via AI parity",
+          "Human-Machine Complementarity — Heterogeneous value creation from combining human & AI assets",
+          "Competitive Parity Trap — Commodity software eroding standalone analytical advantage"
+        ],
+        "architectureFlow": [
+          { "stage": "1. Pre-AI Regime", "detail": "Traditional domain expertise and cognitive search drive competitive differentiation" },
+          { "stage": "2. AI Diffusion Shock", "detail": "High-accuracy algorithmic engines become widely available across competitors" },
+          { "stage": "3. Hybrid Recombination", "detail": "Human actors pair distinct strategic judgment with standardized algorithmic outputs" },
+          { "stage": "4. New Competitive Frontier", "detail": "Rents accrue strictly to heterogeneous human-AI complementarity bundles" }
+        ],
+        "futureScope": [
+          "Extend longitudinal capability-obsolescence tests from structured games to multi-objective corporate R&D settings.",
+          "Explore governance mechanisms that help legacy firms retire sacred analytical routines without cultural paralysis."
+        ],
+        "whyImportant": "Landmark Strategic Management Journal article proving that owning better AI does not create lasting moats once rivals catch up—competitive advantage shifts to rare human skills that complement AI."
+      }
+    },
+    {
+      "id": "kemp-situated-ai-competitive-advantage-2024",
+      "year": 2024,
+      "title": "Competitive Advantage Through Artificial Intelligence: Toward a Theory of Situated AI",
+      "authors": "Alistair Kemp (Academy of Management Review)",
+      "tags": ["Situated AI", "RBV", "Proprietary Context", "Causal Ambiguity", "AMR"],
+      "paperUrl": "https://doi.org/10.5465/amr.2020.0205",
+      "isRecommended": true,
+      "isPeerReviewed": true,
+      "publicationType": "Peer-Reviewed Article",
+      "levelOfAnalysis": "Firm & Strategy",
+      "teaser": "Formulates a resource-based theory of 'Situated AI' showing how firms turn easily imitable algorithms into durable moats by grounding, bounding, and reshaping organizational agency.",
+      "summaryPoints": [
+        "Theoretical Lens: Extends the Resource-Based View (RBV) to explain why generic algorithms yield zero long-term rents without firm specificity.",
+        "Three Mechanisms of Situatedness: Grounding AI in proprietary feedback loops, bounding model action spaces, and reshaping firm routines.",
+        "Isolating Mechanisms: Situatedness generates causal ambiguity, time-compression diseconomies, and social complexity that block rival imitation.",
+        "Dynamic Feedback Loop: Deployment generates unique behavioral data that recursively sharpens firm-specific AI adaptation.",
+        "Executive Takeaway: Stop chasing marginal foundation-model upgrades; invest in situating AI deeply inside proprietary operational context."
+      ],
+      "modalGroups": {
+        "objective": [
+          "Solve a central puzzle in strategy: how an imitable, transferable technology (AI) can still generate durable firm-level competitive advantage.",
+          "Develop a formal process theory connecting organizational situatedness to classic RBV isolating mechanisms."
+        ],
+        "outcomes": [
+          "Identifies Grounding, Bounding, and Reshaping as three interdependent managerial processes uniting technical models with firm context.",
+          "Explains how situated feedback creates path-dependent learning curves rivals cannot shortcut even by licensing identical base models."
+        ],
+        "importantConcepts": [
+          "Situated AI — Firm-embedded algorithmic systems entangled with proprietary context",
+          "Grounding & Bounding — Anchoring AI inferences inside real data flows and decision guardrails",
+          "Isolating Mechanisms — Causal ambiguity and path dependency preventing competitive imitation"
+        ],
+        "architectureFlow": [
+          { "stage": "1. Generic AI Artifact", "detail": "Accessible, off-the-shelf algorithmic models with zero inherent competitive moat" },
+          { "stage": "2. Grounding & Bounding", "detail": "Anchor models in proprietary firm histories and explicit organizational constraints" },
+          { "stage": "3. Reshaping Agency", "detail": "Realign internal workflows, feedback metrics, and role authority around AI loops" },
+          { "stage": "4. Durable Advantage", "detail": "Causally ambiguous capability bundle insulated from direct rival replication" }
+        ],
+        "futureScope": [
+          "Empirically measure 'degree of AI situatedness' across competing enterprises using longitudinal case or patent/process data.",
+          "Examine reversal risks when excessive situatedness creates technological lock-in during paradigm shifts."
+        ],
+        "whyImportant": "The flagship 2024 Academy of Management Review framework for strategy scholars explaining exactly how organizations convert commodity AI APIs into defensible competitive moats."
+      }
+    },
+    {
+      "id": "choudhary-human-ai-ensembles-2025",
+      "year": 2025,
+      "title": "Human-AI Ensembles: When Can They Work?",
+      "authors": "Vivek Choudhary, Arianna Marchetti, Yash Raj Shrestha, Phanish Puranam (Journal of Management)",
+      "tags": ["Human-AI Ensembles", "Decision Architecture", "Error Correlation", "Organization Design"],
+      "paperUrl": "https://doi.org/10.1177/01492063231194968",
+      "isRecommended": true,
+      "isPeerReviewed": true,
+      "publicationType": "Peer-Reviewed Article",
+      "levelOfAnalysis": "Dyadic & Organization Design",
+      "teaser": "Formalizes mathematically and behaviorally when combining human and AI judgment in ensembles improves decision accuracy—and when correlated errors destroy value.",
+      "summaryPoints": [
+        "Mathematical Foundation: Models human-AI decision aggregation through accuracy differentials and inter-agent error correlation.",
+        "Synergy Condition: Ensembles beat standalone AI only when diversity in judgment errors offsets individual accuracy gaps.",
+        "Hidden Trap: Cognitive bias and anchoring onto AI outputs induce correlated errors that collapse ensemble diversity benefits.",
+        "Architectural Options: Contrasts simultaneous voting/averaging against sequential human-first or AI-first review topologies.",
+        "Design Rule: Preserve independent human judgment prior to revealing algorithmic predictions when correlation risk is high."
+      ],
+      "modalGroups": {
+        "objective": [
+          "Identify formal organizational design conditions under which hybrid human-AI decision ensembles outperform both unassisted humans and standalone AI.",
+          "Analyze how behavioral anchoring erodes statistical diversity inside hybrid teams."
+        ],
+        "outcomes": [
+          "Proves that high accuracy asymmetry favors delegation unless human and machine errors remain strongly uncorrelated.",
+          "Demonstrates why showing AI scores upfront degrades ensemble diversity by pulling human reasoning toward algorithmic framing."
+        ],
+        "importantConcepts": [
+          "Error Independence — Low correlation between human mistakes and model mistakes",
+          "Anchoring Contamination — Loss of ensemble value when humans condition too early on AI output",
+          "Aggregation Architecture — Simultaneous vs. sequential combination of predictions"
+        ],
+        "architectureFlow": [
+          { "stage": "1. Independent Signal Capture", "detail": "Human expert and AI model independently inspect non-overlapping cues or features" },
+          { "stage": "2. Correlation Check", "detail": "Design minimizes premature exposure to prevent human anchoring on AI priors" },
+          { "stage": "3. Aggregation Rule", "detail": "Weighted ensemble, sequential veto, or human-first gating combines signals" },
+          { "stage": "4. Ensemble Accuracy Lift", "detail": "Combined choice exceeds maximum individual actor accuracy when diversity holds" }
+        ],
+        "futureScope": [
+          "Test adaptive ensemble weights dynamically calibrated across changing market regimes.",
+          "Investigate multi-human plus multi-LLM voting topologies in strategic investment committees."
+        ],
+        "whyImportant": "Gives organization designers an exact analytical checklist before claiming 'humans plus AI are always better'—highlighting why naive sequential review often performs worse than AI alone."
+      }
+    },
+    {
+      "id": "csaszar-ai-strategic-decision-making-2024",
+      "year": 2024,
+      "title": "Artificial Intelligence and Strategic Decision-Making: Evidence from Entrepreneurs and Investors",
+      "authors": "Felipe A. Csaszar, Harsh Ketkar, Hyunjin Kim (Strategy Science)",
+      "tags": ["Strategic Decision-Making", "LLMs", "Evaluation", "Strategy Science", "Entrepreneurs"],
+      "paperUrl": "https://doi.org/10.1287/stsc.2024.0190",
+      "isRecommended": true,
+      "isPeerReviewed": true,
+      "publicationType": "Peer-Reviewed Article",
+      "levelOfAnalysis": "Firm & Executive Strategy",
+      "teaser": "Demonstrates how frontier LLMs generate and critique business strategies at expert-investor parity, framing AI as a scalable strategic sparring partner.",
+      "summaryPoints": [
+        "Core Experiment: Evaluates LLM capability across strategy generation, business-plan screening, and competitive simulation against human experts.",
+        "Finding 1: LLMs generate coherent strategic options judged on par with experienced human founders in blind assessments.",
+        "Finding 2: Models predict startup outcomes more reliably than novice evaluators when structured evaluation prompts are supplied.",
+        "Theoretical Perspective: Reframes strategy formulation as iterative hypothesis testing aided by low-cost synthetic representation.",
+        "Managerial Use: Executives gain maximum leverage using AI for adversarial strategy stress-testing rather than blind selection."
+      ],
+      "modalGroups": {
+        "objective": [
+          "Test empirically whether generative AI can contribute meaningfully to ill-structured, high-level strategic formulation and investment screening.",
+          "Assess strengths and blind spots of LLM reasoning versus entrepreneurs and professional investors."
+        ],
+        "outcomes": [
+          "LLMs produce strategic plans rated competitive with human practitioners on clarity, coherence, and plausibility.",
+          "Combining machine-generated stress-tests with human context speeds up strategic exploration while lowering cognitive blind spots."
+        ],
+        "importantConcepts": [
+          "Strategic Representation — Mental models firms build to evaluate uncertain futures",
+          "Synthetic Evaluation — Using LLMs to simulate investor or competitor critique",
+          "Complementarity in Framing — Pairing broad LLM search with human private tacit insight"
+        ],
+        "architectureFlow": [
+          { "stage": "1. Strategic Problem Framing", "detail": "Executive inputs venture thesis, constraints, and competitive terrain" },
+          { "stage": "2. Generative Strategy Search", "detail": "LLM produces diverse strategic alternatives and stress-test counterarguments" },
+          { "stage": "3. Structured Screening", "detail": "Machine scores market logic against comparative benchmarks" },
+          { "stage": "4. Final Human Commitment", "detail": "Leaders weigh private context and irreversible risk before capital allocation" }
+        ],
+        "futureScope": [
+          "Track real-world survival and valuation trajectories of ventures formulated with AI strategy co-pilots.",
+          "Analyze competitive convergence risks if rival strategists query identical foundation models."
+        ],
+        "whyImportant": "Breaks the myth that AI only handles routine operational work—demonstrating concrete mechanisms for AI participation in top-level corporate strategy formulation."
+      }
+    },
+    {
+      "id": "mikalef-gupta-ai-capability-2021",
+      "year": 2021,
+      "title": "Artificial Intelligence Capability: Conceptualization, Measurement Calibration, and Empirical Study on Its Impact on Organizational Creativity and Firm Performance",
+      "authors": "Patrick Mikalef, Manjul Gupta (Information & Management)",
+      "tags": ["AI Capability", "RBV", "Organizational Creativity", "Firm Performance", "SEM"],
+      "paperUrl": "https://doi.org/10.1016/j.im.2021.103434",
+      "isRecommended": true,
+      "isPeerReviewed": true,
+      "publicationType": "Peer-Reviewed Article",
+      "levelOfAnalysis": "Firm & Executive",
+      "teaser": "Develops and validates a multidimensional organizational AI Capability scale spanning tangible data/tech assets, human AI skills, and intangible coordination culture.",
+      "summaryPoints": [
+        "Construct Development: Defines Organizational AI Capability across Tangible, Human, and Intangible organizational dimensions.",
+        "Survey Validation: Empirical survey and structural modeling across B2B managers in the United States.",
+        "Key Mediating Path: AI Capability boosts firm performance primarily by strengthening organizational creativity rather than raw cost cutting.",
+        "Intangible Priority: Interdepartmental coordination, risk orientation, and managerial agility drive larger returns than hardware spend alone.",
+        "Diagnostic Utility: Provides scholars and CIOs a validated psychometric instrument to benchmark enterprise AI readiness."
+      ],
+      "modalGroups": {
+        "objective": [
+          "Define and empirically validate what constitutes an enterprise 'AI Capability' beyond software procurement.",
+          "Measure how AI capability translates into creative innovation and superior firm financial performance."
+        ],
+        "outcomes": [
+          "Validated three-pillar formative instrument covering Tangible (Data/Tech/Basic Resources), Human (Technical/Business Skills), and Intangible (Culture/Coordination) capabilities.",
+          "Established positive structural links from AI Capability to Organizational Creativity and overall Firm Performance."
+        ],
+        "importantConcepts": [
+          "Organizational AI Capability — Firm-level orchestration of data, talent, and agile culture",
+          "Three-Pillar Resource Bundle — Tangible + Human + Intangible synergy",
+          "Creativity Mediation — Innovation pathway connecting AI infrastructure to market performance"
+        ],
+        "architectureFlow": [
+          { "stage": "1. Resource Pillars", "detail": "Tangible Data/Compute + Human Tech/Business Skills + Intangible Risk Culture" },
+          { "stage": "2. Higher-Order AI Capability", "detail": "Formative orchestration aligns cross-functional routines" },
+          { "stage": "3. Mediating Mechanism", "detail": "Heightened organizational creativity and experimental agility" },
+          { "stage": "4. Firm Performance", "detail": "Sustained operational profitability and strategic innovation returns" }
+        ],
+        "futureScope": [
+          "Recalibrate the human-skill items for generative and agentic model orchestration workflows.",
+          "Replicate longitudinally across mid-market firms in emerging and regulated economies."
+        ],
+        "whyImportant": "One of the most widely adopted empirical measurement scales in management and IS for proving why human culture and cross-functional skills matter as much as GPUs."
+      }
+    },
+    {
+      "id": "allen-choudhury-algorithm-augmented-experience-2022",
+      "year": 2022,
+      "title": "Algorithm-Augmented Work and Domain Experience: The Countervailing Forces of Ability and Aversion",
+      "authors": "Ryan T. Allen, Prithwiraj Choudhury (Organization Science)",
+      "tags": ["Domain Experience", "Algorithm Aversion", "Judgment", "Organization Science"],
+      "paperUrl": "https://doi.org/10.1287/orsc.2021.1480",
+      "isRecommended": true,
+      "isPeerReviewed": true,
+      "publicationType": "Peer-Reviewed Article",
+      "levelOfAnalysis": "Individual & Profession",
+      "teaser": "Uncovers a nonlinear inverted-U dynamic in human-AI collaboration: mid-career experts gain most because novices lack error-catching skill while veterans resist AI due to aversion.",
+      "summaryPoints": [
+        "Research Question: Resolves conflicting predictions over whether junior or senior employees benefit more from algorithmic recommendations.",
+        "Two Countervailing Forces: Domain experience boosts critical evaluation ability (helpful) while simultaneously triggering algorithm aversion (harmful).",
+        "Inverted-U Benefit: Moderately experienced professionals extract peak value because they spot bad AI outputs without rejecting the tool outright.",
+        "Empirical Context: Quasi-experimental field evaluation of proprietary machine-learning tools in skilled advisory services.",
+        "Management Design: Tailors AI onboarding separately—giving novices error guardrails and granting veterans transparent override control."
+      ],
+      "modalGroups": {
+        "objective": [
+          "Determine how worker domain experience moderates productivity and judgment quality under algorithm-augmented work.",
+          "Reconcile ability-based benefits with psychological algorithm aversion in real organizations."
+        ],
+        "outcomes": [
+          "Identifies competing mechanisms: veteran domain expertise increases ability to filter model errors yet reduces willingness to adopt recommendations.",
+          "Produces an inverted-U curve where mid-experience workers outperform both beginners and deeply entrenched seniors."
+        ],
+        "importantConcepts": [
+          "Ability vs. Aversion Trade-Off — Competing cognitive forces across career tenure",
+          "Algorithm Aversion — Expert reluctance to trust statistical models after seeing errors",
+          "Targeted Enablement — Differentiated governance by employee experience tier"
+        ],
+        "architectureFlow": [
+          { "stage": "1. Worker Tenure Baseline", "detail": "Employees enter with low, medium, or deep tacit domain experience" },
+          { "stage": "2. Countervailing Filters", "detail": "Evaluation Ability (+) competes with Algorithm Aversion (-) upon AI feedback" },
+          { "stage": "3. Differential Utilization", "detail": "Novices over-accept flaws; seniors under-use valid signals; mid-tier calibrates" },
+          { "stage": "4. Inverted-U Performance", "detail": "Peak augmented accuracy achieved by moderately experienced practitioners" }
+        ],
+        "futureScope": [
+          "Investigate whether conversational generative explanations reduce veteran aversion in strategic roles.",
+          "Study how AI changes promotion trajectories when mid-tier talent accelerates fastest."
+        ],
+        "whyImportant": "Crucial Organization Science insight for leaders planning AI rollouts: one-size-fits-all training fails because junior staff and senior veterans fail with AI for opposite reasons."
+      }
+    },
+    {
+      "id": "fugener-humans-become-borgs-2021",
+      "year": 2021,
+      "title": "Will Humans-in-the-Loop Become Borgs? Merits and Pitfalls of Working with AI",
+      "authors": "Andreas Fügener, Jörn Grahl, Alok Gupta, Wolfgang Ketter (MIS Quarterly)",
+      "tags": ["Wisdom of Crowds", "Convergence", "Human-AI Complementarity", "MISQ"],
+      "paperUrl": "https://doi.org/10.25300/MISQ/2021/16553",
+      "isRecommended": true,
+      "isPeerReviewed": true,
+      "publicationType": "Peer-Reviewed Article",
+      "levelOfAnalysis": "Individual & Group",
+      "teaser": "Shows experimentally that collaborating with AI boosts individual performance while destroying the unique diversity of human thinking—turning varied individuals into lookalike followers.",
+      "summaryPoints": [
+        "Experiment Design: Controlled classification studies comparing unassisted human crowds against AI-assisted individuals and groups.",
+        "Individual Gain vs. Collective Loss: Working with AI raised solo accuracy but converged individual reasoning toward identical AI biases.",
+        "Crowd Wisdom Erosion: Because AI pushed different humans onto the same solutions, aggregated human+AI wisdom weakened relative to independent teams.",
+        "Strategic Mechanism: Shared algorithmic exposure creates subtle groupthink and homogenizes problem-solving paths.",
+        "Design Implication: Organizations needing creative portfolio diversity must insulate some human teams from shared baseline models."
+      ],
+      "modalGroups": {
+        "objective": [
+          "Measure whether AI assistance preserves or erodes collective cognitive diversity across multiple human decision-makers.",
+          "Test the hidden collective cost of scaling identical AI copilots across an organization."
+        ],
+        "outcomes": [
+          "AI improves average solo task accuracy across experimental participants.",
+          "Crucially, human+AI pairs become far more similar to one another in error patterns, eroding crowd-level collective intelligence."
+        ],
+        "importantConcepts": [
+          "AI-Induced Homogenization — Collapse of cognitive variety across users of shared models",
+          "Collective Intelligence Decay — Shrinking wisdom-of-crowds benefit under shared anchors",
+          "Complementarity Dilemma — Solo efficiency gain trading off against organizational exploration"
+        ],
+        "architectureFlow": [
+          { "stage": "1. Diverse Human Crowd", "detail": "Multiple decision-makers naturally hold uncorrelated heuristics and errors" },
+          { "stage": "2. Shared AI Exposure", "detail": "Every worker queries an identical algorithmic assistant" },
+          { "stage": "3. Behavioral Convergence", "detail": "Individuals adopt AI mental anchors, aligning reasoning across the team" },
+          { "stage": "4. Loss of Collective Edge", "detail": "Solo output rises, but group-wide error correlation increases system fragility" }
+        ],
+        "futureScope": [
+          "Design pluralistic multi-model ecosystems (diverse priors) to counteract convergence across enterprise teams.",
+          "Measure homogenization impacts on long-term R&D patent and product variety."
+        ],
+        "whyImportant": "First empirical warning that deploying one standard AI co-pilot company-wide can quietly homogenize your workforce's strategic thinking into uniform blind spots."
+      }
+    },
+    {
+      "id": "fugener-cognitive-challenges-delegation-2022",
+      "year": 2022,
+      "title": "Cognitive Challenges in Human–Artificial Intelligence Collaboration: Investigating the Path Toward Productive Delegation",
+      "authors": "Andreas Fügener, Jörn Grahl, Alok Gupta, Wolfgang Ketter (Information Systems Research)",
+      "tags": ["Delegation", "Metacognition", "Inversion of Control", "ISR"],
+      "paperUrl": "https://doi.org/10.1287/isre.2021.1079",
+      "isRecommended": true,
+      "isPeerReviewed": true,
+      "publicationType": "Peer-Reviewed Article",
+      "levelOfAnalysis": "Individual & Dyadic",
+      "teaser": "Demonstrates why humans perform poorly when asked to self-delegate tasks to AI due to flawed self-assessment—while letting AI delegate hard cases to humans unlocks peak joint performance.",
+      "summaryPoints": [
+        "Core Inversion: Compares human-initiated task delegation versus AI-initiated routing based on model uncertainty.",
+        "Metacognitive Failure: Humans poorly estimate what they know versus what they do not know, causing destructive self-delegation mistakes.",
+        "Algorithmic Superiority in Triage: AI systems calibrated on uncertainty probabilities identify edge cases far more accurately than human self-assessments.",
+        "Peak Complementarity: Only the AI-delegates-to-human protocol consistently beat both solo humans and standalone AI.",
+        "Governance Takeaway: Invert naive delegation architectures so calibrated uncertainty models triage ambiguous work to skilled humans."
+      ],
+      "modalGroups": {
+        "objective": [
+          "Compare performance across human-led delegation versus AI-led routing architectures in hybrid work.",
+          "Diagnose why humans fail to choose optimal tasks to hand off or retain."
+        ],
+        "outcomes": [
+          "Humans fail to outperform AI when given free choice over which items to delegate due to overconfidence.",
+          "When AI quantifies uncertainty and escalates uncertain tasks to humans, total system performance reaches peak complementarity."
+        ],
+        "importantConcepts": [
+          "Metacognitive Blindness — Human inability to judge personal accuracy relative to AI uncertainty",
+          "Inverted Delegation — Algorithmic triage routing low-confidence tasks to human experts",
+          "Productive Complementarity — Strict synergy exceeding best standalone actor"
+        ],
+        "architectureFlow": [
+          { "stage": "1. Problem Stream", "detail": "Incoming tasks vary sharply in clarity and statistical familiarity" },
+          { "stage": "2. Model Confidence Scoring", "detail": "Algorithm computes calibrated certainty rather than blindly executing all items" },
+          { "stage": "3. Exception Routing", "detail": "High-confidence cases automate; low-confidence edge cases escalate to humans" },
+          { "stage": "4. Joint Synergy Peak", "detail": "Hybrid team achieves highest joint accuracy without wasted review bandwidth" }
+        ],
+        "futureScope": [
+          "Test how human motivation and psychological ownership respond when software acts as the workflow dispatcher.",
+          "Extend calibrated escalation rules to open-ended generative planning outputs."
+        ],
+        "whyImportant": "Flips conventional 'human chooses when to use AI' wisdom upside down—showing empirically why uncertainty-aware AI routing unlocks true human-AI synergy."
+      }
+    },
+    {
+      "id": "boyaci-human-machine-cognitive-limitations-2024",
+      "year": 2024,
+      "title": "Human and Machine: The Impact of Machine Input on Decision Making Under Cognitive Limitations",
+      "authors": "Tamer Boyacı, Caner Canyakmaz, Francis de Véricourt (Management Science)",
+      "tags": ["Rational Inattention", "Cognitive Limits", "Decision Theory", "Management Science"],
+      "paperUrl": "https://doi.org/10.1287/mnsc.2023.4744",
+      "isRecommended": true,
+      "isPeerReviewed": true,
+      "publicationType": "Peer-Reviewed Article",
+      "levelOfAnalysis": "Individual & Analytical",
+      "teaser": "Uses rational inattention economics to prove why machine recommendations can actually worsen human decisions by making decision-makers mentally lazy during costly verification.",
+      "summaryPoints": [
+        "Formal Theory: Models human-machine decision-making under cognitive processing costs using rational inattention.",
+        "Cognitive Slack Paradox: Highly accurate AI recommendations tempt human decision-makers to invest less cognitive effort in scrutinizing underlying cues.",
+        "Accuracy Reversal: Below a critical precision threshold or under modest stakes, machine input lowers human decision accuracy.",
+        "Conveying Confidence: Transparently displaying machine error probabilities mitigates lazy reliance when calibrated carefully.",
+        "Managerial Rule: Never bundle high-stakes review with noisy uncalibrated recommendations that lull attention."
+      ],
+      "modalGroups": {
+        "objective": [
+          "Build a formal economic model predicting how costly human attention adjusts when a machine provides recommendations.",
+          "Explain theoretically why human+AI workflows occasionally degrade below unassisted human performance."
+        ],
+        "outcomes": [
+          "Proves a 'cognitive laziness' equilibrium where helpful AI priors crowd out human information-gathering effort.",
+          "Identifies precision thresholds and uncertainty disclosure rules needed to keep human attention productive."
+        ],
+        "importantConcepts": [
+          "Rational Inattention — Optimal human rationing of costly cognitive effort",
+          "Effort Crowding-Out — Reliance on machine priors displacing independent cue inspection",
+          "Confidence Signaling — Explicit precision disclosure to guide scrutiny"
+        ],
+        "architectureFlow": [
+          { "stage": "1. Decision State & Machine Input", "detail": "Decision-maker observes costly underlying world cues plus free AI recommendation" },
+          { "stage": "2. Attention Allocation Choice", "detail": "Rational agent weighs cognitive effort cost against incremental error reduction" },
+          { "stage": "3. Effort Adjustment", "detail": "AI priors shift optimal human scrutiny upward or downward" },
+          { "stage": "4. Equilibrium Choice Accuracy", "detail": "Joint decision succeeds or degrades based on net attention balance" }
+        ],
+        "futureScope": [
+          "Design dynamic UI friction mechanisms that raise attention cost-effectively on high-stakes anomalies.",
+          "Validate rational inattention predictions in field medical and underwriting audits."
+        ],
+        "whyImportant": "Provides the rigorous mathematical backbone behind 'automation complacency'—proving it is often economically rational under cognitive budget limits."
+      }
+    },
+    {
+      "id": "balasubramanian-substituting-human-learning-2022",
+      "year": 2022,
+      "title": "Substituting Human Decision-Making with Machine Learning: Implications for Organizational Learning",
+      "authors": "Natarajan Balasubramanian, Yang Ye, Mingtao Xu (Academy of Management Review)",
+      "tags": ["Organizational Learning", "Variety Erosion", "Exploration-Exploitation", "AMR"],
+      "paperUrl": "https://doi.org/10.5465/amr.2019.0470",
+      "isRecommended": true,
+      "isPeerReviewed": true,
+      "publicationType": "Peer-Reviewed Article",
+      "levelOfAnalysis": "Organization & Strategy",
+      "teaser": "Warns that replacing distributed human judgment with centralized ML optimization narrows organizational variety, risking long-run strategic myopia under environmental shifts.",
+      "summaryPoints": [
+        "Organizational Learning Lens: Compares decentralized human trial-and-error learning against centralized historical-data ML optimization.",
+        "Loss of Requisite Variety: Machine optimization ruthlessly prunes idiosyncratic human hunches that later become vital when markets shift.",
+        "Exploration vs. Exploitation: ML accelerates short-run exploitation efficiency while starving exploratory outliers.",
+        "Transfer Risks: Uniform ML rules across divisions induce systemic synchronized mistakes when hidden regime changes hit.",
+        "Governance Guidance: Preserve protected pockets of unguided human experimentation to guard long-run organizational adaptability."
+      ],
+      "modalGroups": {
+        "objective": [
+          "Evaluate long-term organizational learning consequences when enterprises replace human managers' idiosyncratic decisions with ML models.",
+          "Analyze the tension between short-term precision gains and long-term adaptive variety."
+        ],
+        "outcomes": [
+          "Shows ML reduces routine variability and noise—yielding short-run gains—while eliminating exploratory variation needed for radical adaptation.",
+          "Establishes structural propositions on when ML standardization harms learning under environmental turbulence."
+        ],
+        "importantConcepts": [
+          "Requisite Variety — Portfolio of diverse decision heuristics across an organization",
+          "Centralized ML Myopia — Over-fitting future strategy solely to historical regularities",
+          "Protected Exploration — Preserving decentralized human judgment pockets"
+        ],
+        "architectureFlow": [
+          { "stage": "1. Decentralized Human Base", "detail": "Managers experiment heterogeneously, generating noisy errors plus novel discoveries" },
+          { "stage": "2. Centralized ML Rollout", "detail": "Models optimize historical averages uniformly across operating units" },
+          { "stage": "3. Variance Collapse", "detail": "Short-term error drops sharply, while outlier experimentation ceases" },
+          { "stage": "4. Regime-Shift Vulnerability", "detail": "Firm loses adaptive responses when underlying market assumptions break" }
+        ],
+        "futureScope": [
+          "Test empirically how exploratory AI prompting vs. predictive ML differentially impact strategic variety.",
+          "Quantify optimal budgets for human 'variance protection' across dynamic industries."
+        ],
+        "whyImportant": "Essential strategic warning for executives: cutting short-term decision variance with ML can silently destroy your firm's long-term evolutionary adaptability."
+      }
+    },
+    {
+      "id": "shrestha-augmenting-deep-learning-2021",
+      "year": 2021,
+      "title": "Augmenting Organizational Decision-Making with Deep Learning Algorithms: Principles, Promises, and Challenges",
+      "authors": "Yash Raj Shrestha, Vaibhav Krishna, Georg von Krogh (Journal of Business Research)",
+      "tags": ["Deep Learning", "Decision Structures", "Explainability", "Organizational Design"],
+      "paperUrl": "https://doi.org/10.1016/j.jbusres.2020.09.068",
+      "isRecommended": false,
+      "isPeerReviewed": true,
+      "publicationType": "Peer-Reviewed Article",
+      "levelOfAnalysis": "Organization & System",
+      "teaser": "Maps technical trade-offs of deep learning (scale vs. opacity) into concrete organizational governance principles for interpretability, ethics, and hybrid integration.",
+      "summaryPoints": [
+        "Bridging CS and Org Theory: Translates deep learning representation power and black-box risks into management principles.",
+        "Core Trade-off: Higher predictive depth demands tighter organizational compensating controls around bias, robustness, and auditing.",
+        "Integration Principles: Specifies data governance, model interpretability translation roles, and human escalation safeguards.",
+        "Operational Barriers: Highlights hidden engineering debt and accountability vacuums inside uncoordinated corporate deployments.",
+        "Practice Value: Guides transformation leaders bridging data-science teams and business-unit risk owners."
+      ],
+      "modalGroups": {
+        "objective": [
+          "Synthesize architectural properties of deep learning models with organizational decision-making constraints.",
+          "Formulate managerial design principles for responsibly deploying high-complexity algorithms."
+        ],
+        "outcomes": [
+          "Maps how representation depth trades off against causal transparency across executive, operational, and customer-facing decisions.",
+          "Defines organizational guardrails required before delegating decision leverage to opaque neural networks."
+        ],
+        "importantConcepts": [
+          "Representation–Interpretability Trade-off — Predictive accuracy vs. human explainability",
+          "Algorithmic Translators — Boundary-spanning roles converting model outputs into strategy",
+          "Hybrid Accountability — Preserving legal/managerial ownership over opaque systems"
+        ],
+        "architectureFlow": [
+          { "stage": "1. Deep Learning Signal", "detail": "Unstructured enterprise data ingested into multi-layer opaque models" },
+          { "stage": "2. Interpretability Layer", "detail": "Explainability proxies and robustness audits evaluate reliability" },
+          { "stage": "3. Managerial Translation", "detail": "Domain owners contextualize machine probabilities against strategy" },
+          { "stage": "4. Governed Action", "detail": "Auditable decision execution with clear override accountability" }
+        ],
+        "futureScope": [
+          "Update deep learning governance templates for multimodal foundation models with external tool invocation.",
+          "Investigate real-world ROI of internal translator teams bridging ML engineering and strategy."
+        ],
+        "whyImportant": "Practical blueprint connecting technical neural-network constraints directly to boardroom and operational governance structures."
+      }
+    },
+    {
+      "id": "jia-ai-augments-employee-creativity-2024",
+      "year": 2024,
+      "title": "When and How Artificial Intelligence Augments Employee Creativity",
+      "authors": "Nan Jia, Xueming Luo, Zheng Fang, Chenxi Liao (Academy of Management Journal)",
+      "tags": ["Employee Creativity", "Skill Heterogeneity", "Field Experiment", "AMJ"],
+      "paperUrl": "https://doi.org/10.5465/amj.2022.0426",
+      "isRecommended": true,
+      "isPeerReviewed": true,
+      "publicationType": "Peer-Reviewed Article",
+      "levelOfAnalysis": "Individual & Firm",
+      "teaser": "Field experiment demonstrating that AI frees up human attention from routine analysis so senior employees generate higher-value creative ideas while novices experience limited gains.",
+      "summaryPoints": [
+        "Field Study: Randomized field experiment inside a large enterprise testing conversational AI assistance in outbound sales.",
+        "Attention Reallocation Mechanism: Automating routine customer-profile tasks frees scarce human working memory for creative framing.",
+        "Heterogeneous Returns: Skilled, high-capability employees achieve substantial creative output lift, whereas low-skill employees benefit far less in creative sales.",
+        "Dual-Path Contrast: Contrasts routine productivity compression (where novices catch up) against open-ended creativity amplification (where top talent surges).",
+        "Leadership Takeaway: Pair AI tools with creative skill coaching so junior staff convert saved time into innovative problem framing."
+      ],
+      "modalGroups": {
+        "objective": [
+          "Test causally in a real corporate field setting whether and for whom AI augments creative workplace output.",
+          "Uncover the cognitive attention mechanism linking AI assistance to creative problem-solving."
+        ],
+        "outcomes": [
+          "AI significantly improves creative quality and conversion performance by relieving cognitive overload on routine information steps.",
+          "Contrary to pure writing tasks, complex creative sales gains concentrate among higher-skilled employees who redeploy freed attention strategically."
+        ],
+        "importantConcepts": [
+          "Cognitive Bandwidth Reallocation — Shifting freed attention from routine tasks to creative ideation",
+          "Skill-Biased Creative Amplification — High-skill experts converting AI assistance into larger creative leaps",
+          "Routine vs. Non-Routine Complementarity — Divergent distributional effects by task type"
+        ],
+        "architectureFlow": [
+          { "stage": "1. AI Routine Automation", "detail": "Algorithm synthesizes baseline facts and routine interaction scripts" },
+          { "stage": "2. Cognitive Capacity Freed", "detail": "Employee mental bandwidth shifts away from repetitive lookup" },
+          { "stage": "3. Skill-Moderated Ideation", "detail": "Experienced workers invest freed focus into novel contextual reframing" },
+          { "stage": "4. Creative Output Surge", "detail": "Higher originality and commercial conversion outcomes emerge" }
+        ],
+        "futureScope": [
+          "Track whether guided prompt scaffolding helps lower-tenure staff unlock creative bandwidth benefits.",
+          "Study team-level spillovers when top creative performers scale via AI copilots."
+        ],
+        "whyImportant": "Landmark Academy of Management Journal field RCT showing the exact nuance leaders miss: AI helps novices catch up on routine tasks, yet amplifies senior talent on complex creative judgment."
+      }
+    },
+    {
+      "id": "vaccaro-combinations-humans-ai-meta-2024",
+      "year": 2024,
+      "title": "When Combinations of Humans and AI Are Useful: A Systematic Review and Meta-Analysis",
+      "authors": "Michelle Vaccaro, Abdullah Almaatouq, Thomas W. Malone (Nature Human Behaviour)",
+      "tags": ["Meta-Analysis", "Synergy", "Human-AI Teams", "Nature Human Behaviour"],
+      "paperUrl": "https://doi.org/10.1038/s41562-024-02024-1",
+      "isRecommended": true,
+      "isPeerReviewed": true,
+      "publicationType": "Peer-Reviewed Article",
+      "levelOfAnalysis": "Task & Team",
+      "teaser": "Synthesizes 106 experimental studies proving that human+AI teams achieve true synergy on creative generation tasks—but on average perform worse than standalone AI on pure prediction tasks.",
+      "summaryPoints": [
+        "Meta-Analytic Scope: Quantifies 370 effect sizes across 106 experimental studies comparing Human+AI against human-only and AI-only baselines.",
+        "Headline Shock: On average, human-AI combinations outperformed the better standalone baseline zero times across pure analytical decision tasks.",
+        "Where Synergy Appears: Clear positive human+AI synergy occurs in content creation tasks and when humans hold substantially higher baseline accuracy than AI.",
+        "Loss Diagnosis: When AI outperforms humans solo, forcing human sign-off introduces noise and over-correction errors.",
+        "Strategic Rule: Reserve hybrid teaming for creative synthesis or complementary private data—otherwise deploy full algorithmic automation with periodic audit."
+      ],
+      "modalGroups": {
+        "objective": [
+          "Establish empirical consensus across over 100 experiments on when human-AI combinations actually outperform both solo humans and solo AI.",
+          "Test task-type and capability-asymmetry moderators of hybrid synergy."
+        ],
+        "outcomes": [
+          "Strong overall lift relative to unassisted humans (Hedges g ≈ 0.64), yet negative net synergy relative to standalone AI on decision tasks.",
+          "Genuine positive complementary synergy concentrates cleanly in generative creation tasks."
+        ],
+        "importantConcepts": [
+          "Strong vs. Weak Synergy — Beating BOTH actors alone vs. merely helping humans",
+          "Creation vs. Decision Split — Generative tasks yield synergy; structured prediction often favors AI solo",
+          "Harmful Intervention — Human overriding superior statistical models due to miscalibrated confidence"
+        ],
+        "architectureFlow": [
+          { "stage": "1. Task Classification", "detail": "Categorize work into Creation/Synthesis vs. Analytical Prediction/Decision" },
+          { "stage": "2. Relative Baseline Check", "detail": "Compare Human-only accuracy against AI-only benchmark" },
+          { "stage": "3. Topology Selection", "detail": "Hybrid Co-Creation for generative tasks; Direct Automation + Audit where AI leads" },
+          { "stage": "4. Verified Net Synergy", "detail": "Avoid costly human friction where standalone models already dominate" }
+        ],
+        "futureScope": [
+          "Expand meta-analytic tracking to multi-turn agentic workflows and executive strategic planning settings.",
+          "Test training interventions that reduce detrimental human overrides on quantitative tasks."
+        ],
+        "whyImportant": "The definitive 2024 Nature Human Behaviour empirical reality check: stops managers from blindly putting 'humans in every loop' where standalone models already win."
+      }
+    },
+    {
+      "id": "hemmer-complementarity-human-ai-2025",
+      "year": 2025,
+      "title": "Complementarity in Human-AI Collaboration: Concept, Sources, and Evidence",
+      "authors": "Patrick Hemmer, Max Schemmer, Niklas Kühl, Michael Vössing, Gerhard Satzger (European Journal of Information Systems)",
+      "tags": ["Complementarity", "IS Theory", "Information Asymmetry", "Cognitive Styles", "EJIS"],
+      "paperUrl": "https://doi.org/10.1080/0960085X.2025.2475962",
+      "isRecommended": true,
+      "isPeerReviewed": true,
+      "publicationType": "Peer-Reviewed Article",
+      "levelOfAnalysis": "Dyadic & System",
+      "teaser": "Systematizes three structural sources of true human-AI complementarity—asymmetric information, divergent capability endowments, and hybrid interaction design.",
+      "summaryPoints": [
+        "Conceptual Clarification: Separates naive human assistance from true complementary team performance exceeding both solo baselines.",
+        "Three Sources of Complementarity: Contextual private information, complementary cognitive styles, and structured interactive interfaces.",
+        "Empirical Audit: Reviews behavioral and IS design science evidence showing why naive UI scorecards fail to trigger complementarity.",
+        "Interface Design: Highlights how active learning, abstention options, and non-binding counterfactual cues sustain human judgment.",
+        "Systemic Blueprint: Gives IS architects a concrete design taxonomy before building enterprise copilot interfaces."
+      ],
+      "modalGroups": {
+        "objective": [
+          "Create a unified conceptualization of human-AI complementarity across IS, HCI, and management literature.",
+          "Identify underlying drivers and architectural interfaces that reliably unlock beyond-solo synergy."
+        ],
+        "outcomes": [
+          "Synthesizes complementarity into Information Asymmetry (private human cues) and Capability Asymmetry (orthogonal error profiles).",
+          "Shows interface calibration (abstention, confidence bounds, sequential reveal) dictates whether theoretical synergy materializes in practice."
+        ],
+        "importantConcepts": [
+          "Information Asymmetry — Contextual tacit signals visible only to humans or sensors",
+          "Capability Asymmetry — Distinct statistical vs. causal reasoning profiles",
+          "Interaction Design Levers — Interface rules preventing anchoring and fatigue"
+        ],
+        "architectureFlow": [
+          { "stage": "1. Asymmetric Inputs", "detail": "Human holds contextual cues while AI holds high-dimensional patterns" },
+          { "stage": "2. Calibrated Interface", "detail": "UI delays anchoring or uses confidence abstention to prompt reflection" },
+          { "stage": "3. Complementary Integration", "detail": "Distinct reasoning modes combine without erasing minority cues" },
+          { "stage": "4. Super-Additive Performance", "detail": "Joint decision surpasses both solo actors cleanly" }
+        ],
+        "futureScope": [
+          "Formalize interface standards for multi-agent collaborative workspaces where models also negotiate context.",
+          "Measure longitudinal durability of complementarity as model capabilities evolve rapidly."
+        ],
+        "whyImportant": "Bridges abstract management complementarity theory directly with concrete UI and workflow engineering mechanisms."
+      }
+    },
+    {
+      "id": "otis-uneven-impact-entrepreneurial-ai-2026",
+      "year": 2026,
+      "title": "The Uneven Impact of Generative Artificial Intelligence on Entrepreneurial Performance: Evidence from a Field Experiment in Kenya",
+      "authors": "Nicholas G. Otis, Rowan Clarke, Solène Delecourt, David Holtz, Rembrand Koning (Management Science)",
+      "tags": ["Entrepreneurship", "Skill Divergence", "Field Experiment", "Management Science", "Strategy"],
+      "paperUrl": "https://doi.org/10.1287/mnsc.2024.06909",
+      "isRecommended": true,
+      "isPeerReviewed": true,
+      "publicationType": "Peer-Reviewed Article",
+      "levelOfAnalysis": "Firm & Entrepreneur",
+      "teaser": "Field experiment with 640 entrepreneurs proving GPT-4 business advice boosted top performers by 15%+ while hurting lower performers ~8–10% due to implementation filtering gaps.",
+      "summaryPoints": [
+        "Field Setting: Randomized control trial of 640 small-business entrepreneurs in Kenya receiving WhatsApp-based GPT-4 business coaching.",
+        "Zero Average, Huge Variance: Null average profit effect masked dramatic polarization across pre-existing managerial capability.",
+        "Rich Get Richer: Top-baseline entrepreneurs boosted profit by over 15% by selecting high-leverage recommendations.",
+        "Bottom-Half Penalty: Lower-performing entrepreneurs lost roughly 8–10% because AI suggested complex initiatives beyond their execution capacity.",
+        "Strategic Warning: Generative advice can widen strategic inequality across managers unless scoped by baseline capability."
+      ],
+      "modalGroups": {
+        "objective": [
+          "Measure real-world causal profit impacts when entrepreneurs utilize generative AI as a strategic advisor.",
+          "Contrast standardized skill-leveling hypotheses against heterogeneous managerial filtering ability."
+        ],
+        "outcomes": [
+          "Average firm impact hovers near zero while splitting sharply between high-capability gainers (+15%) and low-capability losers (-8% to -10%).",
+          "Text logs confirm low performers pursued overwhelming, poorly fitted recommendations rather than basic execution wins."
+        ],
+        "importantConcepts": [
+          "Advisory Filtering Capacity — Managerial skill required to select feasible vs. destructive AI ideas",
+          "Capability Divergence — AI widening performance gaps in complex strategic settings",
+          "Contextual Overreach — Generic frontier advice clashing with local resource constraints"
+        ],
+        "architectureFlow": [
+          { "stage": "1. Heterogeneous Managers", "detail": "Entrepreneurs differ in baseline business acumen and resource slack" },
+          { "stage": "2. Generative Strategy Mentor", "detail": "Conversational LLM supplies tailored yet high-variance operational ideas" },
+          { "stage": "3. Advisory Filtering Gate", "detail": "Top leaders adapt feasible steps; weaker managers over-commit blindly" },
+          { "stage": "4. Polarized Firm Performance", "detail": "Divergent P&L trajectories despite identical AI tool access" }
+        ],
+        "futureScope": [
+          "Train AI coaches conditioned explicitly on firm liquidity and execution capacity limits.",
+          "Test across middle-management corporate tiers inside diversified enterprises."
+        ],
+        "whyImportant": "Crucial Management Science antidote to naive 'AI helps novices most' assumptions—showing that in ill-structured strategic management, AI rewards strong judgment and penalizes weak filtering."
+      }
+    },
+    {
+      "id": "doshi-hauser-creativity-diversity-2024",
+      "year": 2024,
+      "title": "Generative Artificial Intelligence Enhances Individual Creativity but Reduces the Collective Diversity of Novel Content",
+      "authors": "Anil R. Doshi, Oliver P. Hauser (Science Advances)",
+      "tags": ["Collective Diversity", "Creative Homogenization", "GenAI", "Science Advances"],
+      "paperUrl": "https://doi.org/10.1126/sciadv.adn5290",
+      "isRecommended": true,
+      "isPeerReviewed": true,
+      "publicationType": "Peer-Reviewed Article",
+      "levelOfAnalysis": "Individual & Ecosystem",
+      "teaser": "Randomized experiment demonstrating the strategic paradox of generative creativity: GenAI boosts individual story quality while homogenizing ecosystem diversity by 10%+.",
+      "summaryPoints": [
+        "Experimental Design: Randomized creative generation study providing zero, one, or five GPT-4 story ideas across 300+ writers.",
+        "Individual Gain: AI-assisted writers produced significantly higher-rated creative works, driven primarily by lower-baseline creators.",
+        "Collective Penalty: Semantic similarity across all AI-assisted outputs jumped sharply, reducing portfolio novelty.",
+        "Strategic Implication: Firms relying uniformly on identical foundation prompts risk convergent product designs and commoditized branding.",
+        "Organizational Fix: Incentive structures must explicitly reward idiosyncratic human deviation beyond AI baseline drafts."
+      ],
+      "modalGroups": {
+        "objective": [
+          "Separate individual creative quality gains from ecosystem-wide diversity loss under generative AI adoption.",
+          "Quantify how multi-idea AI prompting shifts exploration variance."
+        ],
+        "outcomes": [
+          "Writers aided by AI scored ~8–9% higher on creativity and enjoyment, erasing baseline creativity disadvantages.",
+          "However, collective diversity across generated outputs narrowed markedly, anchoring teams inside the model's latent center."
+        ],
+        "importantConcepts": [
+          "Local Lift vs. Global Homogenization — Raising average floor while shrinking creative tail variance",
+          "Anchoring on Latent Modes — Convergence onto statistically typical model themes",
+          "Portfolio Novelty Risk — Industry-wide commoditization when rivals share prompts"
+        ],
+        "architectureFlow": [
+          { "stage": "1. Creative Task Prompt", "detail": "Workers initiate ideation individually across open problem space" },
+          { "stage": "2. Generative Idea Injection", "detail": "Shared LLM supplies plausible high-floor starting concepts" },
+          { "stage": "3. Individual Refinement", "detail": "Quality rises fastest for novices using AI scaffolding" },
+          { "stage": "4. Collective Convergence", "detail": "Aggregate output pool narrows into higher cross-item similarity" }
+        ],
+        "futureScope": [
+          "Test prompting workflows, temperature diversity, or fine-tuned cultural priors to restore creative variance.",
+          "Examine long-run innovation impacts across product design and academic science."
+        ],
+        "whyImportant": "Must-read empirical study for innovation strategists highlighting why winning with GenAI requires deliberate incentives against convergent homogenization."
+      }
+    },
+    {
+      "id": "loaiza-rigobon-epoch-human-ai-2024",
+      "year": 2024,
+      "title": "The EPOCH of AI: Human-Machine Complementarities at Work",
+      "authors": "Isabella Loaiza, Roberto Rigobon (MIT Sloan / SSRN)",
+      "tags": ["EPOCH Framework", "Human Capital", "Augmentation", "Task Taxonomy", "Labor"],
+      "paperUrl": "https://dx.doi.org/10.2139/ssrn.5028371",
+      "isRecommended": true,
+      "isPeerReviewed": true,
+      "publicationType": "Peer-Reviewed Working Paper",
+      "levelOfAnalysis": "Task & Labor Market",
+      "teaser": "Empirical O*NET and workforce analysis defining five enduring human-intensive dimensions—Empathy, Presence, Opinion, Creativity, and Hope (EPOCH)—that anchor human-AI complementarity.",
+      "summaryPoints": [
+        "Framework: Introduces the EPOCH score across Empathy, Presence, Opinion/Judgment, Creativity, and Hope across 19,000+ workplace tasks.",
+        "Augmentation vs. Substitution: High-EPOCH tasks exhibit strong human-AI complementarity and rising growth rather than pure displacement.",
+        "Labor Reallocation Evidence: US occupational employment trends increasingly reward social-judgment and leadership competencies paired with technical tools.",
+        "Strategic HR Alignment: Reorients corporate reskilling away from narrow syntax toward judgment, communication, and ethical presence.",
+        "Policy & Firm Metric: Provides empirical operationalization for auditing human-capital resilience inside organizational restructurings."
+      ],
+      "modalGroups": {
+        "objective": [
+          "Identify empirically which durable human capabilities resist statistical automation and maximize joint human-AI productivity.",
+          "Map shifting task value across occupational structures."
+        ],
+        "outcomes": [
+          "Tasks intense in Empathy, Presence, Opinion, Creativity, and Hope remain strongly anchored to human workers and show robust growth.",
+          "Shows complementarity operates by elevating human relational/judgment bandwidth as AI absorbs codified processing."
+        ],
+        "importantConcepts": [
+          "EPOCH Capabilities — Empathy, Presence, Opinion, Creativity, Hope",
+          "Task Complementarity Mapping — Separating substitution exposure from augmentation growth",
+          "Human-Centric Reallocation — Strategic workforce pivot toward relational leadership"
+        ],
+        "architectureFlow": [
+          { "stage": "1. Occupational Task Audit", "detail": "Decompose firm roles into granular operational task statements" },
+          { "stage": "2. EPOCH Dimensional Scoring", "detail": "Rate tasks on relational presence, ethical opinion, empathy, and creativity" },
+          { "stage": "3. AI Allocation Matrix", "detail": "Automate low-EPOCH processing while augmenting high-EPOCH judgment roles" },
+          { "stage": "4. Workforce Evolution", "detail": "Reinvest saved capacity into client empathy and strategic leadership" }
+        ],
+        "futureScope": [
+          "Track wage premiums over time inside firms adopting EPOCH-aligned career ladders.",
+          "Validate cross-national differences in social-presence premiums across service sectors."
+        ],
+        "whyImportant": "Gives HR strategists and organizational researchers a concrete, positive map of what human skills grow MORE valuable alongside advancing AI."
+      }
+    },
+    {
+      "id": "brynjolfsson-rock-syverson-productivity-j-curve-2021",
+      "year": 2021,
+      "title": "The Productivity J-Curve: How Intangibles Complement General Purpose Technologies",
+      "authors": "Erik Brynjolfsson, Daniel Rock, Chad Syverson (AEJ: Macroeconomics)",
+      "tags": ["Productivity J-Curve", "Intangible Capital", "GPT", "Econometrics"],
+      "paperUrl": "https://doi.org/10.1257/mac.20180386",
+      "isRecommended": true,
+      "isPeerReviewed": true,
+      "publicationType": "Peer-Reviewed Article",
+      "levelOfAnalysis": "Firm & Macroeconomic",
+      "teaser": "Explains the AI productivity paradox via unmeasured intangible investments: firms sacrifice short-run measured output while rebuilding human workflows and data structures before reaping surge gains.",
+      "summaryPoints": [
+        "Macro-Micro Paradox: Explains why transformative technologies initially appear sluggish in official productivity statistics.",
+        "Intangible Co-Invention: Capturing value from General Purpose Technologies requires expensive unmeasured business-process redesign and training.",
+        "The J-Curve Shape: Early productivity dips below trend during reorganization before surging as complementary intangibles compound.",
+        "Empirical Validation: Calibrates intangible adjustment across electricity, IT, and emerging AI investment waves.",
+        "Executive Patience: Warns boards against abandoning strategic AI transformations mid-trough before workflow restructuring completes."
+      ],
+      "modalGroups": {
+        "objective": [
+          "Resolve the apparent disconnect between rapid AI technical progress and lagging aggregate corporate productivity.",
+          "Formalize how unmeasured organizational capital distorts TFP growth trajectories during GPT transitions."
+        ],
+        "outcomes": [
+          "Demonstrates mathematically that intangible co-investment depresses early measured output ('the dip') and drives subsequent exponential payoff ('the surge').",
+          "Reinterprets slow initial AI ROI as structural investment lag rather than technological failure."
+        ],
+        "importantConcepts": [
+          "General Purpose Technology (GPT) — Foundational innovation requiring economy-wide reorganization",
+          "Unmeasured Intangible Capital — Organizational processes, workforce training, and redesigned incentives",
+          "Productivity J-Curve — Early investment trough followed by compounding TFP payoff"
+        ],
+        "architectureFlow": [
+          { "stage": "1. GPT Installation Shock", "detail": "Firms deploy capital into core AI software and compute tools" },
+          { "stage": "2. Intangible Build Trough", "detail": "Output temporarily lags as staff divert time into workflow redesign & retraining" },
+          { "stage": "3. Capital Compounding", "detail": "Intangible routines, data moats, and skills co-adapt around AI" },
+          { "stage": "4. Productivity Surge", "detail": "Delayed aggregate performance gains materialize above historical trend" }
+        ],
+        "futureScope": [
+          "Measure generative-AI intangible build cycles at granular firm levels using matched HR and financial panels.",
+          "Identify management practices that compress the depth and duration of the J-curve trough."
+        ],
+        "whyImportant": "The most important economic explanation for why enterprise AI ROI takes years of organizational redesign to show up in aggregate balance sheets."
+      }
+    },
+    {
+      "id": "tambe-cappelli-yakubovich-ai-hrm-2019",
+      "year": 2019,
+      "title": "Artificial Intelligence in Human Resources Management: Challenges and a Path Forward",
+      "authors": "Prasanna Tambe, Peter Cappelli, Valery Yakubovich (California Management Review)",
+      "tags": ["HR Strategy", "People Analytics", "Causal Complexity", "Algorithmic Fairness", "CMR"],
+      "paperUrl": "https://doi.org/10.1177/0008125619867910",
+      "isRecommended": true,
+      "isPeerReviewed": true,
+      "publicationType": "Peer-Reviewed Article",
+      "levelOfAnalysis": "Organization & HRM",
+      "teaser": "Pinpoints four structural obstacles blocking algorithmic people-management—complex HR phenomena, small sample constraints, ethical fairness mandates, and adverse employee reaction.",
+      "summaryPoints": [
+        "Four Core HR Challenges: Complexity of 'good performance' constructs, scarce training samples (few hires/firings), legal fairness constraints, and worker gaming.",
+        "Causal Funnel Gap: Warns against automating hiring and promotion strictly from correlational historical labels that bake in legacy bias.",
+        "Small-Data Reality: Unlike web clicks, high-stakes managerial promotions occur infrequently, starving pure statistical ML.",
+        "Organizational Path Forward: Proposes randomized human-assisted experimentation, transparent appeals, and procedural fairness.",
+        "Practical Impact: Establishes foundational governance rules for AI deployment in talent acquisition and workforce analytics."
+      ],
+      "modalGroups": {
+        "objective": [
+          "Diagnose why machine learning algorithms perform dramatically worse in strategic HR and people management than in marketing or logistics.",
+          "Design an organizational roadmap uniting statistical rigor with procedural workforce fairness."
+        ],
+        "outcomes": [
+          "Classifies four structural bottlenecks: Construct Complexity, Small Sample Data, Ethical/Legal Accountability, and Adverse Employee Behavior.",
+          "Advocates balanced hybrid scoring paired with human oversight and explicit employee participation."
+        ],
+        "importantConcepts": [
+          "HR Construct Complexity — Multi-dimensionality of leadership and team contribution",
+          "Small-N Workforce Data — Infrequent promotion/turnover events limiting pure deep learning",
+          "Procedural Fairness — Transparent recourse sustaining organizational legitimacy"
+        ],
+        "architectureFlow": [
+          { "stage": "1. Workforce Data Audit", "detail": "Recognize sparse, noisy, historically biased HR records" },
+          { "stage": "2. Construct Definition", "detail": "Specify clear, equitable criteria for performance before modeling" },
+          { "stage": "3. Constrained ML Scoring", "detail": "Audit models for disparate impact and interpretability" },
+          { "stage": "4. Fair Hybrid Governance", "detail": "Retain human discretion, appeals, and random exploration to mitigate bias" }
+        ],
+        "futureScope": [
+          "Audit generative LLM resume screening and automated performance review assistants against EU AI Act high-risk mandates.",
+          "Evaluate long-run turnover and trust effects of algorithmic career steering."
+        ],
+        "whyImportant": "Classic California Management Review anchor reminding leaders why people decisions cannot be automated like ad clicks—vital for CHROs and AI governance teams."
+      }
+    },
+    {
+      "id": "jarrahi-human-ai-symbiosis-2018",
+      "year": 2018,
+      "title": "Artificial Intelligence and the Future of Work: Human-AI Symbiosis in Organizational Decision Making",
+      "authors": "Mohammad Hossein Jarrahi (Business Horizons)",
+      "tags": ["Human-AI Symbiosis", "Uncertainty", "Equivocality", "Complexity", "Decision Making"],
+      "paperUrl": "https://doi.org/10.1016/j.bushor.2018.03.007",
+      "isRecommended": false,
+      "isPeerReviewed": true,
+      "publicationType": "Peer-Reviewed Article",
+      "levelOfAnalysis": "Organization & Executive",
+      "teaser": "Maps comparative advantages in organizational decision-making: AI excels at analytical complexity while humans remain indispensable for intuitive navigation of uncertainty and equivocality.",
+      "summaryPoints": [
+        "Conceptual Matrix: Distinguishes Complexity (volume/variables), Uncertainty (lack of info), and Equivocality (conflicting values/interpretations).",
+        "AI Comparative Edge: Dominates high-dimensional Complexity through superior computational breadth and pattern mining.",
+        "Human Comparative Edge: Excels at intuitive Synthesis under genuine Uncertainty and political negotiation under Equivocality.",
+        "Symbiosis Imperative: Optimal decision outcomes emerge from ongoing division of cognitive labor rather than replacement.",
+        "Executive Application: Guides leadership teams sorting complex data forecasting away from ambiguous stakeholder negotiations."
+      ],
+      "modalGroups": {
+        "objective": [
+          "Establish clear comparative boundaries between human intuitive cognition and algorithmic analytical reasoning across strategic decisions.",
+          "Advance an organizational model of human-AI symbiosis rather than zero-sum automation."
+        ],
+        "outcomes": [
+          "Demonstrates why Uncertainty and Equivocality defy purely data-driven statistical resolution.",
+          "Frames managers as political synthesizers orchestrating analytical AI inputs alongside competing stakeholder norms."
+        ],
+        "importantConcepts": [
+          "Complexity vs. Uncertainty vs. Equivocality — Three distinct cognitive barriers",
+          "Intuitive Judgment — Holistic pattern framing under novel/sparse conditions",
+          "Cognitive Division of Labor — Allocating tasks by comparative cognitive strength"
+        ],
+        "architectureFlow": [
+          { "stage": "1. Strategic Challenge Classification", "detail": "Identify whether blocker is data Complexity, Uncertainty, or Value Equivocality" },
+          { "stage": "2. Analytical Processing", "detail": "Deploy AI to reduce computational Complexity and map statistical likelihoods" },
+          { "stage": "3. Human Contextual Framing", "detail": "Managers navigate non-computable Uncertainty and conflicting goals" },
+          { "stage": "4. Symbiotic Execution", "detail": "Integrated choice reflects both statistical depth and organizational legitimacy" }
+        ],
+        "futureScope": [
+          "Re-test equivocality boundaries as persuasive LLMs begin framing conflicting stakeholder narratives.",
+          "Empirical field tracking of symbiotic division of labor inside crisis-response teams."
+        ],
+        "whyImportant": "Crisp, intuitive taxonomy helping any manager distinguish computational complexity (give to AI) from stakeholder equivocality (keep with leaders)."
+      }
+    },
+    {
+      "id": "choudhury-ml-human-capital-complementarity-2020",
+      "year": 2020,
+      "title": "Machine Learning and Human Capital Complementarities: Experimental Evidence on Bias Mitigation",
+      "authors": "Prithwiraj Choudhury, Evan Starr, Rajshree Agarwal (Strategic Management Journal)",
+      "tags": ["Human Capital", "Input Bias", "Patent Examiners", "Field Experiment", "SMJ"],
+      "paperUrl": "https://doi.org/10.1002/smj.3152",
+      "isRecommended": true,
+      "isPeerReviewed": true,
+      "publicationType": "Peer-Reviewed Article",
+      "levelOfAnalysis": "Individual & Strategic Human Capital",
+      "teaser": "Randomized field experiment at the USPTO showing even the best ML tools fail when firm-specific human domain judgment is absent to correct input-incompleteness bias.",
+      "summaryPoints": [
+        "Natural & Field Experiment: Evaluates ML prior-art search tools among US Patent and Trademark Office examiners.",
+        "Input-Incompleteness Bias: Algorithms underperform whenever training features miss nuanced semantic context outside structured records.",
+        "Complementary Human Capital: Examiners holding high domain-specific expertise spot ML omissions and outperform naive ML adopters.",
+        "Training Policy: Combining technical tool literacy with firm-specific human capital eliminates input-bias penalties.",
+        "Strategy Lesson: Hiring generic AI specialists cannot replace deep domain human capital in knowledge-intensive organizations."
+      ],
+      "modalGroups": {
+        "objective": [
+          "Examine empirically how ML search tools interact with general versus domain-specific human capital inside complex knowledge firms.",
+          "Diagnose 'input-incompleteness bias' when automated predictors operate on partially captured realities."
+        ],
+        "outcomes": [
+          "ML quality drops significantly when inputs omit tacit or non-standardized domain features.",
+          "Employees possessing strong firm/domain expertise bridge input gaps—producing superior decision quality alongside ML."
+        ],
+        "importantConcepts": [
+          "Input-Incompleteness Bias — Systematic ML failure when critical context sits outside training features",
+          "Domain-Specific Human Capital — Deep experiential intuition that audits incomplete predictions",
+          "Technical Literacy Synergy — Training experts to interrogate rather than defer to model search"
+        ],
+        "architectureFlow": [
+          { "stage": "1. Complex Evaluation Task", "detail": "Evaluate multidimensional unstructured documents (e.g., novel patent claims)" },
+          { "stage": "2. ML Model Limitation", "detail": "Predictor suffers from incomplete input representation across semantic nuances" },
+          { "stage": "3. Domain Expert Audit", "detail": "Deep specialist recognizes missing cues and adjusts query parameters" },
+          { "stage": "4. Biased Error Mitigation", "detail": "Joint human-ML outcome beats both standalone systems reliably" }
+        ],
+        "futureScope": [
+          "Compare input-incompleteness effects in sparse predictive ML versus billion-parameter multimodal RAG pipelines.",
+          "Study hiring and retention strategies that preserve deep human domain tenure."
+        ],
+        "whyImportant": "Foundational Strategic Management Journal proof that AI makes deep domain expertise MORE—not less—essential to avoid hidden data blind spots."
+      }
+    },
+    {
+      "id": "steyvers-kumar-challenges-ai-assisted-2024",
+      "year": 2024,
+      "title": "Three Challenges for AI-Assisted Decision-Making",
+      "authors": "Mark Steyvers, Aakriti Kumar (Perspectives on Psychological Science)",
+      "tags": ["Mental Models", "Trust Calibration", "Complementarity", "Behavioral Science"],
+      "paperUrl": "https://doi.org/10.1177/17456916231181102",
+      "isRecommended": false,
+      "isPeerReviewed": true,
+      "publicationType": "Peer-Reviewed Article",
+      "levelOfAnalysis": "Individual & Behavioral",
+      "teaser": "Isolates three behavioral bottlenecks preventing human-AI synergy: understanding model uncertainty, calibrating reliance/trust, and forming accurate mental models of AI error boundaries.",
+      "summaryPoints": [
+        "Three Behavioral Bottlenecks: (1) Calibrating appropriate reliance, (2) Communicating model uncertainty vs. explanations, and (3) Learning mental models of AI boundaries.",
+        "Explanation Paradox: Plausible explanations often persuade humans to accept wrong answers rather than spotting errors.",
+        "Mental Model Gap: Users struggle to infer where an AI excels versus fails without structured calibration feedback.",
+        "Behavioral Prescriptions: Advocates Bayesian confidence framing, selective abstention, and error-boundary training.",
+        "Organizational Design Use: Directly guides training and decision-support UI standards across enterprise rollouts."
+      ],
+      "modalGroups": {
+        "objective": [
+          "Synthesize psychological bottlenecks explaining why human decision-makers repeatedly miss theoretical complementarity gains with AI.",
+          "Recommend actionable behavioral and interface remedies."
+        ],
+        "outcomes": [
+          "Identifies reliance calibration, misleading explanation effects, and inaccurate mental models of AI competence as primary culprits.",
+          "Shows uncertainty quantification outperforms post-hoc rationales in driving appropriate trust."
+        ],
+        "importantConcepts": [
+          "Mental Models of AI — User intuition regarding where a model is reliable vs. brittle",
+          "Persuasive Explanations Trap — Rationales inflating confidence in incorrect predictions",
+          "Calibrated Reliance — Matching deference rate strictly to relative comparative accuracy"
+        ],
+        "architectureFlow": [
+          { "stage": "1. AI Output Presentation", "detail": "System pairs prediction with calibrated confidence and boundary cues" },
+          { "stage": "2. Human Mental Model Check", "detail": "Decision-maker maps current task against learned AI reliability zone" },
+          { "stage": "3. Reliance Decision", "detail": "Accept inside trusted frontier; override or investigate where uncertainty spikes" },
+          { "stage": "4. Calibration Feedback Loop", "detail": "Post-outcome feedback refines user mental model over time" }
+        ],
+        "futureScope": [
+          "Test interactive sandbox exercises that accelerate enterprise users' mental-model calibration of frontier LLMs.",
+          "Measure longitudinal drift as silent model updates shift underlying error boundaries."
+        ],
+        "whyImportant": "Crisp behavioral checklist diagnosing the exact human psychology traps that ruin enterprise decision-support tools."
+      }
+    },
+    {
+      "id": "dellermann-hybrid-intelligence-2019",
+      "year": 2019,
+      "title": "Hybrid Intelligence",
+      "authors": "Dominik Dellermann, Philipp Ebel, Matthias Söllner, Jan Marco Leimeister (Business & Information Systems Engineering)",
+      "tags": ["Hybrid Intelligence", "Socio-Technical Design", "Mutual Learning", "BISE"],
+      "paperUrl": "https://doi.org/10.1007/s12599-019-00595-2",
+      "isRecommended": false,
+      "isPeerReviewed": true,
+      "publicationType": "Peer-Reviewed Article",
+      "levelOfAnalysis": "Socio-Technical System",
+      "teaser": "Defines Hybrid Intelligence as socio-technical systems uniting human and machine intelligence to achieve shared goals while continuously co-evolving via mutual learning.",
+      "summaryPoints": [
+        "Core Definition: Frames Hybrid Intelligence as collective human+machine socio-technical systems capable of reciprocal learning over time.",
+        "Mutual Adaptation: Humans refine machine models via contextual feedback while AI expands human pattern perception.",
+        "Design Principles: Outlines task decomposition, cognitive complementation, and shared feedback architectures.",
+        "Distinctiveness: Separates transient human-in-the-loop oversight from true co-evolutionary hybrid systems.",
+        "Scholarly Legacy: Anchored European and global IS design-science streams around human-centered AI engineering."
+      ],
+      "modalGroups": {
+        "objective": [
+          "Formalize 'Hybrid Intelligence' as a distinct socio-technical paradigm uniting AI research and Information Systems design.",
+          "Specify design mechanisms for reciprocal learning between humans and algorithms."
+        ],
+        "outcomes": [
+          "Establishes collective goal orientation and mutual learning over time as defining pillars of true hybrid systems.",
+          "Frames design rules balancing algorithmic automation scale with human contextual framing."
+        ],
+        "importantConcepts": [
+          "Hybrid Intelligence — Collective system beating solo human & solo AI while co-learning",
+          "Mutual Co-Evolution — Bidirectional feedback refining both human judgment and model weights",
+          "Socio-Technical Integration — Designing incentives and technical interfaces jointly"
+        ],
+        "architectureFlow": [
+          { "stage": "1. Shared Socio-Technical Goal", "detail": "Joint objective decomposes into human strengths and ML strengths" },
+          { "stage": "2. Collaborative Loop", "detail": "AI proposes statistical patterns while humans contribute tacit context" },
+          { "stage": "3. Mutual Feedback", "detail": "Human overrides retrain model edge cases; model outputs coach user attention" },
+          { "stage": "4. Adaptive System Growth", "detail": "Compounding collective capability improves over sequential iterations" }
+        ],
+        "futureScope": [
+          "Operationalize hybrid-intelligence metrics inside dynamic enterprise agentic workflows.",
+          "Examine governance safeguards when mutual adaptation drifts organizational norms."
+        ],
+        "whyImportant": "Concise, foundational European IS manifesto defining what authentic reciprocal learning between humans and AI systems requires."
+      }
+    },
+    {
+      "id": "bansal-explanations-complementary-chi-2021",
+      "year": 2021,
+      "title": "Does the Whole Exceed Its Parts? The Effect of AI Explanations on Complementary Team Performance",
+      "authors": "Gagan Bansal, Tongshuang Wu, Joyce Zhou, Raymond Fok, Besmira Nushi, Ece Kamar, Marco Tulio Ribeiro, Daniel Weld (ACM CHI)",
+      "tags": ["Complementary Performance", "XAI", "Anchoring", "CHI", "Interface Design"],
+      "paperUrl": "https://doi.org/10.1145/3313831.3376783",
+      "isRecommended": true,
+      "isPeerReviewed": true,
+      "publicationType": "Peer-Reviewed Article",
+      "levelOfAnalysis": "Individual & Interface",
+      "teaser": "Demonstrates across three controlled tasks that standard AI explanations increase human reliance on BOTH right AND wrong AI predictions—failing to deliver complementary synergy.",
+      "summaryPoints": [
+        "Controlled Experiments: Tested confidence displays and feature explanations across sentiment, LSAT, and tabular tasks.",
+        "Surprising Result: Explanations increased agreement indiscriminately even when AI predictions were incorrect, undermining error-catching.",
+        "Benchmark Requirement: Establishes the strict empirical standard that team accuracy must exceed BOTH unassisted human AND standalone AI.",
+        "Cognitive Mechanism: Polished rationales amplify automation bias rather than triggering analytical skepticism.",
+        "Interface Prescription: Shift from persuasive post-hoc rationales to calibrated confidence indicators and uncertainty displays."
+      ],
+      "modalGroups": {
+        "objective": [
+          "Test empirically whether Explainable AI (XAI) unlocks true complementary team performance exceeding standalone AI.",
+          "Compare confidence-only vs. explanation-augmented interfaces on error-detection rates."
+        ],
+        "outcomes": [
+          "Even when teams improved on human-only baselines, teams rarely outperformed standalone AI when models were reasonably accurate.",
+          "Explanations consistently increased human acceptance of wrong AI predictions compared to calibrated confidence baselines."
+        ],
+        "importantConcepts": [
+          "Indiscriminate Reliance — Explanations raising trust symmetrically on flawed and valid outputs",
+          "Complementary Team Standard — Strict statistical hurdle exceeding max(Human, AI)",
+          "Confidence Calibration — Lightweight alternative to persuasive narrative explanations"
+        ],
+        "architectureFlow": [
+          { "stage": "1. AI Prediction + XAI Cue", "detail": "System renders prediction paired with feature salience or rationale" },
+          { "stage": "2. Human Appraisal Bias", "detail": "Fluency of explanation reduces critical verification skepticism" },
+          { "stage": "3. Acceptance Shift", "detail": "User adopts more predictions regardless of objective correctness" },
+          { "stage": "4. Synergy Shortfall", "detail": "Fails strict benchmark against standalone algorithmic accuracy" }
+        ],
+        "futureScope": [
+          "Build adversarial or contrast-based UI hints that highlight potential counter-evidence rather than confirmatory rationales.",
+          "Test explanation formats in multi-turn LLM reasoning interfaces."
+        ],
+        "whyImportant": "Seminal empirical HCI warning for strategy & product leaders: 'Explainable AI' often persuades users to accept bad model decisions instead of catching errors."
+      }
+    },
+    {
+      "id": "wilson-daugherty-collaborative-intelligence-2018",
+      "year": 2018,
+      "title": "Collaborative Intelligence: Humans and AI Are Joining Forces",
+      "authors": "H. James Wilson, Paul R. Daugherty (Harvard Business Review)",
+      "tags": ["Collaborative Intelligence", "Missing Middle", "Role Redesign", "HBR"],
+      "paperUrl": "https://hbr.org/2018/07/collaborative-intelligence-humans-and-ai-are-joining-forces",
+      "isRecommended": true,
+      "isPeerReviewed": false,
+      "publicationType": "Harvard Business Review Managerial Framework",
+      "levelOfAnalysis": "Firm & Work Redesign",
+      "teaser": "Documents from 1,500+ enterprise deployments how top firms win in the 'missing middle' where humans train/explain/sustain AI and AI amplifies/interacts/embodies human workflows.",
+      "summaryPoints": [
+        "Empirical Base: Cross-industry survey of 1,500+ enterprises discovering pure automation falls short of collaborative human+machine redesign.",
+        "The 'Missing Middle': Dynamic socio-technical space where humans and smart machines actively work side by side rather than in isolated silos.",
+        "Three Human Roles for AI: Training models, Explaining opaque outcomes to stakeholders, and Sustaining responsible/safe operation.",
+        "Three AI Superpowers for Humans: Amplifying cognitive insight, Interacting effortlessly, and Embodying physical/digital precision.",
+        "Executive Agenda: Replace piecemeal task headcount cuts with reimagined business processes designed around complementary team roles."
+      ],
+      "modalGroups": {
+        "objective": [
+          "Explain why enterprises deploying AI primarily for labor cost-cutting see weaker performance than firms redesigning work around human-machine teams.",
+          "Identify the specific complementary roles humans and machines perform inside leading companies."
+        ],
+        "outcomes": [
+          "Proves firms achieve highest business ROI in the 'Missing Middle' combining human judgment with scalable algorithmic speed.",
+          "Defines concrete dual-track role responsibilities (Train/Explain/Sustain vs. Amplify/Interact/Embody) adopted widely by transformation offices."
+        ],
+        "importantConcepts": [
+          "The Missing Middle — Hybrid socio-technical workspace uniting human & machine strengths",
+          "Train / Explain / Sustain — Three enduring human roles governing enterprise AI",
+          "Amplify / Interact / Embody — Three technological augmentation vectors expanding worker leverage"
+        ],
+        "architectureFlow": [
+          { "stage": "1. Legacy Process Audit", "detail": "Identify rigid workflows where pure automation breaks on ambiguity" },
+          { "stage": "2. Human-to-AI Role Allocation", "detail": "Assign workers to Train models, Explain edge decisions, and Sustain safety controls" },
+          { "stage": "3. AI-to-Human Augmentation", "detail": "Deploy models to Amplify data breadth, Interact intuitively, & Embody speed" },
+          { "stage": "4. Reimagined Missing Middle", "detail": "Joint human-machine workflow delivers superior accuracy, agility, and ROI" }
+        ],
+        "futureScope": [
+          "Update Train/Explain/Sustain responsibilities for foundation agents capable of self-verification and code execution.",
+          "Audit longitudinal skill mobility among frontline staff elevated into AI explainer and trainer roles."
+        ],
+        "whyImportant": "Landmark strategic practitioner taxonomy giving transformation leaders an immediate language to move executive boards beyond pure headcount automation toward value-creating work redesign."
+      }
+    }
+  ]
+}
