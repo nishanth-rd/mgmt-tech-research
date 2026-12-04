@@ -55,8 +55,8 @@
   },
   "topicRelevance": {
     "title": "Toolchain Relevance Today: Active Scholarly & GenAI Stack",
-    "verifiedDate": "2026-11-29",
-    "verifiedUtc": "2026-11-29T08:51:42Z",
+    "verifiedDate": "2026-12-04",
+    "verifiedUtc": "2026-12-04T18:51:36Z",
     "timeServer": "time.cloudflare.com (NTP UDP:123)",
     "verdict": "High methodological leverage in late 2026: researchers who combine verified causal/structural suites (Stata, R lavaan, SmartPLS 4, CAM) with source-grounded GenAI and agent-evaluation harnesses dramatically compress replication and review cycles.",
     "worthLookingInto": "Yes—vital for research productivity and methodological rigor. Adopting modern open scholarly graphs (OpenAlex), local-LLM CAQDAS (MAXQDA Local AI), and automated eval harnesses (Inspect AI) avoids obsolete tools while satisfying journal replication standards.",
