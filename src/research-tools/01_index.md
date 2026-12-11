@@ -7,7 +7,7 @@
 
 Scholarly toolchains, DSM/SEM suites, evaluation harnesses, and source-grounded GenAI research workflows.
 
-**Relevance Verdict (2026-12-04):** High methodological leverage in late 2026: researchers who combine verified causal/structural suites (Stata, R lavaan, SmartPLS 4, CAM) with source-grounded GenAI and agent-evaluation harnesses dramatically compress replication and review cycles.
+**Relevance Verdict (2026-12-11):** High methodological leverage in late 2026: researchers who combine verified causal/structural suites (Stata, R lavaan, SmartPLS 4, CAM) with source-grounded GenAI and agent-evaluation harnesses dramatically compress replication and review cycles.
 
 ## Sections
 

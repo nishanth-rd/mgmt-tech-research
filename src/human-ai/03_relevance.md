@@ -1,9 +1,9 @@
 # Human-AI: Strategic Organizing, Management & Technology — Topic Relevance Today
 
-`Verified: 2026-12-04T18:51:36Z` `Source: time.cloudflare.com (NTP UDP:123)`
+`Verified: 2026-12-11T20:53:56Z` `Source: time.cloudflare.com (NTP UDP:123)`
 
 > [!NOTE]
-> **Verdict (2026-12-04):** Core frontier of strategic management in late 2026: firms now treat human-AI alignment, decision rights, and intangible co-investment—rather than raw model access—as the primary bottleneck to AI value capture.
+> **Verdict (2026-12-11):** Core frontier of strategic management in late 2026: firms now treat human-AI alignment, decision rights, and intangible co-investment—rather than raw model access—as the primary bottleneck to AI value capture.
 
 ## Core Assessment
 

@@ -7,7 +7,7 @@
 
 Conway's Law, Modularity, Dynamic Capabilities, Compute & Open-Weight Platform Strategy.
 
-**Relevance Verdict (2026-12-04):** Strategically decisive in late 2026: Carliss Baldwin's Design Rules Vol. 2, DORA's AI platform findings, and foundation-model compute economics make modularity and strategic bottleneck control the defining engineering-strategy questions.
+**Relevance Verdict (2026-12-11):** Strategically decisive in late 2026: Carliss Baldwin's Design Rules Vol. 2, DORA's AI platform findings, and foundation-model compute economics make modularity and strategic bottleneck control the defining engineering-strategy questions.
 
 ## Sections
 

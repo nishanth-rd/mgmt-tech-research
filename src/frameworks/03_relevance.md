@@ -1,9 +1,9 @@
 # Socio-Technical & Diffusion Evaluation Frameworks — Topic Relevance Today
 
-`Verified: 2026-12-04T18:51:36Z` `Source: time.cloudflare.com (NTP UDP:123)`
+`Verified: 2026-12-11T20:53:56Z` `Source: time.cloudflare.com (NTP UDP:123)`
 
 > [!NOTE]
-> **Verdict (2026-12-04):** Foundational theoretical engine undergoing structural renewal: classic TAM/UTAUT acceptance scales are insufficient for probabilistic GenAI, driving a 2024–2026 shift toward dynamic delegation models, affordance imbrication, and socio-technical risk standards.
+> **Verdict (2026-12-11):** Foundational theoretical engine undergoing structural renewal: classic TAM/UTAUT acceptance scales are insufficient for probabilistic GenAI, driving a 2024–2026 shift toward dynamic delegation models, affordance imbrication, and socio-technical risk standards.
 
 ## Core Assessment
 

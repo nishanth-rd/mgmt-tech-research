@@ -1,13 +1,13 @@
 # Technology & AI Adoption in Organizations and Workplaces
 
-`39 curated entries` `26 peer-reviewed` `13 industry/university reports` `2024–2028 Strategic Horizon`
+`40 curated entries` `27 peer-reviewed` `13 industry/university reports` `2024–2028 Strategic Horizon`
 
 > [!WARNING]
 > ⚠️ [AI-Generated Synthesis Notice]: Macro trends are synthesized by AI from cross-sectional academic literature and industry empirical datasets for executive decision-support.
 
 Workplace Productivity, Deskilling & Talent Pipelines, Human-AI Teaming, Algorithmic Control.
 
-**Relevance Verdict (2026-12-04):** Anchor pillar of contemporary management scholarship: in late 2026, research has matured from short-term individual speedups toward longitudinal labor-pipeline erosion, cognitive deskilling, and team restructuring.
+**Relevance Verdict (2026-12-11):** Anchor pillar of contemporary management scholarship: in late 2026, research has matured from short-term individual speedups toward longitudinal labor-pipeline erosion, cognitive deskilling, and team restructuring.
 
 ## Sections
 
@@ -16,7 +16,7 @@ Workplace Productivity, Deskilling & Talent Pipelines, Human-AI Teaming, Algorit
 
 ### Literature by Period
 
-- [2026 (3)](./04_2026.md)
+- [2026 (4)](./04_2026.md)
 - [2025 (4)](./05_2025.md)
 - [2024 (5)](./06_2024.md)
 - [2023 (11)](./07_2023.md)
