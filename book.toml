@@ -1,0 +1,17 @@
+[book]
+title = "Strategic Technology Management & Adaptation"
+description = "Academic research portal covering Technology & AI Adoption, Socio-Technical Frameworks, Engineering Systems Design, Human-AI Organizing, Agentic AI, AI Governance, and Research Tools."
+src = "src"
+
+[build]
+build-dir = "/tmp/mgmt-tech-research"
+create-missing = false
+
+[output.html]
+default-theme = "ayu"
+preferred-dark-theme = "ayu"
+site-url = "/mgmt-tech-research/"
+
+[output.html.fold]
+enable = true
+level = 0

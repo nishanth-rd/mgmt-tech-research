@@ -3,8 +3,8 @@ name: updatesite
 description: >-
   Triggers the on-demand management research site update workflow whenever "/updatesite" is mentioned in chat.
   Reads atomic date and time from remote NTP servers (time.cloudflare.com, time.google.com, time.aws.com, pool.ntp.org),
-  validates existing content without unnecessary paraphrasing, incorporates newly recognized top-tier academic papers,
-  validates commit messages against company/consultancy/university brand rules, executes guardrails, and commits locally.
+  validates existing Markdown pages without unnecessary paraphrasing, incorporates newly recognized top-tier academic papers,
+  validates commit messages against company/consultancy/university brand rules, executes guardrails, and verifies mdBook build.
   Strictly scoped to the mgmt-tech-research repository; never enabled globally.
 ---
 
@@ -18,25 +18,25 @@ Use this procedure whenever the user mentions `/updatesite` in chat while operat
    ```bash
    node scripts/get_remote_time.js
    ```
-   Extract the verified atomic UTC date/time and update `data-publish-utc` in `index.html` as well as `topicRelevance.verifiedUtc` and `verifiedDate` across `data/topics/*.json`.
+   Extract the verified atomic UTC date/time and update `Published:` in `src/01_index.md` as well as `Verified:` dates in updated `src/<domain>/03_relevance.md` and `01_index.md`.
 
-2. **Integrity Audit (Step 1):**
-   Verify the records across `data/topics/adoption.json`, `data/topics/frameworks.json`, `data/topics/systems-innovation.json`, `data/topics/human-ai.json`, `data/topics/agentic-organizing.json`, `data/topics/ai-governance.json`, `data/topics/research-tools.json`, and `data/learning/*.json`.
+2. **Integrity Audit:**
+   Review target domain folders under `src/` (`adoption`, `frameworks`, `systems-innovation`, `human-ai`, `agentic-organizing`, `ai-governance`, `research-tools`, `learning`) without arbitrary paraphrasing of already valid content.
 
-3. **Gap & Sourcing Analysis (Steps 2 & 3):**
-   If top scholars recently published a widely recognized breakthrough paper in one of the 3 domains, update or append to the relevant year record. Strictly avoid arbitrary paraphrasing of already valid content.
+3. **Add New Entries (`< 2000` lines/file):**
+   Append new entries to the relevant period/topic Markdown page using inline code pills (`` `...` ``) and `<details><summary>Summary &amp; Deep Dive</summary>` blocks. When creating a new file, link it in `src/<domain>/01_index.md` and register it in `src/SUMMARY.md`.
 
-4. **Verify Commit Hygiene (Zero Corporate/Consulting/Academic Brand Names):**
+4. **Verify Commit Hygiene & Guardrails:**
    ```bash
-   node validate.js --check-commit "feat(data): update management research catalogue and synchronize publish timestamp"
+   node validate.js --check-commit "feat(docs): update management research catalogue and synchronize publish timestamp"
    ```
 
-5. **Run Pre-Commit Guardrails:**
+5. **Build Check:**
    ```bash
-   node validate.js
+   mdbook build --dest-dir /tmp/mgmt-tech-research
    ```
 
 6. **Commit Locally (Strictly Neutral Commit Message):**
    ```bash
-   git add . && git commit -m "feat(data): update management research catalogue and synchronize publish timestamp"
+   git add . && git commit -m "feat(docs): update management research catalogue and synchronize publish timestamp"
    ```

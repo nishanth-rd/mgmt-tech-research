@@ -5,7 +5,6 @@ on:
     branches: ["main"]
   workflow_dispatch:
 
-# Permissions for GitHub Pages deployment
 permissions:
   contents: read
   pages: write
@@ -27,8 +26,16 @@ jobs:
         with:
           node-version: 22
 
-      - name: Run Content & Schema Guardrails
+      - name: Run Markdown & Hygiene Guardrails
         run: node validate.js
+
+      - name: Setup mdBook
+        uses: peaceiris/actions-mdbook@v2
+        with:
+          mdbook-version: '0.5.4'
+
+      - name: Build mdBook Site
+        run: mdbook build -d book
 
       - name: Setup GitHub Pages
         uses: actions/configure-pages@v5
@@ -38,7 +45,7 @@ jobs:
       - name: Upload Pages Artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: '.'
+          path: 'book'
 
   deploy:
     environment:

@@ -1,0 +1,21 @@
+# Socio-Technical & Diffusion Evaluation Frameworks
+
+`33 curated entries` `22 peer-reviewed` `11 industry/university reports` `Foundational to Contemporary Frontier`
+
+> [!WARNING]
+> ⚠️ [AI-Generated Synthesis Notice]: Macro trends are synthesized by AI from cross-sectional academic literature and industry empirical datasets for executive decision-support.
+
+Formal Models: TAM, UTAUT, DOI, TOE, STS Theory, CFIR 2.0, Dynamic Delegation.
+
+**Relevance Verdict (2026-12-04):** Foundational theoretical engine undergoing structural renewal: classic TAM/UTAUT acceptance scales are insufficient for probabilistic GenAI, driving a 2024–2026 shift toward dynamic delegation models, affordance imbrication, and socio-technical risk standards.
+
+## Sections
+
+- [Macro Trends](./02_trends.md)
+- [Topic Relevance Today](./03_relevance.md)
+
+### Literature by Period
+
+- [2022–2025 (13)](./04_2022-2025.md)
+- [2000–2013 (10)](./05_2000-2013.md)
+- [1951–1999 (10)](./06_1951-1999.md)
