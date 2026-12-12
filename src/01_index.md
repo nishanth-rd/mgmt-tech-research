@@ -4,7 +4,7 @@
 
 Curated academic research milestones, formal socio-technical evaluation models, strategic human-AI organizing, agentic AI, governance, systems engineering paradigms, and verified scholarly toolchains.
 
-`Published: 2026-12-11T20:53:56Z`
+`Published: 2026-12-12T08:19:26Z`
 
 ---
 
