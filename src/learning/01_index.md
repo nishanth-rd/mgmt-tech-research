@@ -1,5 +1,7 @@
 # Definitions, Quick Read & Learning
 
+`Verified: 2026-12-11`
+
 Quick-read definitions, memory hooks, key constructs, structural architectures, empirical highlights, pitfalls, and canonical DOI references.
 
 ## Sections

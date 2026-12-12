@@ -1,6 +1,6 @@
 # AI Governance, Regulation & Assurance
 
-`34 curated entries` `16 peer-reviewed` `18 industry/university reports` `2023–2028 Strategic Horizon`
+`34 curated entries` `16 peer-reviewed` `18 industry/university reports` `2023–2028 Strategic Horizon` `Verified: 2026-12-11`
 
 > [!WARNING]
 > ⚠️ [AI-Generated Synthesis Notice]: Macro trends are synthesized by AI from cross-sectional academic literature, regulatory texts, and safety engineering publications for executive decision-support.

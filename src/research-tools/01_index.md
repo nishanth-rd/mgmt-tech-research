@@ -1,6 +1,6 @@
 # Academic & GenAI Research Tools
 
-`29 active tools` `8 GenAI research accelerators` `21 empirical & modeling tools`
+`29 active tools` `8 GenAI research accelerators` `21 empirical & modeling tools` `Verified: 2026-12-11`
 
 > [!WARNING]
 > ⚠️ [AI-Generated Synthesis Notice]: Tool evaluations are synthesized from active academic methodological literature and scholarly software practices across Technology Adoption, Socio-Technical Frameworks, and Systems Engineering.

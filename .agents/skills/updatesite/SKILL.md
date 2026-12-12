@@ -10,7 +10,7 @@ description: >-
 
 # Site Update Skill (/updatesite)
 
-Use this procedure whenever the user mentions `/updatesite` in chat while operating in `mgmt-tech-research`. This workflow is time-agnostic and functions on-demand whenever triggered—whether tomorrow, in several weeks, months, or years into the future.
+Use this procedure whenever the user mentions `/updatesite` in chat while operating in `mgmt-tech-research`. Weekly freshness and link audits also run automatically via `.github/workflows/weekly-audit.yml`.
 
 ## Execution Protocol
 
@@ -18,18 +18,20 @@ Use this procedure whenever the user mentions `/updatesite` in chat while operat
    ```bash
    node scripts/get_remote_time.js
    ```
-   Extract the verified atomic UTC date/time and update `Published:` in `src/01_index.md` as well as `Verified:` dates in updated `src/<domain>/03_relevance.md` and `01_index.md`.
+   Extract the verified atomic UTC date/time and update `Published:` in `src/01_index.md`. Update `Verified:` dates **only** on `src/<domain>/01_index.md`, `03_relevance.md`, and entries actually audited in this run.
 
 2. **Integrity Audit:**
    Review target domain folders under `src/` (`adoption`, `frameworks`, `systems-innovation`, `human-ai`, `agentic-organizing`, `ai-governance`, `research-tools`, `learning`) without arbitrary paraphrasing of already valid content.
 
 3. **Add New Entries (`< 2000` lines/file):**
-   Append new entries to the relevant period/topic Markdown page using inline code pills (`` `...` ``) and `<details><summary>Summary &amp; Deep Dive</summary>` blocks. When creating a new file, link it in `src/<domain>/01_index.md` and register it in `src/SUMMARY.md`.
+   Follow inclusion criteria in `UPDATE.md`. Append new entries using inline code pills (`` `...` ``), mandatory `` `Peer-Reviewed` `` or `` `⚠️ Not Peer-Reviewed (...)` `` + `> [!CAUTION]` blocks, optional `` `Verified: YYYY-MM-DD` ``, and `<details><summary>Summary &amp; Deep Dive</summary>` blocks. When creating a new file, link it in `src/<domain>/01_index.md` and register it in `src/SUMMARY.md`.
 
-4. **Verify Commit Hygiene & Guardrails:**
+4. **Verify Commit Hygiene, Guardrails & Links:**
    ```bash
    node validate.js --check-commit "feat(docs): update management research catalogue and synchronize publish timestamp"
+   node validate.js --check-links
    ```
+   *(If running in an offline sandbox without network access, run `node validate.js`.)*
 
 5. **Build Check:**
    ```bash
@@ -40,3 +42,9 @@ Use this procedure whenever the user mentions `/updatesite` in chat while operat
    ```bash
    git add . && git commit -m "feat(docs): update management research catalogue and synchronize publish timestamp"
    ```
+
+7. **Push to Publish (Trigger GitHub Pages Deploy):**
+   ```bash
+   git push origin main
+   ```
+   *(Skip commit/push if the user asks for local-only edits.)*

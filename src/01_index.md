@@ -6,6 +6,8 @@ Curated academic research milestones, formal socio-technical evaluation models, 
 
 `Published: 2026-12-12T08:19:26Z`
 
+*`Published:` reflects the latest portal build/update timestamp; `Verified:` on domain pages records when those entries and references were last audited.*
+
 ---
 
 ## Research Domains & Toolchains

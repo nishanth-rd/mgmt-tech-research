@@ -14,7 +14,7 @@
 
 ## 1. Tracked Academic Domains
 
-This repository provides rigorous, peer-reviewed and authoritative research tracking across two major knowledge sections under `src/`:
+This repository curates peer-reviewed academic literature alongside clearly demarcated non-peer-reviewed institutional, regulatory, and standards reports across two major knowledge sections under `src/`:
 
 ### Topics, Research & Trends
 1. **Technology & AI Adoption in Organizations and Workplaces (`src/adoption/`)**  
@@ -64,22 +64,28 @@ mdbook build --dest-dir /tmp/mgmt-tech-research
 Run the automated validation suite before any local commit:
 
 ```bash
-# Validate Markdown pages, URLs, paths, and content rules
+# Validate Markdown pages, peer-review tags, Verified/Published timestamps, paths, and URLs
 node validate.js
+
+# Also verify live DOI resolution and external HTTPS link liveness
+node validate.js --check-links
 
 # Test vendor-neutral commit hygiene
 node validate.js --check-commit "feat(docs): update management research catalogue and synchronize publish timestamp"
 ```
 
-Every Markdown page under `src/` must stay under **2000 lines**. This check and `mdbook build` run automatically in GitHub Actions on every push to `main`.
+Every Markdown page under `src/` must stay under **2000 lines**. GitHub Actions automates both publishing and weekly maintenance:
+
+* **Build & Deploy (`.github/workflows/deploy.yml`):** Runs `node validate.js`, builds the mdBook site, and deploys it to GitHub Pages on every push to `main` (and via `workflow_dispatch`).
+* **Weekly Audit (`.github/workflows/weekly-audit.yml`):** Runs every Monday at `06:00 UTC` (plus `workflow_dispatch`) to execute `node validate.js --check-links`, check `Verified:` freshness across domain pages, and open or update a `[Weekly Review]` GitHub issue.
 
 ---
 
 ## 4. Maintenance & Operational Guides
 
-* **[GEMINI.md](GEMINI.md)**: Repository operational rules and single-turn update procedures.
-* **[UPDATE.md](UPDATE.md)**: Detailed step-by-step update runbook and `/updatesite` protocol.
-* Mention `/updatesite` in chat while operating in `mgmt-tech-research` to trigger on-demand updates.
+* **[UPDATE.md](UPDATE.md)**: Tool-agnostic step-by-step update runbook (standard Node.js, mdBook, and Git CLI workflow), inclusion criteria, and weekly audit policy.
+* **[GEMINI.md](GEMINI.md)**: Assistant-oriented operational guidelines and single-turn update procedures.
+* If using an assistant with repository skills enabled, mentioning `/updatesite` in chat inside `mgmt-tech-research` triggers the same sequence automatically.
 
 ---
 

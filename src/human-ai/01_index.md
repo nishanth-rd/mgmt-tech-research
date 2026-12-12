@@ -1,6 +1,6 @@
 # Human-AI: Strategic Organizing, Management & Technology
 
-`27 curated entries` `26 peer-reviewed` `1 industry/university reports` `2023–2028 Strategic Horizon`
+`27 curated entries` `26 peer-reviewed` `1 industry/university reports` `2023–2028 Strategic Horizon` `Verified: 2026-12-11`
 
 > [!WARNING]
 > ⚠️ [AI-Generated Synthesis Notice]: Macro trends are synthesized from peer-reviewed strategic management, organization science, and information systems scholarship for executive and scholarly planning.

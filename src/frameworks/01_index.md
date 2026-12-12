@@ -1,6 +1,6 @@
 # Socio-Technical & Diffusion Evaluation Frameworks
 
-`34 curated entries` `22 peer-reviewed` `12 industry/university reports` `Foundational to Contemporary Frontier`
+`34 curated entries` `22 peer-reviewed` `12 industry/university reports` `Foundational to Contemporary Frontier` `Verified: 2026-12-11`
 
 > [!WARNING]
 > ⚠️ [AI-Generated Synthesis Notice]: Macro trends are synthesized by AI from cross-sectional academic literature and industry empirical datasets for executive decision-support.
