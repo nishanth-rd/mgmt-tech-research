@@ -30,6 +30,59 @@ function walkMdFiles(dir) {
   return results;
 }
 
+function extractUrlsFromLine(line) {
+  const urls = [];
+  let i = 0;
+
+  while (i < line.length) {
+    // Handle Markdown links: [label](https://...) with balanced parentheses
+    if (line[i] === ']' && line[i + 1] === '(' && line.slice(i + 2).startsWith('https://')) {
+      let j = i + 2;
+      let depth = 1;
+      while (j < line.length && depth > 0) {
+        if (line[j] === '(') depth++;
+        else if (line[j] === ')') depth--;
+        if (depth > 0) j++;
+      }
+      if (depth === 0) {
+        const clean = line.slice(i + 2, j).trim().replace(/[.,;:]+$/, '');
+        if (clean) urls.push(clean);
+        i = j + 1;
+        continue;
+      }
+    }
+
+    // Handle bare https:// URLs outside Markdown link targets
+    if (line.startsWith('https://', i)) {
+      const prevChar = i > 0 ? line[i - 1] : '';
+      let j = i + 8;
+      let parenDepth = 0;
+      while (j < line.length) {
+        const ch = line[j];
+        if (/\s/.test(ch) || ch === '"' || ch === "'" || ch === ']' || ch === '`') break;
+        if (ch === '(') parenDepth++;
+        else if (ch === ')') {
+          if (parenDepth === 0) break;
+          parenDepth--;
+        }
+        j++;
+      }
+      const clean = line.slice(i, j).replace(/[.,;:]+$/, '');
+      // Skip the display-text duplicate inside [https://...](https://...)
+      const isMdLabelUrl = prevChar === '[' && line[j] === ']' && line[j + 1] === '(';
+      if (clean && !isMdLabelUrl) {
+        urls.push(clean);
+      }
+      i = j;
+      continue;
+    }
+
+    i++;
+  }
+
+  return urls;
+}
+
 function extractUrls(rootDir, srcDir) {
   const urlMap = new Map();
   const files = walkMdFiles(srcDir);
@@ -38,9 +91,8 @@ function extractUrls(rootDir, srcDir) {
     const rel = path.relative(rootDir, filePath);
     const lines = fs.readFileSync(filePath, 'utf-8').split('\n');
     for (let idx = 0; idx < lines.length; idx++) {
-      const matches = lines[idx].match(/https:\/\/[^\s)"'<>]+/g) || [];
-      for (const raw of matches) {
-        const clean = raw.replace(/[.,;:]+$/, '');
+      const urls = extractUrlsFromLine(lines[idx]);
+      for (const clean of urls) {
         if (!urlMap.has(clean)) {
           urlMap.set(clean, []);
         }
