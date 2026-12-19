@@ -1,0 +1,78 @@
+/* Clean single-column tile layout synced with VitePress typography & theme tokens */
+
+.tile-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin: 1.5rem 0 2.5rem;
+}
+
+.tile {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  padding: 1.2rem 1.35rem;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 12px;
+  background-color: var(--vp-c-bg-soft);
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.tile:hover {
+  border-color: var(--vp-c-brand-1);
+}
+
+.tile h3 {
+  margin: 0 !important;
+  padding: 0 !important;
+  border: none !important;
+  font-size: 1.1rem;
+  line-height: 1.4;
+  font-weight: 600;
+  color: var(--vp-c-text-1);
+}
+
+.pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.pill {
+  display: inline-block;
+  padding: 0.16rem 0.62rem;
+  font-size: 0.78rem;
+  line-height: 1.4;
+  font-weight: 500;
+  border-radius: 999px;
+  border: 1px solid var(--vp-c-divider);
+  background-color: var(--vp-c-default-soft);
+  color: var(--vp-c-text-2);
+}
+
+.tile p {
+  margin: 0 !important;
+  font-size: 0.96rem;
+  line-height: 1.65;
+  color: var(--vp-c-text-1);
+}
+
+.tile-link {
+  display: inline-block;
+  align-self: flex-start;
+  margin-top: 0.15rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--vp-c-brand-1);
+  text-decoration: none;
+}
+
+.tile-link:hover {
+  color: var(--vp-c-brand-2);
+  text-decoration: underline;
+}
+
+/* Keep content column comfortable for single-column reading */
+.vp-doc {
+  line-height: 1.7;
+}

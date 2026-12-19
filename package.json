@@ -1,0 +1,16 @@
+{
+  "name": "mgmt-tech-research-hub",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Strategic Technology Management & Adaptation Research Hub built with VitePress",
+  "scripts": {
+    "docs:dev": "vitepress dev .",
+    "docs:build": "vitepress build .",
+    "docs:preview": "vitepress preview .",
+    "validate": "node validate.js",
+    "check:links": "node validate.js --check-links"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.3"
+  }
+}
